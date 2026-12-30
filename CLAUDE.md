@@ -8,7 +8,7 @@ Aplikacja PWA do nauki włoskiego (A0 → B1) dla osoby polskojęzycznej, 15 min
 - `npm run validate`: sprawdzenie samych lekcji
 - `npm run build`: sprawdzenie typów i lekcji, potem gotowa aplikacja w `dist/`
 - `node scripts/e2e.mjs`: przejście aplikacji w przeglądarce (najpierw `npm run build`; szybciej w częściach naraz: `E2E_PART=1/2` i `E2E_PART=2/2`)
-- `node scripts/podglad.mjs`: wersja próbna do pokazania w Claude (bez mikrofonu, kopii i trybu offline)
+- `node scripts/podglad.mjs`: wersja do otwierania w Claude, jeden plik (bez trybu offline)
 - `node scripts/icons.mjs`: ikony PNG z `public/icon.svg`
 
 ## Zasady

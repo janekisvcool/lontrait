@@ -67,5 +67,5 @@ export function recognize(done: (heard: string | null) => void): () => void {
   return () => { finished = true; r.abort() }
 }
 
-/** Podgląd w przeglądarce Claude: bez mikrofonu, pobierania plików i trybu offline. */
+/** Wersja otwierana w Claude: bez trybu offline, pliki zapisuje strona nadrzędna, mikrofon działa tylko w przeglądarce. */
 export const PREVIEW = import.meta.env.MODE === 'podglad'

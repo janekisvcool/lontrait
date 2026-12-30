@@ -19,7 +19,6 @@ export function Recorder() {
     return () => { alive.current = false; if (rec.current?.state === 'recording') rec.current.stop(); release(); forget() }
   }, [release, forget])
 
-  if (PREVIEW) return <p className="text-soft">Nagrywanie własnego głosu zadziała po instalacji aplikacji. Na razie powiedz to na głos.</p>
   if (typeof MediaRecorder === 'undefined' || !navigator.mediaDevices) return <p className="text-soft">Ta przeglądarka nie nagrywa dźwięku. Powiedz to na głos i idź dalej.</p>
 
   async function start() {
@@ -44,7 +43,7 @@ export function Recorder() {
       release()
       if (!alive.current) return
       setMode('idle')
-      setError('Nie mam dostępu do mikrofonu. Możesz go włączyć w ustawieniach albo po prostu powiedzieć to na głos.')
+      setError(PREVIEW ? 'Tu mikrofon jest niedostępny. W aplikacji Claude nagrywanie nie działa; spróbuj w Safari albo po prostu powiedz to na głos.' : 'Nie mam dostępu do mikrofonu. Możesz go włączyć w ustawieniach albo po prostu powiedzieć to na głos.')
     }
   }
 

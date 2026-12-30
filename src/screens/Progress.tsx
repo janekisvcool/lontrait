@@ -28,7 +28,16 @@ function Chart({ st, now }: { st: AppState; now: number }) {
   )
 }
 
+interface ClaudePage { use(name: 'downloads'): Promise<{ save(f: { filename: string; data: string }): Promise<unknown> } | null> }
+
+/** Zwraca `false`, gdy zapis anulowano. Rzuca błąd, gdy się nie udał. */
 async function saveFile(name: string, text: string): Promise<boolean> {
+  if (PREVIEW) {
+    // W Claude plik zapisuje strona nadrzędna.
+    const downloads = await (window as unknown as { claude?: ClaudePage }).claude?.use('downloads')
+    if (!downloads) throw new Error('brak zapisu plików')
+    try { await downloads.save({ filename: name, data: text }); return true } catch (e) { if ((e as { code?: string }).code === 'declined') return false; throw e }
+  }
   const file = new File([text], name, { type: 'application/json' })
   // Na iPhonie i iPadzie okno udostępniania pozwala wybrać „Zachowaj w Plikach”.
   if (/iPad|iPhone|Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 0 && navigator.canShare?.({ files: [file] })) {
@@ -44,7 +53,6 @@ function Backup({ st, now }: { st: AppState; now: number }) {
   const input = useRef<HTMLInputElement>(null)
   const [message, setMessage] = useState<{ bad: boolean; text: string } | null>(null)
   const [pending, setPending] = useState<{ state: AppState; savedAt: number | null } | null>(null)
-  if (PREVIEW) return <p className="rounded-3xl bg-card p-5">To wersja próbna. Kopia zapasowa, nagrywanie głosu i praca bez internetu działają w zainstalowanej aplikacji. Postępy z tej wersji mogą zniknąć.</p>
   const late = st.lastBackup === null ? wordsIn(st).length > 0 : now - st.lastBackup > 7 * 86_400_000
   async function pick(file: File | undefined) {
     if (input.current) input.current.value = ''
@@ -53,11 +61,16 @@ function Backup({ st, now }: { st: AppState; now: number }) {
     setMessage(r.ok ? null : { bad: true, text: r.error })
     setPending(r.ok ? r : null)
   }
+  async function save() {
+    try {
+      if (await saveFile(`lontra-kopia-${dayKey(Date.now())}.json`, exportBackup(getState(), Date.now()))) { actions.markBackup(); setMessage({ bad: false, text: 'Kopia gotowa.' }) }
+    } catch { setMessage({ bad: true, text: 'Nie udało się zapisać kopii. Spróbuj jeszcze raz albo otwórz Lontrę w Safari.' }) }
+  }
   return (
     <div className="space-y-4 rounded-3xl bg-card p-5">
-      <p>{st.lastBackup ? `Ostatnia kopia: ${date(st.lastBackup)}.` : 'Nie masz jeszcze kopii.'} {late && <b>Warto teraz ją zapisać.</b>} <span className="text-soft">Postępy są tylko na tym urządzeniu.</span></p>
+      <p>{st.lastBackup ? `Ostatnia kopia: ${date(st.lastBackup)}.` : 'Nie masz jeszcze kopii.'} {late && <b>Warto teraz ją zapisać.</b>} <span className="text-soft">Postępy są tylko na tym urządzeniu.{PREVIEW && ' Przeglądarka może je usunąć, zwłaszcza po dłuższej przerwie, więc zapisuj kopię co tydzień.'}</span></p>
       <div className="grid gap-3 sm:grid-cols-2">
-        <Button onClick={() => void saveFile(`lontra-kopia-${dayKey(Date.now())}.json`, exportBackup(getState(), Date.now())).then((ok) => { if (ok) { actions.markBackup(); setMessage({ bad: false, text: 'Kopia gotowa.' }) } })}>Zapisz kopię</Button>
+        <Button onClick={() => void save()}>Zapisz kopię</Button>
         <Button kind="plain" onClick={() => input.current?.click()}>Wczytaj kopię</Button>
       </div>
       <input ref={input} type="file" accept=".json,application/json" aria-label="Plik z kopią" className="sr-only" tabIndex={-1} onChange={(e) => void pick(e.target.files?.[0])} />
