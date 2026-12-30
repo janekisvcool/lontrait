@@ -1,0 +1,61 @@
+{
+  "id": "famiglia", "order": 8, "level": "A1",
+  "title": "Rodzina", "titleIt": "La famiglia",
+  "goal": "Opowiesz o bliskich i powiesz, ile masz lat.",
+  "words": [
+    { "id": "famiglia.famiglia", "it": ["la famiglia"], "g": "f", "pl": "rodzina", "pron": "la fa-MI-lja", "ex": { "it": "La mia famiglia è grande.", "pl": "Moja rodzina jest duża." } },
+    { "id": "famiglia.madre", "it": ["la madre", "la mamma"], "g": "f", "pl": "matka", "pron": "la MA-dre", "ex": { "it": "Mia madre è polacca.", "pl": "Moja matka jest Polką." } },
+    { "id": "famiglia.padre", "it": ["il padre", "il papà"], "g": "m", "pl": "ojciec", "pron": "il PA-dre", "ex": { "it": "Mio padre lavora a Varsavia.", "pl": "Mój ojciec pracuje w Warszawie." } },
+    { "id": "famiglia.fratello", "it": ["il fratello"], "g": "m", "pl": "brat", "pron": "il fra-TEL-lo", "ex": { "it": "Ho un fratello.", "pl": "Mam brata." } },
+    { "id": "famiglia.sorella", "it": ["la sorella"], "g": "f", "pl": "siostra", "pron": "la so-REL-la", "ex": { "it": "Mia sorella si chiama Ewa.", "pl": "Moja siostra ma na imię Ewa." } },
+    { "id": "famiglia.figlio", "it": ["il figlio"], "g": "m", "pl": "syn", "pron": "il FI-ljo", "ex": { "it": "Hanno un figlio.", "pl": "Mają syna." }, "note": "Córka to *la figlia*." },
+    { "id": "famiglia.moglie", "it": ["la moglie"], "g": "f", "pl": "żona", "pron": "la MO-lje", "ex": { "it": "Sua moglie è italiana.", "pl": "Jego żona jest Włoszką." } },
+    { "id": "famiglia.marito", "it": ["il marito"], "g": "m", "pl": "mąż", "pron": "il ma-RI-to", "ex": { "it": "Suo marito è simpatico.", "pl": "Jej mąż jest sympatyczny." } },
+    { "id": "famiglia.ho", "it": ["ho", "io ho"], "pl": "mam", "pron": "o", "ex": { "it": "Ho due sorelle.", "pl": "Mam dwie siostry." }, "note": "Nieme *h*. Bez niego *o* znaczy „albo”." },
+    { "id": "famiglia.anni", "it": ["gli anni"], "g": "m", "plural": true, "pl": "lata", "pron": "lji AN-ni", "ex": { "it": "Ho trent'anni.", "pl": "Mam trzydzieści lat." }, "note": "Podwójne *n* jest ważne, wymawiaj je wyraźnie." },
+    { "id": "famiglia.vivere", "it": ["vivere", "abitare"], "pl": "mieszkać, żyć", "pron": "WI-we-re", "ex": { "it": "Mio fratello vive a Roma.", "pl": "Mój brat mieszka w Rzymie." }, "note": "Gdy chodzi o mieszkanie, *vivere* i *abitare* często znaczą to samo." },
+    { "id": "famiglia.simpatico", "it": ["simpatico"], "pl": "sympatyczny", "pron": "sim-PA-ti-ko", "ex": { "it": "Il mio amico è simpatico.", "pl": "Mój przyjaciel jest sympatyczny." } }
+  ],
+  "grammar": {
+    "title": "Mam brata. Mój, twój, jego",
+    "points": [
+      { "text": "*Avere* znaczy „mieć”. Litery *h* się nie wymawia.", "table": [["io ho", "mam"], ["tu hai", "masz"], ["lui / lei ha", "ma"], ["noi abbiamo", "mamy"], ["voi avete", "macie"], ["loro hanno", "mają"]] },
+      { "text": "Przed „mój” i „twój” zwykle stoi rodzajnik.", "table": [["il mio, la mia", "mój, moja"], ["il tuo, la tua", "twój, twoja"], ["il suo, la sua", "jego albo jej"]], "examples": [{ "it": "il mio amico, la tua casa", "pl": "mój przyjaciel, twój dom" }] },
+      { "text": "Wyjątek: jedna osoba z rodziny. Wtedy rodzajnik znika.", "examples": [{ "it": "mia madre, tuo fratello", "pl": "moja matka, twój brat" }] },
+      { "text": "W liczbie mnogiej rodzajnik wraca.", "examples": [{ "it": "i miei fratelli, le mie sorelle", "pl": "moi bracia, moje siostry" }] },
+      { "text": "Wiek podajesz z *avere*, tak jak po polsku.", "examples": [{ "it": "Quanti anni hai?", "pl": "Ile masz lat?" }] }
+    ]
+  },
+  "exercises": [
+    { "id": "famiglia.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Io ___ un fratello.", "pl": "Mam brata.", "options": ["ho", "o", "ha"], "answer": 0, "why": "„Mam” to *ho*. *O* bez *h* znaczy „albo”." },
+    { "id": "famiglia.e02", "type": "choice", "q": "Która wersja jest poprawna?", "options": ["mia madre", "la mia madre", "mio madre"], "answer": 0, "why": "Przy jednej osobie z rodziny nie ma rodzajnika, a *madre* jest żeńska." },
+    { "id": "famiglia.e03", "type": "gap", "it": "Quanti anni ___?", "pl": "Ile masz lat?", "hint": "avere", "answers": ["hai"], "why": "Przy *tu* forma *avere* to *hai*." },
+    { "id": "famiglia.e04", "type": "gap", "it": "___ fratello vive a Roma.", "pl": "Mój brat mieszka w Rzymie.", "answers": ["Mio"], "why": "*Fratello* to jedna osoba z rodziny, więc samo *mio*, bez rodzajnika." },
+    { "id": "famiglia.e05", "type": "listen", "it": "Mia sorella ha due figli.", "options": ["Moja siostra ma dwoje dzieci.", "Mój brat ma dwoje dzieci.", "Moja siostra ma dwie córki."], "answer": 0, "why": "*Figli* to synowie albo dzieci w ogóle. Córki to *figlie*." },
+    { "id": "famiglia.e06", "type": "gap", "it": "Noi ___ una casa grande.", "pl": "Mamy duży dom.", "hint": "avere", "answers": ["abbiamo"], "why": "Przy *noi* forma *avere* to *abbiamo*." },
+    { "id": "famiglia.e07", "type": "choice", "q": "Która wersja jest poprawna?", "pl": "mój przyjaciel", "options": ["il mio amico", "mio amico", "la mio amico"], "answer": 0, "why": "Przyjaciel to nie rodzina, więc rodzajnik zostaje." },
+    { "id": "famiglia.e08", "type": "order", "pl": "Moja siostra ma na imię Ewa.", "words": ["Mia", "sorella", "si", "chiama", "Ewa"], "answers": ["Mia sorella si chiama Ewa"], "why": "„Ona się nazywa” to *si chiama*." },
+    { "id": "famiglia.e09", "type": "translate", "pl": "Mam brata i siostrę.", "answers": ["Ho un fratello e una sorella.", "Ho una sorella e un fratello."], "needs": ["famiglia.ho", "famiglia.fratello", "famiglia.sorella"], "why": "Po *ho* stoi *un* i *una*, bo mówisz o nich pierwszy raz." },
+    { "id": "famiglia.e10", "type": "translate", "pl": "Mój przyjaciel mieszka w Rzymie.", "answers": ["Il mio amico vive a Roma.", "Un mio amico vive a Roma.", "Il mio amico abita a Roma.", "Un mio amico abita a Roma."], "needs": ["famiglia.vivere"], "why": "*Un mio amico* to jeden z przyjaciół, *il mio amico* to ten konkretny. Przed miastem stoi *a*." },
+    { "id": "famiglia.e11", "type": "translate", "pl": "Moja matka jest sympatyczna.", "answers": ["Mia madre è simpatica.", "Mia mamma è simpatica.", "La mia mamma è simpatica."], "needs": ["famiglia.madre", "famiglia.simpatico"], "why": "*Mia madre* bez rodzajnika, a przymiotnik z końcówką *-a*." }
+  ],
+  "phrases": [
+    { "id": "famiglia.f01", "it": ["Ho un fratello e una sorella."], "pl": "Mam brata i siostrę.", "pron": "o un fra-TEL-lo e U-na so-REL-la" },
+    { "id": "famiglia.f02", "it": ["Quanti anni hai?"], "pl": "Ile masz lat?", "pron": "KUAN-ti AN-ni aj" },
+    { "id": "famiglia.f03", "it": ["Ho trent'anni."], "pl": "Mam trzydzieści lat.", "pron": "o tren-TAN-ni" },
+    { "id": "famiglia.f04", "it": ["Mia madre si chiama Maria."], "pl": "Moja matka ma na imię Maria.", "pron": "MI-a MA-dre si KJA-ma ma-RI-a" },
+    { "id": "famiglia.f05", "it": ["Mio padre è simpatico."], "pl": "Mój ojciec jest sympatyczny.", "pron": "MI-o PA-dre e sim-PA-ti-ko" },
+    { "id": "famiglia.f06", "it": ["La mia famiglia vive in Polonia.", "La mia famiglia abita in Polonia."], "pl": "Moja rodzina mieszka w Polsce.", "pron": "la MI-a fa-MI-lja WI-we in po-LO-nja" }
+  ],
+  "dialogue": {
+    "id": "famiglia.d01", "title": "Zdjęcie rodziny", "scene": "Pokazujesz Sarze zdjęcie w telefonie.",
+    "lines": [
+      { "who": "Sara", "it": "Che bella foto! Chi è?", "pl": "Jakie ładne zdjęcie! Kto to?" },
+      { "who": "Ty", "ty": true, "it": "È mia sorella. Si chiama Ewa.", "pl": "To moja siostra. Ma na imię Ewa." },
+      { "who": "Sara", "it": "Quanti anni ha?", "pl": "Ile ma lat?" },
+      { "who": "Ty", "ty": true, "it": "Ha trent'anni. Vive a Cracovia.", "pl": "Ma trzydzieści lat. Mieszka w Krakowie." },
+      { "who": "Sara", "it": "Hai anche un fratello?", "pl": "Masz też brata?" },
+      { "who": "Ty", "ty": true, "it": "No, ho solo una sorella. E tu?", "pl": "Nie, mam tylko siostrę. A ty?" }
+    ]
+  }
+}

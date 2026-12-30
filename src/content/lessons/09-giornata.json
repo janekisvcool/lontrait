@@ -1,0 +1,60 @@
+{
+  "id": "giornata", "order": 9, "level": "A1",
+  "title": "Mój dzień", "titleIt": "La mia giornata",
+  "goal": "Opowiesz, co robisz od rana do wieczora.",
+  "words": [
+    { "id": "giornata.mialzo", "it": ["mi alzo", "io mi alzo"], "pl": "wstaję", "pron": "mi AL-co", "ex": { "it": "Mi alzo alle sette.", "pl": "Wstaję o siódmej." } },
+    { "id": "giornata.lavoro", "it": ["lavoro", "io lavoro"], "pl": "pracuję", "pron": "la-WO-ro", "ex": { "it": "Lavoro in ufficio.", "pl": "Pracuję w biurze." }, "note": "*Il lavoro* to „praca”." },
+    { "id": "giornata.mangio", "it": ["mangio", "io mangio"], "pl": "jem", "pron": "MAN-dżo", "ex": { "it": "Mangio un panino.", "pl": "Jem kanapkę." } },
+    { "id": "giornata.bevo", "it": ["bevo", "io bevo"], "pl": "piję", "pron": "BE-wo", "ex": { "it": "La mattina bevo un caffè.", "pl": "Rano piję kawę." } },
+    { "id": "giornata.dormo", "it": ["dormo", "io dormo"], "pl": "śpię", "pron": "DOR-mo", "ex": { "it": "Dormo otto ore.", "pl": "Śpię osiem godzin." } },
+    { "id": "giornata.torno", "it": ["torno", "io torno"], "pl": "wracam", "pron": "TOR-no", "ex": { "it": "Torno a casa alle sei.", "pl": "Wracam do domu o szóstej." } },
+    { "id": "giornata.abito", "it": ["abito", "io abito", "vivo", "io vivo"], "pl": "mieszkam", "pron": "A-bi-to", "ex": { "it": "Abito a Varsavia.", "pl": "Mieszkam w Warszawie." }, "note": "Często możesz też powiedzieć *vivo*." },
+    { "id": "giornata.mattina", "it": ["la mattina"], "g": "f", "pl": "rano, poranek", "pron": "la mat-TI-na", "ex": { "it": "La mattina studio italiano.", "pl": "Rano uczę się włoskiego." } },
+    { "id": "giornata.sera", "it": ["la sera"], "g": "f", "pl": "wieczór, wieczorem", "pron": "la SE-ra", "ex": { "it": "La sera leggo un libro.", "pl": "Wieczorem czytam książkę." } },
+    { "id": "giornata.casa", "it": ["la casa"], "g": "f", "pl": "dom, mieszkanie", "pron": "la KA-za", "ex": { "it": "Sono a casa.", "pl": "Jestem w domu." }, "note": "„W domu” i „do domu” to *a casa*, bez rodzajnika." },
+    { "id": "giornata.sempre", "it": ["sempre"], "pl": "zawsze", "pron": "SEM-pre", "ex": { "it": "Mangio sempre a casa.", "pl": "Zawsze jem w domu." }, "note": "Stoi zwykle po czasowniku." },
+    { "id": "giornata.poi", "it": ["poi", "dopo"], "pl": "potem", "pron": "poj", "ex": { "it": "Mangio e poi lavoro.", "pl": "Jem, a potem pracuję." } }
+  ],
+  "grammar": {
+    "title": "Co robię: -are, -ere, -ire",
+    "points": [
+      { "text": "Bezokolicznik kończy się na *-are*, *-ere* albo *-ire*. Odcinasz tę końcówkę i dodajesz nową.", "table": [["lavorare: lavoro, lavori, lavora", "pracować"], ["prendere: prendo, prendi, prende", "brać"], ["dormire: dormo, dormi, dorme", "spać"]] },
+      { "text": "„Ja” kończy się zawsze na *-o*, „ty” na *-i*, a „my” na *-iamo*.", "examples": [{ "it": "lavoriamo, prendiamo, dormiamo", "pl": "pracujemy, bierzemy, śpimy" }] },
+      { "text": "„On” i „ona” to *-a* przy *-are*, a *-e* przy pozostałych.", "examples": [{ "it": "Anna lavora. Marco dorme.", "pl": "Anna pracuje. Marco śpi." }] },
+      { "text": "Czasowniki zwrotne mają przed sobą *mi*, *ti* albo *si*.", "table": [["mi alzo", "wstaję"], ["ti alzi", "wstajesz"], ["si alza", "wstaje"]] }
+    ]
+  },
+  "exercises": [
+    { "id": "giornata.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Io ___ in ufficio.", "pl": "Pracuję w biurze.", "options": ["lavoro", "lavori", "lavora"], "answer": 0, "why": "Przy *io* końcówka to zawsze *-o*." },
+    { "id": "giornata.e02", "type": "gap", "it": "Tu ___ molto.", "pl": "Dużo śpisz.", "hint": "dormire", "answers": ["dormi"], "why": "Przy *tu* końcówka to zawsze *-i*." },
+    { "id": "giornata.e03", "type": "gap", "it": "Anna ___ in banca.", "pl": "Anna pracuje w banku.", "hint": "lavorare", "answers": ["lavora"], "why": "*Lavorare* kończy się na *-are*, więc „ona” ma *-a*." },
+    { "id": "giornata.e04", "type": "listen", "it": "Mi alzo alle sette e bevo un caffè.", "options": ["Wstaję o siódmej i piję kawę.", "Wstaję o szóstej i piję kawę.", "Wracam o siódmej i piję kawę."], "answer": 0, "why": "*Mi alzo* to „wstaję”, a *alle sette* to „o siódmej”." },
+    { "id": "giornata.e05", "type": "choice", "q": "Która forma pasuje?", "it": "Marco ___ alle otto.", "pl": "Marco wstaje o ósmej.", "options": ["si alza", "mi alzo", "alza"], "answer": 0, "why": "Przy „on” potrzebujesz *si* i końcówki *-a*." },
+    { "id": "giornata.e06", "type": "gap", "it": "Noi ___ l'autobus.", "pl": "Jedziemy autobusem.", "hint": "prendere", "answers": ["prendiamo"], "why": "Przy *noi* końcówka to zawsze *-iamo*." },
+    { "id": "giornata.e07", "type": "order", "pl": "Wracam do domu o szóstej.", "words": ["Torno", "a", "casa", "alle", "sei"], "answers": ["Torno a casa alle sei", "Alle sei torno a casa"], "why": "*A casa* stoi bez rodzajnika." },
+    { "id": "giornata.e08", "type": "gap", "it": "Marco ___ otto ore.", "pl": "Marco śpi osiem godzin.", "hint": "dormire", "answers": ["dorme"], "why": "*Dormire* kończy się na *-ire*, więc „on” ma *-e*." },
+    { "id": "giornata.e09", "type": "translate", "pl": "Wstaję o siódmej.", "answers": ["Mi alzo alle sette.", "Io mi alzo alle sette.", "Alle sette mi alzo."], "needs": ["giornata.mialzo"], "why": "*Mi* stoi przed czasownikiem, a „o siódmej” to *alle sette*." },
+    { "id": "giornata.e10", "type": "translate", "pl": "Mieszkam w Warszawie.", "answers": ["Abito a Varsavia.", "Vivo a Varsavia."], "needs": ["giornata.abito"], "why": "Przed nazwą miasta stoi *a*. *Abito* i *vivo* znaczą tu to samo." },
+    { "id": "giornata.e11", "type": "translate", "pl": "Rano piję kawę.", "answers": ["La mattina bevo un caffè.", "La mattina bevo il caffè.", "La mattina bevo caffè.", "Bevo un caffè la mattina.", "Bevo il caffè la mattina.", "Di mattina bevo un caffè.", "Di mattina bevo il caffè."], "needs": ["giornata.bevo", "giornata.mattina"], "why": "„Rano” to *la mattina*, z rodzajnikiem i bez przyimka." }
+  ],
+  "phrases": [
+    { "id": "giornata.f01", "it": ["Mi alzo alle sette.", "Alle sette mi alzo."], "pl": "Wstaję o siódmej.", "pron": "mi AL-co AL-le SET-te" },
+    { "id": "giornata.f02", "it": ["La mattina bevo un caffè.", "La mattina bevo il caffè."], "pl": "Rano piję kawę.", "pron": "la mat-TI-na BE-wo un kaf-FE" },
+    { "id": "giornata.f03", "it": ["Lavoro in ufficio."], "pl": "Pracuję w biurze.", "pron": "la-WO-ro in uf-FI-czo" },
+    { "id": "giornata.f04", "it": ["Torno a casa alle sei.", "Alle sei torno a casa."], "pl": "Wracam do domu o szóstej.", "pron": "TOR-no a KA-za AL-le sej" },
+    { "id": "giornata.f05", "it": ["La sera studio italiano.", "Studio italiano la sera."], "pl": "Wieczorem uczę się włoskiego.", "pron": "la SE-ra STU-djo i-ta-LJA-no" },
+    { "id": "giornata.f06", "it": ["A che ora ti alzi?"], "pl": "O której wstajesz?", "pron": "a ke O-ra ti AL-ci" }
+  ],
+  "dialogue": {
+    "id": "giornata.d01", "title": "O której wstajesz?", "scene": "Rozmawiasz z Lucą o codziennych sprawach.",
+    "lines": [
+      { "who": "Luca", "it": "A che ora ti alzi?", "pl": "O której wstajesz?" },
+      { "who": "Ty", "ty": true, "it": "Mi alzo alle sette. Poi bevo un caffè.", "pl": "Wstaję o siódmej. Potem piję kawę." },
+      { "who": "Luca", "it": "Dove lavori?", "pl": "Gdzie pracujesz?" },
+      { "who": "Ty", "ty": true, "it": "Lavoro in ufficio. E tu?", "pl": "Pracuję w biurze. A ty?" },
+      { "who": "Luca", "it": "Io lavoro a casa. E la sera?", "pl": "Ja pracuję w domu. A wieczorem?" },
+      { "who": "Ty", "ty": true, "it": "La sera studio italiano!", "pl": "Wieczorem uczę się włoskiego!" }
+    ]
+  }
+}

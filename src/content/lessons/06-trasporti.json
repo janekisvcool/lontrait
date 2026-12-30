@@ -1,0 +1,60 @@
+{
+  "id": "trasporti", "order": 6, "level": "A1",
+  "title": "W podróży", "titleIt": "In viaggio",
+  "goal": "Kupisz bilet i znajdziesz swój pociąg.",
+  "words": [
+    { "id": "trasporti.treno", "it": ["il treno"], "g": "m", "pl": "pociąg", "pron": "il TRE-no", "ex": { "it": "Il treno parte alle otto.", "pl": "Pociąg odjeżdża o ósmej." } },
+    { "id": "trasporti.biglietto", "it": ["il biglietto"], "g": "m", "pl": "bilet", "pron": "il bi-LJET-to", "ex": { "it": "Un biglietto per Roma, per favore.", "pl": "Poproszę bilet do Rzymu." } },
+    { "id": "trasporti.stazione", "it": ["la stazione"], "g": "f", "pl": "dworzec, stacja", "pron": "la sta-CJO-ne", "ex": { "it": "Dov'è la stazione?", "pl": "Gdzie jest dworzec?" } },
+    { "id": "trasporti.binario", "it": ["il binario"], "g": "m", "pl": "peron (tor)", "pron": "il bi-NA-rjo", "ex": { "it": "Il treno parte dal binario tre.", "pl": "Pociąg odjeżdża z toru trzeciego." }, "note": "Dosłownie „tor”. Na włoskich dworcach szukasz numeru toru, nie peronu." },
+    { "id": "trasporti.autobus", "it": ["l'autobus"], "g": "m", "pl": "autobus", "pron": "LAU-to-bus", "ex": { "it": "Prendo l'autobus.", "pl": "Jadę autobusem." }, "note": "W liczbie mnogiej bez zmian: *gli autobus*." },
+    { "id": "trasporti.fermata", "it": ["la fermata"], "g": "f", "pl": "przystanek", "pron": "la fer-MA-ta", "ex": { "it": "La fermata è qui.", "pl": "Przystanek jest tutaj." } },
+    { "id": "trasporti.aeroporto", "it": ["l'aeroporto"], "g": "m", "pl": "lotnisko", "pron": "la-e-ro-POR-to", "ex": { "it": "Vado all'aeroporto.", "pl": "Jadę na lotnisko." } },
+    { "id": "trasporti.vado", "it": ["vado", "io vado"], "pl": "idę, jadę", "pron": "WA-do", "ex": { "it": "Vado a Milano.", "pl": "Jadę do Mediolanu." } },
+    { "id": "trasporti.parte", "it": ["parte"], "pl": "odjeżdża", "pron": "PAR-te", "ex": { "it": "A che ora parte il treno?", "pl": "O której odjeżdża pociąg?" } },
+    { "id": "trasporti.arriva", "it": ["arriva"], "pl": "przyjeżdża", "pron": "ar-RI-wa", "ex": { "it": "Il treno arriva alle dieci.", "pl": "Pociąg przyjeżdża o dziesiątej." } },
+    { "id": "trasporti.quando", "it": ["quando"], "pl": "kiedy", "pron": "KUAN-do", "ex": { "it": "Quando arriva l'autobus?", "pl": "Kiedy przyjeżdża autobus?" } },
+    { "id": "trasporti.ritardo", "it": ["il ritardo"], "g": "m", "pl": "opóźnienie", "pron": "il ri-TAR-do", "ex": { "it": "Il treno è in ritardo.", "pl": "Pociąg jest opóźniony." } }
+  ],
+  "grammar": {
+    "title": "Andare i przyimki: a, in, da",
+    "points": [
+      { "text": "*Andare* znaczy „iść” i „jechać”. Jest nieregularny, więc warto go zapamiętać.", "table": [["io vado", "idę, jadę"], ["tu vai", "idziesz"], ["lui / lei va", "idzie"], ["noi andiamo", "idziemy"], ["voi andate", "idziecie"], ["loro vanno", "idą"]] },
+      { "text": "Do miasta: *a*. Do kraju: *in*.", "examples": [{ "it": "Vado a Roma.", "pl": "Jadę do Rzymu." }, { "it": "Vado in Italia.", "pl": "Jadę do Włoch." }] },
+      { "text": "Czym jedziesz? Przeważnie *in* bez rodzajnika.", "examples": [{ "it": "Vado in treno, in autobus, in macchina.", "pl": "Jadę pociągiem, autobusem, samochodem." }] },
+      { "text": "Przyimek zlewa się z rodzajnikiem określonym.", "table": [["a + il", "al"], ["a + la", "alla"], ["a + l'", "all'"], ["da + il", "dal"]] }
+    ]
+  },
+  "exercises": [
+    { "id": "trasporti.e01", "type": "choice", "q": "Który przyimek pasuje?", "it": "Vado ___ Roma.", "pl": "Jadę do Rzymu.", "options": ["a", "in", "da"], "answer": 0, "why": "Przed nazwą miasta stoi *a*." },
+    { "id": "trasporti.e02", "type": "choice", "q": "Który przyimek pasuje?", "it": "Vado ___ Italia.", "pl": "Jadę do Włoch.", "options": ["in", "a", "al"], "answer": 0, "why": "Przed nazwą kraju stoi *in*." },
+    { "id": "trasporti.e03", "type": "gap", "it": "Tu ___ a Milano?", "pl": "Jedziesz do Mediolanu?", "hint": "andare", "answers": ["vai"], "why": "Przy *tu* forma *andare* to *vai*." },
+    { "id": "trasporti.e04", "type": "listen", "it": "Il treno parte dal binario tre.", "options": ["Pociąg odjeżdża z toru trzeciego.", "Pociąg odjeżdża o trzeciej.", "Pociąg przyjeżdża na tor trzeci."], "answer": 0, "why": "*Parte* to „odjeżdża”, a *binario* to tor." },
+    { "id": "trasporti.e05", "type": "gap", "it": "Noi ___ in treno.", "pl": "Jedziemy pociągiem.", "hint": "andare", "answers": ["andiamo"], "why": "Przy *noi* forma *andare* to *andiamo*." },
+    { "id": "trasporti.e06", "type": "gap", "it": "Vado ___ stazione.", "pl": "Idę na dworzec.", "hint": "a + la", "answers": ["alla"], "why": "*A* i *la* łączą się w *alla*." },
+    { "id": "trasporti.e07", "type": "order", "pl": "O której odjeżdża pociąg?", "words": ["A", "che", "ora", "parte", "il", "treno"], "answers": ["A che ora parte il treno", "Il treno a che ora parte"], "why": "Pytanie o godzinę zaczyna się od *a che ora*." },
+    { "id": "trasporti.e08", "type": "choice", "q": "Co oznacza „Il treno è in ritardo”?", "optLang": "pl", "options": ["Pociąg jest opóźniony.", "Pociąg już odjechał.", "Pociąg jest odwołany."], "answer": 0, "why": "*Ritardo* to opóźnienie." },
+    { "id": "trasporti.e09", "type": "translate", "pl": "Poproszę bilet do Rzymu.", "answers": ["Un biglietto per Roma, per favore.", "Vorrei un biglietto per Roma, per favore.", "Vorrei un biglietto per Roma.", "Per favore, un biglietto per Roma."], "needs": ["trasporti.biglietto"], "why": "Kupując bilet „do” miejsca, mówisz *per*." },
+    { "id": "trasporti.e10", "type": "translate", "pl": "Gdzie jest dworzec?", "answers": ["Dov'è la stazione?", "Dove è la stazione?"], "needs": ["trasporti.stazione"], "why": "*Dove* i *è* skracają się do *dov'è*." },
+    { "id": "trasporti.e11", "type": "translate", "pl": "Jadę na lotnisko.", "answers": ["Vado all'aeroporto.", "Vado in aeroporto."], "needs": ["trasporti.vado", "trasporti.aeroporto"], "why": "*A* i *l'* łączą się w *all'*. Mówi się też *in aeroporto*." }
+  ],
+  "phrases": [
+    { "id": "trasporti.f01", "it": ["Un biglietto per Roma, per favore."], "pl": "Poproszę bilet do Rzymu.", "pron": "un bi-LJET-to per RO-ma, per fa-WO-re" },
+    { "id": "trasporti.f02", "it": ["A che ora parte il treno?"], "pl": "O której odjeżdża pociąg?", "pron": "a ke O-ra PAR-te il TRE-no" },
+    { "id": "trasporti.f03", "it": ["Da quale binario parte?", "Da che binario parte?"], "pl": "Z którego toru odjeżdża?", "pron": "da KUA-le bi-NA-rjo PAR-te" },
+    { "id": "trasporti.f04", "it": ["Dov'è la fermata dell'autobus?"], "pl": "Gdzie jest przystanek autobusowy?", "pron": "do-WE la fer-MA-ta del-LAU-to-bus" },
+    { "id": "trasporti.f05", "it": ["Vado a Milano in treno."], "pl": "Jadę do Mediolanu pociągiem.", "pron": "WA-do a mi-LA-no in TRE-no" },
+    { "id": "trasporti.f06", "it": ["Il treno è in ritardo?"], "pl": "Czy pociąg jest opóźniony?", "pron": "il TRE-no e in ri-TAR-do" }
+  ],
+  "dialogue": {
+    "id": "trasporti.d01", "title": "Przy kasie biletowej", "scene": "Jesteś na dworcu we Florencji i chcesz jechać do Rzymu.",
+    "lines": [
+      { "who": "Impiegato", "it": "Buongiorno, mi dica.", "pl": "Dzień dobry, słucham." },
+      { "who": "Ty", "ty": true, "it": "Buongiorno! Un biglietto per Roma, per favore.", "pl": "Dzień dobry! Poproszę bilet do Rzymu." },
+      { "who": "Impiegato", "it": "Solo andata?", "pl": "Tylko w jedną stronę?" },
+      { "who": "Ty", "ty": true, "it": "Sì, grazie. A che ora parte il treno?", "pl": "Tak, dziękuję. O której odjeżdża pociąg?" },
+      { "who": "Impiegato", "it": "Alle dieci, dal binario cinque.", "pl": "O dziesiątej, z toru piątego." },
+      { "who": "Ty", "ty": true, "it": "Perfetto, grazie. Arrivederci!", "pl": "Świetnie, dziękuję. Do widzenia!" }
+    ]
+  }
+}

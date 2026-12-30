@@ -1,0 +1,62 @@
+{
+  "id": "numeri", "order": 4, "level": "A0",
+  "title": "Liczby i godziny", "titleIt": "Numeri e ore",
+  "goal": "Policzysz do dwunastu, zapytasz o godzinę i odpowiesz.",
+  "words": [
+    { "id": "numeri.uno", "it": ["uno"], "pl": "jeden", "pron": "U-no", "ex": { "it": "Uno, due, tre!", "pl": "Raz, dwa, trzy!" } },
+    { "id": "numeri.due", "it": ["due"], "pl": "dwa", "pron": "DU-e", "ex": { "it": "Due caffè, per favore.", "pl": "Poproszę dwie kawy." }, "note": "Słowa z akcentem na końcu, jak *caffè*, nie zmieniają się w liczbie mnogiej." },
+    { "id": "numeri.tre", "it": ["tre"], "pl": "trzy", "pron": "tre", "ex": { "it": "Sono le tre.", "pl": "Jest trzecia." } },
+    { "id": "numeri.quattro", "it": ["quattro"], "pl": "cztery", "pron": "KUAT-tro", "ex": { "it": "Quattro euro.", "pl": "Cztery euro." } },
+    { "id": "numeri.cinque", "it": ["cinque"], "pl": "pięć", "pron": "CZIN-kue", "ex": { "it": "Sono le cinque.", "pl": "Jest piąta." } },
+    { "id": "numeri.sei", "it": ["sei"], "pl": "sześć", "pron": "sej", "ex": { "it": "Alle sei.", "pl": "O szóstej." }, "note": "Brzmi i wygląda tak samo jak *sei* („jesteś”)." },
+    { "id": "numeri.sette", "it": ["sette"], "pl": "siedem", "pron": "SET-te", "ex": { "it": "Sono le sette.", "pl": "Jest siódma." } },
+    { "id": "numeri.otto", "it": ["otto"], "pl": "osiem", "pron": "OT-to", "ex": { "it": "Alle otto.", "pl": "O ósmej." } },
+    { "id": "numeri.nove", "it": ["nove"], "pl": "dziewięć", "pron": "NO-we", "ex": { "it": "Sono le nove e mezza.", "pl": "Jest wpół do dziesiątej." } },
+    { "id": "numeri.dieci", "it": ["dieci"], "pl": "dziesięć", "pron": "DJE-czi", "ex": { "it": "Sono le dieci e dieci.", "pl": "Jest dziesięć po dziesiątej." } },
+    { "id": "numeri.undici", "it": ["undici"], "pl": "jedenaście", "pron": "UN-di-czi", "ex": { "it": "Alle undici.", "pl": "O jedenastej." } },
+    { "id": "numeri.dodici", "it": ["dodici"], "pl": "dwanaście", "pron": "DO-di-czi", "ex": { "it": "Dodici mesi.", "pl": "Dwanaście miesięcy." }, "note": "O godzinie 12 często mówi się *mezzogiorno* („południe”)." },
+    { "id": "numeri.adesso", "it": ["adesso", "ora"], "pl": "teraz", "pron": "a-DES-so", "ex": { "it": "Adesso sono le tre.", "pl": "Teraz jest trzecia." } }
+  ],
+  "grammar": {
+    "title": "Która godzina?",
+    "points": [
+      { "text": "Pytasz *Che ore sono?* albo *Che ora è?* Obie wersje znaczą to samo." },
+      { "text": "Odpowiadasz *sono le* i liczba. Wyjątkiem jest pierwsza: *è l'una*.", "examples": [{ "it": "Sono le cinque.", "pl": "Jest piąta." }, { "it": "È l'una.", "pl": "Jest pierwsza." }] },
+      { "text": "Minuty dodajesz po *e* („i”). Wpół do to *e mezza*, a kwadrans po to *e un quarto*. Uwaga: Włosi liczą od godziny, która już minęła.", "examples": [{ "it": "Sono le nove e mezza.", "pl": "Jest wpół do dziesiątej (9:30)." }, { "it": "Sono le otto e un quarto.", "pl": "Jest kwadrans po ósmej." }] },
+      { "text": "„O której?” to *A che ora?*, a „o” to *alle*. Przy pierwszej: *all'una*.", "examples": [{ "it": "Alle sette.", "pl": "O siódmej." }] },
+      { "text": "Część Włochów mówi *e mezzo* zamiast *e mezza*. Obie formy są w użyciu." }
+    ]
+  },
+  "exercises": [
+    { "id": "numeri.e01", "type": "choice", "q": "Która forma pasuje?", "it": "___ le tre.", "pl": "Jest trzecia.", "options": ["Sono", "È", "Sei"], "answer": 0, "why": "Od drugiej w górę godziny są w liczbie mnogiej: *sono le*." },
+    { "id": "numeri.e02", "type": "choice", "q": "Która forma pasuje?", "it": "___ l'una.", "pl": "Jest pierwsza.", "options": ["È", "Sono", "E"], "answer": 0, "why": "Pierwsza to jedna godzina, więc liczba pojedyncza: *è l'una*." },
+    { "id": "numeri.e03", "type": "listen", "it": "Sono le nove e mezza.", "options": ["Jest 9:30.", "Jest 8:30.", "Jest 9:15."], "answer": 0, "why": "*Le nove e mezza* to dziewiąta i pół, czyli 9:30. Usłyszysz też *e mezzo*." },
+    { "id": "numeri.e04", "type": "gap", "it": "Sono ___ cinque.", "pl": "Jest piąta.", "hint": "rodzajnik", "answers": ["le"], "why": "Przy godzinach stoi *le*, bo chodzi o *le ore* („godziny”)." },
+    { "id": "numeri.e05", "type": "listen", "it": "Sette euro.", "options": ["7 euro", "6 euro", "17 euro"], "answer": 0, "why": "*Sette* to siedem, a *sei* to sześć." },
+    { "id": "numeri.e06", "type": "gap", "it": "A che ora? ___ otto.", "pl": "O której? O ósmej.", "answers": ["Alle"], "why": "„O” przy godzinie to *alle*, połączenie *a* i *le*." },
+    { "id": "numeri.e07", "type": "order", "pl": "Jest dziesięć po dziesiątej.", "words": ["Sono", "le", "dieci", "e", "dieci"], "answers": ["Sono le dieci e dieci"], "why": "Najpierw godzina, potem *e* i minuty." },
+    { "id": "numeri.e08", "type": "choice", "q": "Jest 7:30. Co powiesz?", "options": ["Sono le sette e mezza.", "Sono le otto e mezza.", "È le sette e mezza."], "answer": 0, "why": "Włosi liczą od godziny, która minęła: siódma i pół." },
+    { "id": "numeri.e09", "type": "translate", "pl": "Która jest godzina?", "answers": ["Che ore sono?", "Che ora è?"], "why": "Obie wersje są poprawne. *Che ora è?* wymaga akcentu na *è*." },
+    { "id": "numeri.e10", "type": "translate", "pl": "Jest wpół do dziesiątej.", "answers": ["Sono le nove e mezza.", "Sono le nove e mezzo.", "Sono le nove e trenta."], "needs": ["numeri.nove"], "why": "9:30 to *le nove e mezza*, dosłownie „dziewiąta i pół”." },
+    { "id": "numeri.e11", "type": "translate", "pl": "Poproszę dwie kawy.", "answers": ["Due caffè, per favore.", "Vorrei due caffè, per favore.", "Vorrei due caffè.", "Per favore, due caffè."], "needs": ["numeri.due"], "why": "*Caffè* ma tę samą formę w liczbie mnogiej." }
+  ],
+  "phrases": [
+    { "id": "numeri.f01", "it": ["Che ore sono?", "Che ora è?"], "pl": "Która jest godzina?", "pron": "ke O-re SO-no" },
+    { "id": "numeri.f02", "it": ["Sono le nove e mezza.", "Sono le nove e mezzo."], "pl": "Jest wpół do dziesiątej.", "pron": "SO-no le NO-we e MED-dza" },
+    { "id": "numeri.f03", "it": ["È l'una."], "pl": "Jest pierwsza.", "pron": "e LU-na" },
+    { "id": "numeri.f04", "it": ["A che ora?"], "pl": "O której?", "pron": "a ke O-ra" },
+    { "id": "numeri.f05", "it": ["Alle otto e un quarto."], "pl": "O ósmej piętnaście.", "pron": "AL-le OT-to e un KUAR-to" },
+    { "id": "numeri.f06", "it": ["Uno, due, tre, quattro, cinque."], "pl": "Jeden, dwa, trzy, cztery, pięć.", "pron": "U-no, DU-e, tre, KUAT-tro, CZIN-kue" }
+  ],
+  "dialogue": {
+    "id": "numeri.d01", "title": "Umawiacie się", "scene": "Luca chce się z Tobą spotkać na kawie.",
+    "lines": [
+      { "who": "Luca", "it": "Un caffè alle cinque?", "pl": "Kawa o piątej?" },
+      { "who": "Ty", "ty": true, "it": "Che ore sono adesso?", "pl": "Która jest teraz godzina?" },
+      { "who": "Luca", "it": "Sono le quattro e mezza.", "pl": "Jest wpół do piątej." },
+      { "who": "Ty", "ty": true, "it": "Alle cinque va bene.", "pl": "O piątej pasuje." },
+      { "who": "Luca", "it": "Perfetto! A dopo!", "pl": "Świetnie! Do zobaczenia!" },
+      { "who": "Ty", "ty": true, "it": "Ciao, a dopo!", "pl": "Cześć, do zobaczenia!" }
+    ]
+  }
+}

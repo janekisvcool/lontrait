@@ -1,0 +1,61 @@
+{
+  "id": "citta", "order": 10, "level": "A1",
+  "title": "W mieście", "titleIt": "In città",
+  "goal": "Zapytasz o drogę i zrozumiesz odpowiedź.",
+  "words": [
+    { "id": "citta.citta", "it": ["la città"], "g": "f", "pl": "miasto", "pron": "la czit-TA", "ex": { "it": "Roma è una bella città.", "pl": "Rzym to piękne miasto." }, "note": "W liczbie mnogiej bez zmian: *le città*." },
+    { "id": "citta.piazza", "it": ["la piazza"], "g": "f", "pl": "plac", "pron": "la PJAC-ca", "ex": { "it": "In piazza c'è un bar.", "pl": "Na placu jest bar." } },
+    { "id": "citta.strada", "it": ["la strada"], "g": "f", "pl": "droga, ulica", "pron": "la STRA-da", "ex": { "it": "La strada è lunga.", "pl": "Droga jest długa." }, "note": "W adresach używa się *via*." },
+    { "id": "citta.farmacia", "it": ["la farmacia"], "g": "f", "pl": "apteka", "pron": "la far-ma-CZI-a", "ex": { "it": "C'è una farmacia qui vicino?", "pl": "Czy jest tu w pobliżu apteka?" } },
+    { "id": "citta.museo", "it": ["il museo"], "g": "m", "pl": "muzeum", "pron": "il mu-ZE-o", "ex": { "it": "Il museo è chiuso.", "pl": "Muzeum jest zamknięte." } },
+    { "id": "citta.bagno", "it": ["il bagno"], "g": "m", "pl": "toaleta, łazienka", "pron": "il BA-nio", "ex": { "it": "Scusi, dov'è il bagno?", "pl": "Przepraszam, gdzie jest toaleta?" } },
+    { "id": "citta.destra", "it": ["a destra"], "pl": "w prawo, po prawej", "pron": "a DES-tra", "ex": { "it": "Il bar è a destra.", "pl": "Bar jest po prawej." } },
+    { "id": "citta.sinistra", "it": ["a sinistra"], "pl": "w lewo, po lewej", "pron": "a si-NIS-tra", "ex": { "it": "Vai a sinistra.", "pl": "Idź w lewo." } },
+    { "id": "citta.dritto", "it": ["dritto", "sempre dritto", "diritto"], "pl": "prosto", "pron": "DRIT-to", "ex": { "it": "Vai sempre dritto.", "pl": "Idź cały czas prosto." } },
+    { "id": "citta.vicino", "it": ["vicino"], "pl": "blisko", "pron": "wi-CZI-no", "ex": { "it": "È vicino alla stazione.", "pl": "To blisko dworca." } },
+    { "id": "citta.lontano", "it": ["lontano"], "pl": "daleko", "pron": "lon-TA-no", "ex": { "it": "È lontano da qui?", "pl": "Czy to daleko stąd?" } },
+    { "id": "citta.qui", "it": ["qui", "qua"], "pl": "tutaj", "pron": "kui", "ex": { "it": "Il museo è qui.", "pl": "Muzeum jest tutaj." } }
+  ],
+  "grammar": {
+    "title": "Jest, są: c'è, ci sono",
+    "points": [
+      { "text": "Gdy mówisz, że gdzieś coś się znajduje, używasz *c'è* dla jednej rzeczy i *ci sono* dla kilku.", "examples": [{ "it": "C'è un bar in piazza.", "pl": "Na placu jest bar." }, { "it": "Ci sono due musei.", "pl": "Są dwa muzea." }] },
+      { "text": "Gdy pytasz, gdzie jest konkretna rzecz, używasz *dov'è*.", "examples": [{ "it": "Dov'è il museo?", "pl": "Gdzie jest muzeum?" }] },
+      { "text": "Pytanie *c'è?* wymawiasz z intonacją w górę. Szyk się nie zmienia.", "examples": [{ "it": "C'è una farmacia qui vicino?", "pl": "Czy jest tu w pobliżu apteka?" }] },
+      { "text": "Blisko czegoś to *vicino a*, a daleko od czegoś *lontano da*. Przyimek łączy się z rodzajnikiem.", "examples": [{ "it": "vicino alla stazione, lontano dal museo", "pl": "blisko dworca, daleko od muzeum" }] }
+    ]
+  },
+  "exercises": [
+    { "id": "citta.e01", "type": "choice", "q": "Która forma pasuje?", "it": "___ un bar in piazza.", "pl": "Na placu jest bar.", "options": ["C'è", "Ci sono", "È"], "answer": 0, "why": "Jeden bar, więc *c'è*." },
+    { "id": "citta.e02", "type": "choice", "q": "Która forma pasuje?", "it": "___ due farmacie.", "pl": "Są dwie apteki.", "options": ["Ci sono", "C'è", "Sono"], "answer": 0, "why": "Dwie apteki to liczba mnoga, więc *ci sono*." },
+    { "id": "citta.e03", "type": "listen", "it": "Il museo è a sinistra, vicino alla piazza.", "options": ["Muzeum jest po lewej, blisko placu.", "Muzeum jest po prawej, blisko placu.", "Muzeum jest daleko od placu."], "answer": 0, "why": "*A sinistra* to „po lewej”, a *vicino* to „blisko”." },
+    { "id": "citta.e04", "type": "gap", "it": "___ il bagno?", "pl": "Gdzie jest toaleta?", "answers": ["Dov'è", "Dove è"], "why": "*Dove* i *è* łączą się w *dov'è*." },
+    { "id": "citta.e05", "type": "choice", "q": "Ktoś mówi „sempre dritto”. Dokąd idziesz?", "optLang": "pl", "options": ["Cały czas prosto", "W prawo", "Z powrotem"], "answer": 0, "why": "*Dritto* to „prosto”, a *destra* to „prawo”." },
+    { "id": "citta.e06", "type": "gap", "it": "La farmacia è vicino ___ stazione.", "pl": "Apteka jest blisko dworca.", "hint": "a + la", "answers": ["alla"], "why": "Po *vicino* stoi *a*, które łączy się z *la* w *alla*." },
+    { "id": "citta.e07", "type": "order", "pl": "Czy jest tu w pobliżu apteka?", "words": ["C'è", "una", "farmacia", "qui", "vicino"], "answers": ["C'è una farmacia qui vicino", "Qui vicino c'è una farmacia"], "why": "Pytasz o jakąkolwiek aptekę, więc *una farmacia*." },
+    { "id": "citta.e08", "type": "gap", "it": "In città ___ tre musei.", "pl": "W mieście są trzy muzea.", "answers": ["ci sono"], "why": "Trzy muzea to liczba mnoga, więc *ci sono* (dwa słowa)." },
+    { "id": "citta.e09", "type": "translate", "pl": "Gdzie jest muzeum?", "answers": ["Dov'è il museo?", "Dove è il museo?"], "needs": ["citta.museo"], "why": "Pytasz o konkretne muzeum, więc *il museo*." },
+    { "id": "citta.e10", "type": "translate", "pl": "Czy to daleko?", "answers": ["È lontano?"], "needs": ["citta.lontano"], "why": "Wystarczy *è* z akcentem i intonacja pytania." },
+    { "id": "citta.e11", "type": "translate", "pl": "Bar jest po prawej.", "answers": ["Il bar è a destra.", "Il bar è sulla destra."], "needs": ["citta.destra"], "why": "„Po prawej” to *a destra*, bez rodzajnika." }
+  ],
+  "phrases": [
+    { "id": "citta.f01", "it": ["Scusi, dov'è il bagno?", "Mi scusi, dov'è il bagno?"], "pl": "Przepraszam, gdzie jest toaleta?", "pron": "SKU-zi, do-WE il BA-nio" },
+    { "id": "citta.f02", "it": ["C'è una farmacia qui vicino?"], "pl": "Czy jest tu w pobliżu apteka?", "pron": "cze U-na far-ma-CZI-a kui wi-CZI-no" },
+    { "id": "citta.f03", "it": ["È lontano da qui?"], "pl": "Czy to daleko stąd?", "pron": "e lon-TA-no da kui" },
+    { "id": "citta.f04", "it": ["Sempre dritto e poi a destra."], "pl": "Cały czas prosto, a potem w prawo.", "pron": "SEM-pre DRIT-to e poj a DES-tra" },
+    { "id": "citta.f05", "it": ["Può ripetere, per favore?"], "pl": "Czy może pan powtórzyć?", "pron": "puo ri-PE-te-re, per fa-WO-re" },
+    { "id": "citta.f06", "it": ["Il museo è a sinistra."], "pl": "Muzeum jest po lewej.", "pron": "il mu-ZE-o e a si-NIS-tra" }
+  ],
+  "dialogue": {
+    "id": "citta.d01", "title": "Pytasz o drogę", "scene": "Szukasz muzeum w centrum Bolonii.",
+    "lines": [
+      { "who": "Ty", "ty": true, "it": "Scusi, dov'è il museo?", "pl": "Przepraszam, gdzie jest muzeum?" },
+      { "who": "Signora", "it": "Sempre dritto e poi a sinistra.", "pl": "Cały czas prosto, a potem w lewo." },
+      { "who": "Ty", "ty": true, "it": "È lontano da qui?", "pl": "Czy to daleko stąd?" },
+      { "who": "Signora", "it": "No, è vicino alla piazza. Dieci minuti.", "pl": "Nie, blisko placu. Dziesięć minut." },
+      { "who": "Ty", "ty": true, "it": "C'è un bar in piazza?", "pl": "Czy na placu jest bar?" },
+      { "who": "Signora", "it": "Sì, ci sono due bar.", "pl": "Tak, są dwa bary." },
+      { "who": "Ty", "ty": true, "it": "Perfetto. Grazie, arrivederci!", "pl": "Świetnie. Dziękuję, do widzenia!" }
+    ]
+  }
+}

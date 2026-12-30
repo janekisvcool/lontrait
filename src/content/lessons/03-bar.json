@@ -1,0 +1,60 @@
+{
+  "id": "bar", "order": 3, "level": "A0",
+  "title": "W kawiarni", "titleIt": "Al bar",
+  "goal": "Zamówisz śniadanie przy barze i zapłacisz.",
+  "words": [
+    { "id": "bar.caffe", "it": ["il caffè"], "g": "m", "pl": "kawa", "pron": "il kaf-FE", "ex": { "it": "Un caffè, per favore.", "pl": "Poproszę kawę." }, "note": "Zamawiając *un caffè*, dostaniesz espresso." },
+    { "id": "bar.cornetto", "it": ["il cornetto", "la brioche"], "g": "m", "pl": "rogalik", "pron": "il kor-NET-to", "ex": { "it": "Vorrei un cornetto.", "pl": "Chciałbym rogalika." }, "note": "Nazwa zależy od regionu. Na północy częściej usłyszysz *la brioche*." },
+    { "id": "bar.acqua", "it": ["l'acqua"], "g": "f", "pl": "woda", "pron": "LAK-kua", "ex": { "it": "Vorrei un'acqua naturale.", "pl": "Chciałbym wodę niegazowaną." } },
+    { "id": "bar.latte", "it": ["il latte"], "g": "m", "pl": "mleko", "pron": "il LAT-te", "ex": { "it": "Un caffè con latte.", "pl": "Kawa z mlekiem." }, "note": "Po włosku *latte* to samo mleko, nie kawa." },
+    { "id": "bar.te", "it": ["il tè", "il the", "il thè"], "g": "m", "pl": "herbata", "pron": "il te", "ex": { "it": "Un tè al limone.", "pl": "Herbata z cytryną." }, "note": "Akcent odróżnia *tè* („herbata”) od *te* („ciebie”)." },
+    { "id": "bar.succo", "it": ["il succo"], "g": "m", "pl": "sok", "pron": "il SUK-ko", "ex": { "it": "Un succo d'arancia, per favore.", "pl": "Poproszę sok pomarańczowy." } },
+    { "id": "bar.panino", "it": ["il panino"], "g": "m", "pl": "kanapka", "pron": "il pa-NI-no", "ex": { "it": "Un panino al prosciutto.", "pl": "Kanapka z szynką." } },
+    { "id": "bar.zucchero", "it": ["lo zucchero"], "g": "m", "pl": "cukier", "pron": "lo CUK-ke-ro", "ex": { "it": "Senza zucchero, grazie.", "pl": "Bez cukru, dziękuję." }, "note": "Przed *z* stoi *lo*, a nie *il*." },
+    { "id": "bar.vorrei", "it": ["vorrei", "io vorrei"], "pl": "chciałbym", "pron": "wor-REJ", "ex": { "it": "Vorrei un caffè.", "pl": "Chciałbym kawę." }, "note": "Uprzejmiej niż *voglio* („chcę”)." },
+    { "id": "bar.con", "it": ["con"], "pl": "z (czymś)", "pron": "kon", "ex": { "it": "Un tè con latte.", "pl": "Herbata z mlekiem." } },
+    { "id": "bar.senza", "it": ["senza"], "pl": "bez", "pron": "SEN-ca", "ex": { "it": "Un caffè senza zucchero.", "pl": "Kawa bez cukru." } },
+    { "id": "bar.eccoalei", "it": ["ecco a Lei", "ecco"], "pl": "proszę (gdy coś podajesz)", "pron": "EK-ko a lej", "ex": { "it": "Ecco a Lei. – Grazie.", "pl": "Proszę. – Dziękuję." }, "note": "Uprzejmie przy podawaniu pieniędzy. Potocznie wystarczy *ecco*." }
+  ],
+  "grammar": {
+    "title": "Un, uno, una, un'",
+    "points": [
+      { "text": "Po włosku przed rzeczownikiem prawie zawsze stoi rodzajnik. Gdy mówisz o „jakiejś jednej” rzeczy, używasz jednej z czterech form.", "table": [["un", "męski"], ["uno", "męski przed z, s + spółgłoska, gn, ps"], ["una", "żeński"], ["un'", "żeński przed samogłoską"]] },
+      { "text": "Większość słów na *-o* jest męska, a na *-a* żeńska. Słów na *-e* trzeba się nauczyć razem z rodzajnikiem.", "examples": [{ "it": "un panino, una pizza, un latte", "pl": "kanapka, pizza, mleko" }] },
+      { "text": "Apostrof stawiasz tylko w rodzaju żeńskim.", "examples": [{ "it": "un amico, un'amica", "pl": "przyjaciel, przyjaciółka" }] },
+      { "text": "Zamawiasz tak: *vorrei*, rzecz i *per favore*.", "examples": [{ "it": "Vorrei un cornetto, per favore.", "pl": "Poproszę rogalika." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "bar.e01", "type": "choice", "q": "Który rodzajnik pasuje?", "it": "Vorrei ___ caffè.", "pl": "Chciałbym kawę.", "options": ["un", "una", "uno"], "answer": 0, "why": "*Caffè* jest rodzaju męskiego i zaczyna się na zwykłą spółgłoskę, więc *un*." },
+    { "id": "bar.e02", "type": "choice", "q": "Który rodzajnik pasuje?", "it": "___ pizza, per favore.", "pl": "Poproszę pizzę.", "options": ["Una", "Un", "Un'"], "answer": 0, "why": "*Pizza* jest rodzaju żeńskiego. *Un'* stoi tylko przed samogłoską." },
+    { "id": "bar.e03", "type": "gap", "it": "Vorrei ___ acqua naturale.", "pl": "Chciałbym wodę niegazowaną.", "hint": "rodzajnik", "answers": ["un'"], "why": "*Acqua* jest żeńska i zaczyna się na samogłoskę, więc *un'* z apostrofem." },
+    { "id": "bar.e04", "type": "listen", "it": "Un tè senza zucchero, per favore.", "options": ["Poproszę herbatę bez cukru.", "Poproszę herbatę z cukrem.", "Poproszę kawę bez cukru."], "answer": 0, "why": "*Senza* to „bez”, a *con* to „z”." },
+    { "id": "bar.e05", "type": "gap", "it": "Vorrei ___ panino al prosciutto.", "pl": "Chciałbym kanapkę z szynką.", "hint": "rodzajnik", "answers": ["un"], "why": "*Panino* jest męskie i zaczyna się na zwykłą spółgłoskę, więc *un*." },
+    { "id": "bar.e06", "type": "choice", "q": "Który rodzajnik pasuje?", "it": "Marco è ___ studente.", "pl": "Marco jest studentem.", "options": ["uno", "un", "una"], "answer": 0, "why": "*Studente* zaczyna się na *s* i spółgłoskę, więc *uno*." },
+    { "id": "bar.e07", "type": "order", "pl": "Chciałbym kawę bez cukru.", "words": ["Vorrei", "un", "caffè", "senza", "zucchero"], "answers": ["Vorrei un caffè senza zucchero"], "why": "Po *senza* zwykle nie ma rodzajnika." },
+    { "id": "bar.e08", "type": "choice", "q": "Podajesz pieniądze przy kasie. Co mówisz?", "options": ["Ecco a Lei.", "Prego.", "Piacere."], "answer": 0, "why": "*Ecco a Lei* mówisz, gdy coś komuś podajesz. Potocznie wystarczy *ecco*." },
+    { "id": "bar.e09", "type": "translate", "pl": "Chciałbym rogalika.", "answers": ["Vorrei un cornetto.", "Vorrei una brioche."], "needs": ["bar.cornetto", "bar.vorrei"], "why": "Mówisz o jednym, dowolnym rogaliku, więc *un cornetto* albo *una brioche*." },
+    { "id": "bar.e10", "type": "translate", "pl": "Poproszę herbatę z mlekiem.", "answers": ["Un tè con latte, per favore.", "Un tè con il latte, per favore.", "Un tè al latte, per favore.", "Vorrei un tè con latte, per favore.", "Vorrei un tè con latte.", "Per favore, un tè con latte."], "needs": ["bar.te", "bar.con", "bar.latte"], "why": "*Tè* jest męskie, więc *un tè*, a „z” to *con*." },
+    { "id": "bar.e11", "type": "translate", "pl": "Poproszę kawę i kanapkę.", "answers": ["Un caffè e un panino, per favore.", "Vorrei un caffè e un panino, per favore.", "Vorrei un caffè e un panino.", "Per favore, un caffè e un panino."], "needs": ["bar.caffe", "bar.panino"], "why": "Rodzajnik powtarzasz przed każdą rzeczą." }
+  ],
+  "phrases": [
+    { "id": "bar.f01", "it": ["Un caffè, per favore.", "Vorrei un caffè, per favore."], "pl": "Poproszę kawę.", "pron": "un kaf-FE, per fa-WO-re" },
+    { "id": "bar.f02", "it": ["Vorrei un cornetto.", "Vorrei una brioche."], "pl": "Chciałbym rogalika.", "pron": "wor-REJ un kor-NET-to" },
+    { "id": "bar.f03", "it": ["Un'acqua naturale, per favore."], "pl": "Poproszę wodę niegazowaną.", "pron": "un AK-kua na-tu-RA-le, per fa-WO-re" },
+    { "id": "bar.f04", "it": ["Senza zucchero, grazie."], "pl": "Bez cukru, dziękuję.", "pron": "SEN-ca CUK-ke-ro, GRA-cje" },
+    { "id": "bar.f05", "it": ["Quant'è?", "Quanto viene?"], "pl": "Ile płacę?", "pron": "kuan-TE" },
+    { "id": "bar.f06", "it": ["Ecco a Lei.", "Ecco."], "pl": "Proszę. (podajesz pieniądze)", "pron": "EK-ko a lej" }
+  ],
+  "dialogue": {
+    "id": "bar.d01", "title": "Śniadanie przy barze", "scene": "Jest rano. Podchodzisz do baru.",
+    "lines": [
+      { "who": "Barista", "it": "Buongiorno! Mi dica.", "pl": "Dzień dobry! Słucham." },
+      { "who": "Ty", "ty": true, "it": "Buongiorno! Vorrei un caffè e un cornetto.", "pl": "Dzień dobry! Chciałbym kawę i rogalika." },
+      { "who": "Barista", "it": "Con zucchero?", "pl": "Z cukrem?" },
+      { "who": "Ty", "ty": true, "it": "No, senza zucchero, grazie. Quant'è?", "pl": "Nie, bez cukru, dziękuję. Ile płacę?" },
+      { "who": "Barista", "it": "Tre euro.", "pl": "Trzy euro." },
+      { "who": "Ty", "ty": true, "it": "Ecco a Lei. Arrivederci!", "pl": "Proszę. Do widzenia!" }
+    ]
+  }
+}

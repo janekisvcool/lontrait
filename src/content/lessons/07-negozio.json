@@ -1,0 +1,60 @@
+{
+  "id": "negozio", "order": 7, "level": "A1",
+  "title": "Zakupy", "titleIt": "In negozio",
+  "goal": "Zapytasz o cenę, rozmiar i kolor ubrania.",
+  "words": [
+    { "id": "negozio.negozio", "it": ["il negozio"], "g": "m", "pl": "sklep", "pron": "il ne-GO-cjo", "ex": { "it": "Il negozio è aperto.", "pl": "Sklep jest otwarty." } },
+    { "id": "negozio.maglietta", "it": ["la maglietta"], "g": "f", "pl": "koszulka", "pron": "la ma-LJET-ta", "ex": { "it": "Vorrei una maglietta bianca.", "pl": "Chciałbym białą koszulkę." } },
+    { "id": "negozio.scarpe", "it": ["le scarpe"], "g": "f", "plural": true, "pl": "buty", "pron": "le SKAR-pe", "ex": { "it": "Queste scarpe sono belle.", "pl": "Te buty są ładne." } },
+    { "id": "negozio.pantaloni", "it": ["i pantaloni"], "g": "m", "plural": true, "pl": "spodnie", "pron": "i pan-ta-LO-ni", "ex": { "it": "I pantaloni sono neri.", "pl": "Spodnie są czarne." } },
+    { "id": "negozio.taglia", "it": ["la taglia"], "g": "f", "pl": "rozmiar (ubrania)", "pron": "la TA-lja", "ex": { "it": "Che taglia porta?", "pl": "Jaki rozmiar pan nosi?" }, "note": "Rozmiar butów to *il numero*." },
+    { "id": "negozio.costa", "it": ["costa"], "pl": "kosztuje", "pron": "KO-sta", "ex": { "it": "Quanto costa?", "pl": "Ile to kosztuje?" } },
+    { "id": "negozio.questo", "it": ["questo"], "pl": "ten, to", "pron": "KUES-to", "ex": { "it": "Prendo questo.", "pl": "Biorę ten." }, "note": "Odmienia się: *questo, questa, questi, queste*." },
+    { "id": "negozio.rosso", "it": ["rosso"], "pl": "czerwony", "pron": "ROS-so", "ex": { "it": "Un vino rosso.", "pl": "Czerwone wino." } },
+    { "id": "negozio.nero", "it": ["nero"], "pl": "czarny", "pron": "NE-ro", "ex": { "it": "Le scarpe nere.", "pl": "Czarne buty." } },
+    { "id": "negozio.blu", "it": ["blu", "azzurro"], "pl": "niebieski", "pron": "blu", "ex": { "it": "Una maglietta blu.", "pl": "Niebieska koszulka." }, "note": "*Blu* to ciemny niebieski i nigdy się nie odmienia. *Azzurro* to jasny niebieski." },
+    { "id": "negozio.piccolo", "it": ["piccolo"], "pl": "mały", "pron": "PIK-ko-lo", "ex": { "it": "È troppo piccolo.", "pl": "Jest za mały." } },
+    { "id": "negozio.grande", "it": ["grande"], "pl": "duży", "pron": "GRAN-de", "ex": { "it": "Una taglia più grande, per favore.", "pl": "Poproszę większy rozmiar." } }
+  ],
+  "grammar": {
+    "title": "Czerwony, czerwona, czerwone",
+    "points": [
+      { "text": "Przymiotnik na *-o* ma cztery końcówki i zgadza się z rzeczownikiem.", "table": [["il vino rosso", "męski, jeden"], ["la maglietta rossa", "żeński, jeden"], ["i pantaloni rossi", "męski, wiele"], ["le scarpe rosse", "żeński, wiele"]] },
+      { "text": "Przymiotnik na *-e* ma tylko dwie: *grande* i *grandi*.", "examples": [{ "it": "una maglietta grande, due magliette grandi", "pl": "duża koszulka, dwie duże koszulki" }] },
+      { "text": "Kolor stoi po rzeczowniku. *Blu* się nie odmienia.", "examples": [{ "it": "una maglietta blu, i pantaloni blu", "pl": "niebieska koszulka, niebieskie spodnie" }] },
+      { "text": "O cenę jednej rzeczy pytasz *Quanto costa?*, a o kilka rzeczy *Quanto costano?*", "examples": [{ "it": "Quanto costano queste scarpe?", "pl": "Ile kosztują te buty?" }] }
+    ]
+  },
+  "exercises": [
+    { "id": "negozio.e01", "type": "choice", "q": "Która forma pasuje?", "it": "La maglietta è ___.", "pl": "Koszulka jest czerwona.", "options": ["rossa", "rosso", "rosse"], "answer": 0, "why": "*Maglietta* jest żeńska i jest jedna, więc *-a*." },
+    { "id": "negozio.e02", "type": "gap", "it": "Le scarpe sono ___.", "pl": "Buty są czarne.", "hint": "nero", "answers": ["nere"], "why": "*Scarpe* to rodzaj żeński w liczbie mnogiej, więc *-e*." },
+    { "id": "negozio.e03", "type": "choice", "q": "Pytasz o cenę butów. Co powiesz?", "options": ["Quanto costano?", "Quanto costa?", "Quanti anni hai?"], "answer": 0, "why": "Buty są w liczbie mnogiej, więc *costano*." },
+    { "id": "negozio.e04", "type": "gap", "it": "I pantaloni sono ___.", "pl": "Spodnie są małe.", "hint": "piccolo", "answers": ["piccoli"], "why": "*Pantaloni* to rodzaj męski w liczbie mnogiej, więc *-i*." },
+    { "id": "negozio.e05", "type": "listen", "it": "Vorrei una taglia più grande.", "options": ["Chciałbym większy rozmiar.", "Chciałbym mniejszy rozmiar.", "Chciałbym inny kolor."], "answer": 0, "why": "*Più grande* to „większy”." },
+    { "id": "negozio.e06", "type": "gap", "it": "___ maglietta è bella.", "pl": "Ta koszulka jest ładna.", "hint": "questo", "answers": ["Questa"], "why": "*Questo* zgadza się z rzeczownikiem: *questa maglietta*." },
+    { "id": "negozio.e07", "type": "choice", "q": "Która wersja jest poprawna?", "options": ["due magliette blu", "due magliette blue", "due magliette blui"], "answer": 0, "why": "*Blu* nigdy się nie odmienia." },
+    { "id": "negozio.e08", "type": "order", "pl": "Ile kosztuje ta koszulka?", "words": ["Quanto", "costa", "questa", "maglietta"], "answers": ["Quanto costa questa maglietta", "Questa maglietta quanto costa"], "why": "Po *quanto* stoi od razu czasownik." },
+    { "id": "negozio.e09", "type": "translate", "pl": "Chciałbym niebieską koszulkę.", "answers": ["Vorrei una maglietta blu.", "Vorrei una maglietta azzurra."], "needs": ["negozio.maglietta", "negozio.blu"], "why": "Kolor stoi po rzeczowniku. *Blu* to ciemny, a *azzurro* jasny niebieski." },
+    { "id": "negozio.e10", "type": "translate", "pl": "Ile kosztują te buty?", "answers": ["Quanto costano queste scarpe?", "Queste scarpe quanto costano?"], "needs": ["negozio.scarpe", "negozio.costa", "negozio.questo"], "why": "Liczba mnoga w obu miejscach: *costano* i *queste*." },
+    { "id": "negozio.e11", "type": "translate", "pl": "Spodnie są za duże. (troppo)", "answers": ["I pantaloni sono troppo grandi."], "needs": ["negozio.pantaloni", "negozio.grande"], "why": "*Grande* w liczbie mnogiej to *grandi*. *Troppo* przed przymiotnikiem się nie zmienia." }
+  ],
+  "phrases": [
+    { "id": "negozio.f01", "it": ["Quanto costa?"], "pl": "Ile to kosztuje?", "pron": "KUAN-to KO-sta" },
+    { "id": "negozio.f02", "it": ["Vorrei una maglietta blu.", "Vorrei una maglietta azzurra."], "pl": "Chciałbym niebieską koszulkę.", "pron": "wor-REJ U-na ma-LJET-ta blu" },
+    { "id": "negozio.f03", "it": ["Posso provare?", "Posso provarlo?", "Posso provarla?"], "pl": "Czy mogę przymierzyć?", "pron": "POS-so pro-WA-re" },
+    { "id": "negozio.f04", "it": ["È troppo piccolo.", "È troppo piccola."], "pl": "To jest za małe.", "pron": "e TROP-po PIK-ko-lo" },
+    { "id": "negozio.f05", "it": ["Prendo questa."], "pl": "Biorę tę. (koszulkę)", "pron": "PREN-do KUES-ta" },
+    { "id": "negozio.f06", "it": ["Posso pagare con la carta?", "Posso pagare con carta?"], "pl": "Czy mogę zapłacić kartą?", "pron": "POS-so pa-GA-re kon la KAR-ta" }
+  ],
+  "dialogue": {
+    "id": "negozio.d01", "title": "Niebieska koszulka", "scene": "Szukasz koszulki w małym sklepie.",
+    "lines": [
+      { "who": "Commessa", "it": "Buongiorno, posso aiutarla?", "pl": "Dzień dobry, w czym mogę pomóc?" },
+      { "who": "Ty", "ty": true, "it": "Sì, vorrei una maglietta blu.", "pl": "Tak, chciałbym niebieską koszulkę." },
+      { "who": "Commessa", "it": "Che taglia porta?", "pl": "Jaki rozmiar pan nosi?" },
+      { "who": "Ty", "ty": true, "it": "La emme. Quanto costa?", "pl": "M. Ile kosztuje?" },
+      { "who": "Commessa", "it": "Dieci euro.", "pl": "Dziesięć euro." },
+      { "who": "Ty", "ty": true, "it": "Perfetto, prendo questa. Grazie!", "pl": "Świetnie, biorę tę. Dziękuję!" }
+    ]
+  }
+}

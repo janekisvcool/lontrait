@@ -1,0 +1,61 @@
+{
+  "id": "saluti", "order": 1, "level": "A0",
+  "title": "Pierwsze spotkanie", "titleIt": "Primo incontro",
+  "goal": "Przywitasz się, przedstawisz i pożegnasz.",
+  "words": [
+    { "id": "saluti.ciao", "it": ["ciao"], "pl": "cześć", "pron": "czao", "ex": { "it": "Ciao, sono Marco!", "pl": "Cześć, jestem Marco!" }, "note": "Na powitanie i na pożegnanie, do osób, z którymi jesteś na ty." },
+    { "id": "saluti.buongiorno", "it": ["buongiorno", "buon giorno"], "pl": "dzień dobry", "pron": "buon-DŻOR-no", "ex": { "it": "Buongiorno, signora!", "pl": "Dzień dobry pani!" } },
+    { "id": "saluti.buonasera", "it": ["buonasera", "buona sera"], "pl": "dobry wieczór", "pron": "buo-na-SE-ra", "ex": { "it": "Buonasera, signor Rossi.", "pl": "Dobry wieczór, panie Rossi." }, "note": "Włosi mówią tak już od popołudnia." },
+    { "id": "saluti.arrivederci", "it": ["arrivederci"], "pl": "do widzenia", "pron": "ar-ri-we-DER-czi", "ex": { "it": "Grazie, arrivederci!", "pl": "Dziękuję, do widzenia!" } },
+    { "id": "saluti.grazie", "it": ["grazie"], "pl": "dziękuję", "pron": "GRA-cje", "ex": { "it": "Bene, grazie.", "pl": "Dobrze, dziękuję." } },
+    { "id": "saluti.prego", "it": ["prego"], "pl": "proszę (odpowiedź na „dziękuję”)", "pron": "PRE-go", "ex": { "it": "Grazie! – Prego!", "pl": "Dziękuję! – Proszę!" }, "note": "Gdy o coś prosisz, powiedz *per favore*." },
+    { "id": "saluti.perfavore", "it": ["per favore", "per piacere"], "pl": "proszę (gdy o coś prosisz)", "pron": "per fa-WO-re", "ex": { "it": "Un caffè, per favore.", "pl": "Poproszę kawę." } },
+    { "id": "saluti.scusa", "it": ["scusa", "scusami"], "pl": "przepraszam (do kogoś na ty)", "pron": "SKU-za", "ex": { "it": "Scusa, sei Anna?", "pl": "Przepraszam, jesteś Anna?" } },
+    { "id": "saluti.scusi", "it": ["scusi", "mi scusi"], "pl": "przepraszam (do pana lub pani)", "pron": "SKU-zi", "ex": { "it": "Scusi, Lei è italiano?", "pl": "Przepraszam, czy pan jest Włochem?" } },
+    { "id": "saluti.si", "it": ["sì"], "pl": "tak", "pron": "si", "ex": { "it": "Sì, sono Luca.", "pl": "Tak, jestem Luca." }, "note": "Akcent jest ważny: *si* bez akcentu to „się”." },
+    { "id": "saluti.piacere", "it": ["piacere"], "pl": "miło mi (przy poznaniu)", "pron": "pja-CZE-re", "ex": { "it": "Piacere, sono Paolo.", "pl": "Miło mi, jestem Paolo." } },
+    { "id": "saluti.comestai", "it": ["come stai"], "pl": "jak się masz?", "pron": "KO-me staj", "ex": { "it": "Ciao Anna, come stai?", "pl": "Cześć Anno, jak się masz?" } },
+    { "id": "saluti.bene", "it": ["bene"], "pl": "dobrze", "pron": "BE-ne", "ex": { "it": "Sto bene, grazie.", "pl": "Mam się dobrze, dziękuję." } }
+  ],
+  "grammar": {
+    "title": "Jestem, jesteś, jest",
+    "points": [
+      { "text": "Czasownik *essere* znaczy „być”. Na początek wystarczą trzy formy.", "table": [["io sono", "jestem"], ["tu sei", "jesteś"], ["lui / lei è", "on / ona jest"]] },
+      { "text": "Tak jak po polsku, słowo „ja” czy „ty” zwykle pomijasz. Sama forma mówi, o kogo chodzi.", "examples": [{ "it": "Sono Marco.", "pl": "Jestem Marco." }, { "it": "Sei Anna?", "pl": "Jesteś Anna?" }] },
+      { "text": "Uważaj na akcent: *è* znaczy „jest”, a *e* znaczy „i”.", "examples": [{ "it": "Lui è Luca e lei è Sara.", "pl": "On to Luca, a ona to Sara." }] },
+      { "text": "Do pana lub pani mówisz *Lei* i używasz formy *è*.", "examples": [{ "it": "Lei è il signor Rossi?", "pl": "Czy pan to pan Rossi?" }] }
+    ]
+  },
+  "exercises": [
+    { "id": "saluti.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Ciao, io ___ Marco.", "pl": "Cześć, jestem Marco.", "options": ["sono", "sei", "è"], "answer": 0, "why": "Przy *io* („ja”) forma *essere* to *sono*." },
+    { "id": "saluti.e02", "type": "choice", "q": "Wchodzisz rano do sklepu. Co mówisz sprzedawcy?", "options": ["Buongiorno!", "Ciao!", "Arrivederci!"], "answer": 0, "why": "Do nieznajomego dorosłego mówisz *buongiorno*. *Ciao* jest dla osób, z którymi jesteś na ty." },
+    { "id": "saluti.e03", "type": "gap", "it": "Tu ___ Anna?", "pl": "Jesteś Anna?", "hint": "essere", "answers": ["sei"], "why": "Przy *tu* („ty”) forma *essere* to *sei*." },
+    { "id": "saluti.e04", "type": "choice", "q": "Która forma pasuje?", "it": "Lui ___ Luca.", "pl": "On jest Lucą.", "options": ["è", "e", "sei"], "answer": 0, "why": "*è* z akcentem to „jest”. *e* bez akcentu to „i”." },
+    { "id": "saluti.e05", "type": "listen", "it": "Grazie, arrivederci!", "options": ["Dziękuję, do widzenia!", "Dzień dobry, proszę!", "Przepraszam, dobry wieczór!"], "answer": 0, "why": "*Grazie* to „dziękuję”, *arrivederci* to „do widzenia”." },
+    { "id": "saluti.e06", "type": "gap", "it": "Lei ___ Sara.", "pl": "Ona jest Sarą.", "hint": "essere", "answers": ["è"], "why": "Przy *lui* i *lei* piszesz *è* z akcentem. Bez akcentu powstaje *e*, czyli „i”." },
+    { "id": "saluti.e07", "type": "order", "pl": "Dobrze, dziękuję. A ty?", "words": ["Bene", "grazie", "e", "tu"], "answers": ["Bene grazie e tu"], "why": "*E tu?* to dosłownie „i ty?”, czyli „a ty?”. Tu *e* jest bez akcentu." },
+    { "id": "saluti.e08", "type": "choice", "q": "Mówisz do starszej pani „przepraszam”. Co wybierzesz?", "options": ["Scusi", "Scusa", "Prego"], "answer": 0, "why": "*Scusi* to forma grzecznościowa. *Scusa* mówisz do kogoś na ty." },
+    { "id": "saluti.e09", "type": "translate", "pl": "Cześć, jak się masz?", "answers": ["Ciao, come stai?"], "needs": ["saluti.ciao", "saluti.comestai"], "why": "*Come stai?* mówisz do kogoś na ty." },
+    { "id": "saluti.e10", "type": "translate", "pl": "Poproszę kawę. (un caffè)", "answers": ["Un caffè, per favore.", "Per favore, un caffè.", "Un caffè, per piacere."], "needs": ["saluti.perfavore"], "why": "Prosząc o coś, dodajesz *per favore*. *Prego* to odpowiedź na „dziękuję”." },
+    { "id": "saluti.e11", "type": "translate", "pl": "Miło mi, jestem Marco.", "answers": ["Piacere, sono Marco.", "Piacere, io sono Marco."], "needs": ["saluti.piacere"], "why": "*Piacere* mówisz przy poznaniu, a potem *sono* i imię." }
+  ],
+  "phrases": [
+    { "id": "saluti.f01", "it": ["Buongiorno!", "Buon giorno!"], "pl": "Dzień dobry!", "pron": "buon-DŻOR-no" },
+    { "id": "saluti.f02", "it": ["Ciao, come stai?"], "pl": "Cześć, jak się masz?", "pron": "czao, KO-me staj" },
+    { "id": "saluti.f03", "it": ["Bene, grazie. E tu?", "Sto bene, grazie. E tu?"], "pl": "Dobrze, dziękuję. A ty?", "pron": "BE-ne, GRA-cje. e tu" },
+    { "id": "saluti.f04", "it": ["Piacere, sono Marco."], "pl": "Miło mi, jestem Marco.", "pron": "pja-CZE-re, SO-no MAR-ko" },
+    { "id": "saluti.f05", "it": ["Scusi, Lei è italiano?"], "pl": "Przepraszam, czy pan jest Włochem?", "pron": "SKU-zi, lej e i-ta-LJA-no" },
+    { "id": "saluti.f06", "it": ["Grazie, arrivederci!"], "pl": "Dziękuję, do widzenia!", "pron": "GRA-cje, ar-ri-we-DER-czi" }
+  ],
+  "dialogue": {
+    "id": "saluti.d01", "title": "Na kursie włoskiego", "scene": "Spotykasz Annę przed pierwszymi zajęciami.",
+    "lines": [
+      { "who": "Anna", "it": "Ciao! Sei Marco?", "pl": "Cześć! Jesteś Marco?" },
+      { "who": "Ty", "ty": true, "it": "Sì, sono Marco. E tu?", "pl": "Tak, jestem Marco. A ty?" },
+      { "who": "Anna", "it": "Sono Anna. Piacere!", "pl": "Jestem Anna. Miło mi!" },
+      { "who": "Ty", "ty": true, "it": "Piacere! Come stai?", "pl": "Miło mi! Jak się masz?" },
+      { "who": "Anna", "it": "Bene, grazie. E tu?", "pl": "Dobrze, dziękuję. A ty?" },
+      { "who": "Ty", "ty": true, "it": "Bene, grazie!", "pl": "Dobrze, dziękuję!" }
+    ]
+  }
+}
