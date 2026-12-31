@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig(({ mode }) => ({
-  // Ścieżki względne: aplikacja działa pod dowolnym adresem, także login.github.io/lontra/
+  // Ścieżki względne: aplikacja działa pod dowolnym adresem, także login.github.io/lontrait/
   base: './',
   plugins: [
     react(),

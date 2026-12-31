@@ -4,10 +4,10 @@
 1. Załóż konto na https://github.com/signup.
 2. Pobierz i otwórz program GitHub Desktop: https://desktop.github.com. Zaloguj się w nim.
 3. Wybierz **File → Add Local Repository**, wskaż rozpakowany folder `lontra` i kliknij **Add Repository**.
-4. Kliknij **Publish repository**. W polu nazwy wpisz `lontra`, **odznacz „Keep this code private”** i zatwierdź. Kod będzie publiczny; Twoich postępów w nim nie ma.
-5. Na github.com otwórz repozytorium `lontra`, potem **Settings → Pages**. W polu **Source** wybierz **GitHub Actions**.
+4. Kliknij **Publish repository**. W polu nazwy wpisz `lontrait`, **odznacz „Keep this code private”** i zatwierdź. Kod będzie publiczny; Twoich postępów w nim nie ma.
+5. Na github.com otwórz repozytorium `lontrait`, potem **Settings → Pages**. W polu **Source** wybierz **GitHub Actions**.
 6. Otwórz zakładkę **Actions → Publikacja → Run workflow**. Pierwsza próba, uruchomiona przed krokiem 5, mogła się nie udać. To normalne.
-7. Po chwili przy zadaniu pojawi się zielony znak. Adres aplikacji: `https://TWOJ-LOGIN.github.io/lontra/`.
+7. Po chwili przy zadaniu pojawi się zielony znak. Adres aplikacji: `https://janekisvcool.github.io/lontrait/`.
 
 Późniejsze zmiany publikują się same po kliknięciu **Push origin** w GitHub Desktop.
 
