@@ -3,3 +3,4 @@ dist
 dist-podglad
 *.log
 .DS_Store
+public/glos/*.tmp

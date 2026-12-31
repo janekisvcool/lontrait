@@ -41,7 +41,6 @@ describe('sesja', () => {
     }
     expect(day).toBeGreaterThan(120)
     expect(lessons.every((l) => !l.reading || st.texts[l.id])).toBe(true)
-    console.log('dni nauki do końca kursu:', day)
     // Po kursie zostają powtórki.
     expect(buildSession(st, lessons, evening(day + 5)).length).toBeGreaterThan(5)
   })
