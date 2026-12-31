@@ -1,0 +1,86 @@
+{
+  "id": "opinioni", "order": 33, "level": "B1",
+  "title": "Opinie", "titleIt": "Secondo me",
+  "goal": "Powiesz, co myślisz na jakiś temat, i grzecznie się z kimś nie zgodzisz.",
+  "words": [
+    { "id": "opinioni.opinione", "it": ["l'opinione", "il parere"], "g": "f", "pl": "opinia, zdanie na jakiś temat", "pron": "lo-pi-NJO-ne", "ex": { "it": "Mi interessa la tua opinione.", "pl": "Interesuje mnie twoja opinia." }, "note": "To samo znaczy *il parere*: *vorrei un tuo parere*, czyli „chciałbym poznać twoje zdanie”." },
+    { "id": "opinioni.secondome", "it": ["secondo me", "a mio parere", "per me", "a mio avviso", "a parer mio"], "pl": "moim zdaniem", "pron": "se-KON-do me", "ex": { "it": "Secondo me è una buona idea.", "pl": "Moim zdaniem to dobry pomysł." }, "note": "„Twoim zdaniem” to *secondo te*, „jego zdaniem” to *secondo lui*." },
+    { "id": "opinioni.ritenere", "it": ["ritenere"], "pl": "uważać, sądzić (oficjalniej)", "pron": "ri-te-NE-re", "ex": { "it": "Molti ritengono che il problema sia un altro.", "pl": "Wielu uważa, że problem jest gdzie indziej." }, "note": "Odmienia się jak *tenere*: *ritengo*, *ritieni*, *ritiene*." },
+    { "id": "opinioni.sembrare", "it": ["sembrare", "parere"], "pl": "wydawać się (jakimś)", "pron": "sem-BRA-re", "ex": { "it": "Il tuo piano sembra perfetto.", "pl": "Twój plan wydaje się idealny." }, "note": "„Wydaje mi się” to *mi sembra*." },
+    { "id": "opinioni.dubitare", "it": ["dubitare"], "pl": "wątpić", "pron": "du-bi-TA-re", "ex": { "it": "Dubito della sua sincerità.", "pl": "Wątpię w jego szczerość." }, "note": "„Wątpić w coś” to *dubitare di qualcosa*." },
+    { "id": "opinioni.ragione", "it": ["avere ragione"], "pl": "mieć rację", "pron": "a-WE-re ra-DŻO-ne", "ex": { "it": "Hai ragione, scusami.", "pl": "Masz rację, przepraszam." } },
+    { "id": "opinioni.torto", "it": ["avere torto", "non avere ragione"], "pl": "nie mieć racji", "pron": "a-WE-re TOR-to", "ex": { "it": "Mio padre non ha mai torto.", "pl": "Mój ojciec zawsze ma rację." } },
+    { "id": "opinioni.accordo", "it": ["essere d'accordo"], "pl": "zgadzać się (mieć to samo zdanie)", "pron": "ES-se-re dak-KOR-do", "ex": { "it": "Non sono d'accordo con te.", "pl": "Nie zgadzam się z tobą." } },
+    { "id": "opinioni.convincere", "it": ["convincere"], "pl": "przekonać (kogoś)", "pron": "kon-WIN-cze-re", "ex": { "it": "Mi hai convinto.", "pl": "Przekonałeś mnie." }, "note": "Imiesłów jest nieregularny: *convinto*." },
+    { "id": "opinioni.cambiareidea", "it": ["cambiare idea"], "pl": "zmienić zdanie", "pron": "kam-BJA-re i-DE-a", "ex": { "it": "Ha cambiato idea all'ultimo momento.", "pl": "W ostatniej chwili zmienił zdanie." }, "note": "Bez rodzajnika, bo to stałe wyrażenie." },
+    { "id": "opinioni.vantaggio", "it": ["il vantaggio", "il pregio", "il beneficio"], "g": "m", "pl": "zaleta, korzyść (rozwiązania, sytuacji)", "pron": "il wan-TAD-dżo", "ex": { "it": "Il vantaggio è che risparmi tempo.", "pl": "Zaletą jest to, że oszczędzasz czas." } },
+    { "id": "opinioni.svantaggio", "it": ["lo svantaggio", "il difetto", "il lato negativo"], "g": "m", "pl": "minus, zła strona (rozwiązania, sytuacji)", "pron": "lo zwan-TAD-dżo", "ex": { "it": "L'unico svantaggio è il prezzo.", "pl": "Jedynym minusem jest cena." }, "note": "Rodzajnik *lo*, bo słowo zaczyna się od *s* i spółgłoski." },
+    { "id": "opinioni.dipendere", "it": ["dipendere"], "pl": "zależeć (od czegoś)", "pron": "di-PEN-de-re", "ex": { "it": "Dipende dal tempo.", "pl": "To zależy od pogody." }, "note": "Polskie „od” to tutaj *da*. Samo *Dipende!* znaczy „To zależy!”." },
+    { "id": "opinioni.esagerare", "it": ["esagerare"], "pl": "przesadzać", "pron": "e-za-dże-RA-re", "ex": { "it": "Dai, non esagerare!", "pl": "No weź, nie przesadzaj!" } }
+  ],
+  "grammar": {
+    "title": "Myślę, że: congiuntivo",
+    "points": [
+      { "text": "Po polsku mówisz tak samo „wiem, że on pracuje” i „myślę, że on pracuje”. Włoski rozróżnia fakt i opinię. Po „myślę, że” czasownik przechodzi w inny tryb, *congiuntivo*.", "examples": [{ "it": "So che Anna lavora molto.", "pl": "Wiem, że Anna dużo pracuje. (fakt)" }, { "it": "Penso che Anna lavori molto.", "pl": "Myślę, że Anna dużo pracuje. (opinia)" }] },
+      { "text": "Sposób na zapamiętanie: samogłoska się zamienia. Czasowniki na *-are* dostają *-i*, a te na *-ere* i *-ire* dostają *-a*. Formy *io*, *tu* i *lui / lei* są takie same.", "table": [["che io / tu / lui parli", "że mówię / mówisz / mówi"], ["che noi parliamo", "że mówimy"], ["che voi parliate", "że mówicie"], ["che loro parlino", "że mówią"], ["che lui prenda, che loro prendano", "że bierze, że biorą"], ["che lui dorma, che loro dormano", "że śpi, że śpią"], ["che lui capisca, che loro capiscano", "że rozumie, że rozumieją"]] },
+      { "text": "Dwa najważniejsze czasowniki mają własne formy.", "table": [["che io / tu / lui sia", "że jestem / jesteś / jest"], ["che noi siamo, voi siate, loro siano", "że jesteśmy, jesteście, są"], ["che io / tu / lui abbia", "że mam / masz / ma"], ["che noi abbiamo, voi abbiate, loro abbiano", "że mamy, macie, mają"]] },
+      { "text": "*Congiuntivo* stoi po *penso che*, *credo che*, *mi sembra che*, *dubito che*. Zwykły tryb zostaje po *so che*, *sono sicuro che*, *è vero che*, a także po *secondo me*.", "examples": [{ "it": "Mi sembra che sia tardi.", "pl": "Wydaje mi się, że jest późno." }, { "it": "Secondo me è tardi.", "pl": "Moim zdaniem jest późno." }] },
+      { "text": "Skoro trzy formy brzmią identycznie, często dodajesz zaimek, zwłaszcza *tu*.", "examples": [{ "it": "Credo che tu abbia ragione.", "pl": "Sądzę, że masz rację." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "opinioni.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Penso che Marco ___ ragione.", "pl": "Myślę, że Marco ma rację.", "options": ["abbia", "ha", "abbiano"], "answer": 0, "why": "Po *penso che* stoi *congiuntivo*, a przy jednej osobie forma *avere* to *abbia*." },
+    { "id": "opinioni.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Secondo me questo film ___ noioso.", "pl": "Moim zdaniem ten film jest nudny.", "options": ["è", "sia", "essere"], "answer": 0, "why": "Po *secondo me* nie ma *che*, więc zostaje zwykły tryb." },
+    { "id": "opinioni.e03", "type": "gap", "it": "Credo che il museo ___ alle nove.", "pl": "Sądzę, że muzeum otwierają o dziewiątej.", "hint": "aprire", "answers": ["apra"], "why": "Czasowniki na *-ire* dostają w *congiuntivo* końcówkę *-a*." },
+    { "id": "opinioni.e04", "type": "listen", "it": "Mi sembra che tu esageri un po'.", "options": ["Wydaje mi się, że trochę przesadzasz.", "Wydaje mi się, że ona trochę przesadza.", "Nie wydaje mi się, żebyś przesadzał."], "answer": 0, "why": "Forma *esageri* pasuje do kilku osób, dlatego o znaczeniu decyduje *tu*." },
+    { "id": "opinioni.e05", "type": "gap", "it": "Mi sembra che i ragazzi ___ troppo.", "pl": "Wydaje mi się, że chłopcy za dużo pracują.", "hint": "lavorare", "answers": ["lavorino"], "why": "Przy *loro* czasowniki na *-are* kończą się w *congiuntivo* na *-ino*." },
+    { "id": "opinioni.e06", "type": "choice", "q": "Które słowo pasuje do tej formy czasownika?", "it": "___ che Anna abita a Roma.", "pl": "Tak, na pewno: Anna mieszka w Rzymie.", "options": ["So", "Dubito", "Mi sembra"], "answer": 0, "why": "*Abita* to zwykły tryb, a ten stoi po pewnej wiedzy: *so che*. Po pozostałych byłoby *abiti*." },
+    { "id": "opinioni.e07", "type": "gap", "it": "Penso che voi ___ stanchi.", "pl": "Myślę, że jesteście zmęczeni.", "hint": "essere", "answers": ["siate"], "why": "Przy *voi* forma *essere* w *congiuntivo* to *siate*." },
+    { "id": "opinioni.e08", "type": "order", "pl": "Nie sądzę, żeby on wszystko rozumiał.", "words": ["Non", "credo", "che", "lui", "capisca", "tutto"], "answers": ["Non credo che lui capisca tutto"], "why": "Zaprzeczona opinia też wymaga *congiuntivo*: *capisca*, nie *capisce*." },
+    { "id": "opinioni.e09", "type": "gap", "it": "Dubito che il treno ___ in orario.", "pl": "Wątpię, żeby pociąg odjechał punktualnie.", "hint": "partire", "answers": ["parta"], "why": "*Dubito che* wyraża niepewność, więc *congiuntivo*, a w czasownikach na *-ire* końcówka *-a*." },
+    { "id": "opinioni.e10", "type": "rewrite", "q": "Zacznij zdanie od *penso che*.", "it": "Questo vino costa troppo.", "pl": "To wino za dużo kosztuje. → Myślę, że to wino za dużo kosztuje.", "answers": ["Penso che questo vino costi troppo.", "Io penso che questo vino costi troppo.", "Penso che costi troppo questo vino."], "why": "*Costare* jest na *-are*, więc po *penso che* zmienia *-a* na *-i*." },
+    { "id": "opinioni.e11", "type": "rewrite", "q": "Zacznij zdanie od *credo che*.", "it": "Secondo me hai torto.", "pl": "Moim zdaniem nie masz racji. → Sądzę, że nie masz racji.", "answers": ["Credo che tu abbia torto.", "Io credo che tu abbia torto.", "Credo che abbia torto tu.", "Credo che tu non abbia ragione."], "why": "Po *credo che* zwykłe *hai* zmienia się w *abbia*, a zaimek *tu* pokazuje, o kogo chodzi." },
+    { "id": "opinioni.e12", "type": "translate", "pl": "Nie sądzę, żeby to było łatwe.", "answers": ["Non credo che sia facile.", "Non penso che sia facile.", "Io non credo che sia facile.", "Io non penso che sia facile.", "Non credo che questo sia facile.", "Non penso che questo sia facile.", "Non credo che ciò sia facile.", "Non mi sembra che sia facile.", "Non credo che sia semplice.", "Non penso che sia semplice."], "why": "Polskie „żeby było” to tutaj *che* i *congiuntivo* czasownika *essere*, czyli *sia*." }
+  ],
+  "phrases": [
+    { "id": "opinioni.f01", "it": ["Secondo me hai ragione."], "pl": "Moim zdaniem masz rację.", "pron": "se-KON-do me aj ra-DŻO-ne" },
+    { "id": "opinioni.f02", "it": ["Non sono d'accordo con te."], "pl": "Nie zgadzam się z tobą.", "pron": "non SO-no dak-KOR-do kon te" },
+    { "id": "opinioni.f03", "it": ["Penso che sia una buona idea."], "pl": "Myślę, że to dobry pomysł.", "pron": "PEN-so ke SI-a U-na BUO-na i-DE-a" },
+    { "id": "opinioni.f04", "it": ["Mi sembra che costi troppo."], "pl": "Wydaje mi się, że to za dużo kosztuje.", "pron": "mi SEM-bra ke KOS-ti TROP-po" },
+    { "id": "opinioni.f05", "it": ["Dipende. Tu che cosa ne pensi?"], "pl": "To zależy. A ty co o tym myślisz?", "pron": "di-PEN-de. tu ke KO-za ne PEN-si" },
+    { "id": "opinioni.f06", "it": ["Va bene, mi hai convinto."], "pl": "No dobrze, przekonałeś mnie.", "pron": "wa BE-ne, mi aj kon-WIN-to" }
+  ],
+  "reading": {
+    "id": "opinioni.r01", "title": "La piazza senza macchine",
+    "parts": [
+      { "it": "Da un mese nella piazza del nostro paese non passano più le macchine. Il sindaco è contento, gli abitanti un po' meno.", "pl": "Od miesiąca przez plac w naszym miasteczku nie jeżdżą już samochody. Burmistrz jest zadowolony, mieszkańcy trochę mniej." },
+      { "it": "Il signor Carlo, che ha un negozio di scarpe, è furioso: «Penso che sia un errore. I clienti vogliono parcheggiare davanti alla porta!»", "pl": "Pan Carlo, który ma sklep z butami, jest wściekły: „Myślę, że to błąd. Klienci chcą parkować pod drzwiami!”" },
+      { "it": "La farmacista non è d'accordo: «Mi sembra che la gente resti di più in centro. Prima avevano tutti fretta».", "pl": "Farmaceutka się nie zgadza: „Wydaje mi się, że ludzie zostają w centrum dłużej. Wcześniej wszystkim się spieszyło”." },
+      { "it": "I ragazzi credono che il progetto abbia solo vantaggi: meno rumore, più tavolini, aria pulita.", "pl": "Młodzi sądzą, że projekt ma same zalety: mniej hałasu, więcej stolików, czyste powietrze." },
+      { "it": "La signora Rosa, novant'anni, ha un'opinione tutta sua: «Dubito che il problema siano le macchine. Il problema è che nessuno si ferma a parlare».", "pl": "Pani Rosa, lat dziewięćdziesiąt, ma swoje własne zdanie: „Wątpię, żeby problemem były samochody. Problem w tym, że nikt się nie zatrzymuje, żeby porozmawiać”." },
+      { "it": "Così ogni pomeriggio porta una sedia in mezzo alla piazza e aspetta. Il primo giorno era da sola. Dopo una settimana le sedie erano dieci.", "pl": "Dlatego co dzień po południu wynosi krzesło na środek placu i czeka. Pierwszego dnia była sama. Po tygodniu krzeseł było dziesięć." },
+      { "it": "Ieri ne ho contate ventitré. Su una c'era il signor Carlo, che parlava di scarpe con due turisti.", "pl": "Wczoraj naliczyłem ich dwadzieścia trzy. Na jednym siedział pan Carlo, który rozmawiał z dwojgiem turystów o butach." },
+      { "it": "«Non ho cambiato idea», mi ha detto piano. «Però quei due hanno comprato gli stivali.»", "pl": "„Nie zmieniłem zdania”, powiedział mi po cichu. „Ale tych dwoje kupiło kozaki”." }
+    ],
+    "questions": [
+      { "id": "opinioni.q01", "q": "Dlaczego pan Carlo był przeciwny zmianie?", "options": ["Bał się, że straci klientów.", "Przeszkadzał mu hałas.", "Nie lubił burmistrza."], "answer": 0, "why": "Uważa, że klienci chcą parkować przed sklepem: *davanti alla porta*." },
+      { "id": "opinioni.q02", "q": "Co według pani Rosy jest prawdziwym problemem?", "options": ["Ludzie ze sobą nie rozmawiają.", "W centrum jest za dużo samochodów.", "Na placu brakuje stolików."], "answer": 0, "why": "Mówi: *nessuno si ferma a parlare*, czyli nikt się nie zatrzymuje, żeby porozmawiać." },
+      { "id": "opinioni.q03", "q": "Co można wywnioskować z ostatniego fragmentu?", "options": ["Pan Carlo powoli zaczyna widzieć korzyści, choć nie chce się przyznać.", "Pan Carlo zamyka sklep i wyjeżdża.", "Pan Carlo przekonał burmistrza do swojego zdania."], "answer": 0, "why": "Mówi, że zdania nie zmienił, ale siedzi na placu i sprzedał tam buty." }
+    ]
+  },
+  "dialogue": {
+    "id": "opinioni.d01", "title": "Dom czy biuro?", "scene": "Matteo od niedawna pracuje z domu. Rozmawiacie o tym przy kawie.",
+    "lines": [
+      { "who": "Matteo", "it": "Secondo me lavorare da casa è fantastico. Tu che cosa ne pensi?", "pl": "Moim zdaniem praca z domu jest fantastyczna. A ty co o tym myślisz?" },
+      { "who": "Ty", "ty": true, "it": "Dipende. Penso che abbia anche qualche svantaggio.", "pl": "To zależy. Myślę, że ma też kilka minusów." },
+      { "who": "Matteo", "it": "Per esempio?", "pl": "Na przykład?" },
+      { "who": "Ty", "ty": true, "it": "Mi sembra che la gente lavori di più e parli di meno.", "pl": "Wydaje mi się, że ludzie więcej pracują, a mniej rozmawiają." },
+      { "who": "Matteo", "it": "Esageri! Io parlo con i colleghi tutto il giorno.", "pl": "Przesadzasz! Ja rozmawiam z kolegami cały dzień." },
+      { "who": "Ty", "ty": true, "it": "Sì, in videochiamata. Non credo che sia la stessa cosa.", "pl": "Tak, przez wideo. Nie sądzę, żeby to było to samo." },
+      { "who": "Matteo", "it": "Forse hai ragione. Però risparmio due ore di treno al giorno.", "pl": "Może masz rację. Ale oszczędzam dwie godziny dziennie na pociągu." },
+      { "who": "Ty", "ty": true, "it": "Questo è un bel vantaggio, sono d'accordo.", "pl": "To duża zaleta, zgadzam się." },
+      { "who": "Matteo", "it": "E poi il caffè di casa mia è migliore.", "pl": "A poza tym kawa u mnie w domu jest lepsza." },
+      { "who": "Ty", "ty": true, "it": "Ne dubito! Allora perché ci vediamo sempre al bar?", "pl": "Wątpię! To dlaczego zawsze spotykamy się w barze?" }
+    ]
+  }
+}

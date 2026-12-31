@@ -29,8 +29,8 @@ export function App() {
           : tab === 'lessons' ? <Lessons onLesson={setLesson} />
           : tab === 'speaking' ? <Speaking onFocus={setBusy} /> : <Progress />}
       </main>
-      {!busy && <nav aria-label="Główne menu" className="flex shrink-0 border-t border-line bg-card pb-[env(safe-area-inset-bottom)] md:w-28 md:flex-col md:justify-center md:gap-2 md:border-t-0 md:border-r md:pl-[env(safe-area-inset-left)]">
-        {TABS.map(([id, name, icon]) => { const on = tab === id; return <button key={id} type="button" aria-current={on ? 'page' : undefined} onClick={() => { setTab(id); setLesson(null) }} className={`flex min-h-16 flex-1 flex-col items-center justify-center gap-0.5 text-sm md:min-h-20 md:flex-none ${on ? 'font-bold text-main' : 'text-soft'}`}><Icon name={icon} size={26} />{name}</button> })}
+      {!busy && <nav aria-label="Główne menu" className="flex shrink-0 border-t border-line bg-bg pb-[env(safe-area-inset-bottom)] md:w-24 md:flex-col md:justify-center md:gap-2 md:border-t-0 md:border-r md:pl-[env(safe-area-inset-left)]">
+        {TABS.map(([id, name, icon]) => { const on = tab === id; return <button key={id} type="button" aria-current={on ? 'page' : undefined} onClick={() => { setTab(id); setLesson(null) }} className={`flex min-h-16 flex-1 flex-col items-center justify-center gap-0.5 text-sm md:min-h-20 md:flex-none ${on ? 'font-semibold text-main' : 'text-soft'}`}><Icon name={icon} size={26} />{name}</button> })}
       </nav>}
     </div>
   )

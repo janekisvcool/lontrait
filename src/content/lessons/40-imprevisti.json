@@ -1,0 +1,83 @@
+{
+  "id": "imprevisti", "order": 40, "level": "B1",
+  "title": "Kłopoty w podróży", "titleIt": "Imprevisti",
+  "goal": "Poradzisz sobie, gdy pociąg nie przyjedzie, i opowiesz potem, jak wybrnąłeś z kłopotów.",
+  "words": [
+    { "id": "imprevisti.farcela", "it": ["farcela", "riuscirci", "riuscire"], "pl": "dać radę", "pron": "FAR-cze-la", "ex": { "it": "Non ti preoccupare, ce la facciamo.", "pl": "Nie martw się, damy radę." } },
+    { "id": "imprevisti.andarsene", "it": ["andarsene", "andare via"], "pl": "pójść sobie, wynieść się skądś", "pron": "an-DAR-se-ne", "ex": { "it": "È tardi, me ne vado.", "pl": "Jest późno, idę sobie." } },
+    { "id": "imprevisti.cavarsela", "it": ["cavarsela", "arrangiarsi"], "pl": "wybrnąć, radzić sobie całkiem nieźle", "pron": "ka-WAR-se-la", "ex": { "it": "Con il francese me la cavo.", "pl": "Z francuskim jakoś sobie radzę." } },
+    { "id": "imprevisti.prendersela", "it": ["prendersela", "offendersi"], "pl": "obrazić się, wziąć coś do siebie", "pron": "PREN-der-se-la", "ex": { "it": "Dai, non te la prendere!", "pl": "No co ty, nie obrażaj się!" }, "note": "Znaczy też „przejmować się”: *non te la prendere* to również „nie przejmuj się”." },
+    { "id": "imprevisti.imprevisto", "it": ["l'imprevisto", "il contrattempo", "l'inconveniente"], "g": "m", "pl": "nieprzewidziany kłopot", "pron": "lim-pre-WIS-to", "ex": { "it": "Scusa il ritardo, ho avuto un imprevisto.", "pl": "Przepraszam za spóźnienie, coś mi nagle wypadło." } },
+    { "id": "imprevisti.guasto", "it": ["il guasto"], "g": "m", "pl": "awaria (maszyny, pociągu)", "pron": "il GUAS-to", "ex": { "it": "Il treno è fermo per un guasto.", "pl": "Pociąg stoi z powodu awarii." }, "note": "Przymiotnik jest taki sam: *l'ascensore è guasto*, czyli „winda jest zepsuta”." },
+    { "id": "imprevisti.sciopero", "it": ["lo sciopero"], "g": "m", "pl": "strajk", "pron": "lo SZO-pe-ro", "ex": { "it": "Venerdì c'è sciopero dei treni.", "pl": "W piątek jest strajk na kolei." } },
+    { "id": "imprevisti.coincidenza", "it": ["la coincidenza"], "g": "f", "pl": "połączenie (pociąg, na który się przesiadasz)", "pron": "la ko-in-czi-DEN-ca", "ex": { "it": "Ho perso la coincidenza per Bari.", "pl": "Uciekł mi pociąg do Bari, na który miałem się przesiąść." }, "note": "Znaczy też „zbieg okoliczności”: *Che coincidenza!*" },
+    { "id": "imprevisti.cancellare", "it": ["cancellare", "annullare"], "pl": "odwołać (np. lot)", "pron": "kan-czel-LA-re", "ex": { "it": "Hanno cancellato il volo delle otto.", "pl": "Odwołali lot o ósmej." } },
+    { "id": "imprevisti.rimborso", "it": ["il rimborso"], "g": "m", "pl": "zwrot pieniędzy", "pron": "il rim-BOR-so", "ex": { "it": "Ho diritto a un rimborso?", "pl": "Czy należy mi się zwrot pieniędzy?" } },
+    { "id": "imprevisti.reclamo", "it": ["il reclamo"], "g": "m", "pl": "reklamacja, skarga", "pron": "il re-KLA-mo", "ex": { "it": "Vorrei fare un reclamo.", "pl": "Chciałbym złożyć reklamację." }, "note": "Fałszywy przyjaciel: reklama w telewizji to *la pubblicità*." },
+    { "id": "imprevisti.sportello", "it": ["lo sportello"], "g": "m", "pl": "okienko (na dworcu, w urzędzie)", "pron": "lo spor-TEL-lo", "ex": { "it": "Deve chiedere allo sportello numero tre.", "pl": "Musi pan zapytać w okienku numer trzy." } },
+    { "id": "imprevisti.bloccato", "it": ["rimanere bloccato", "restare bloccato"], "pl": "utknąć (o mężczyźnie)", "pron": "ri-ma-NE-re blok-KA-to", "ex": { "it": "Sono rimasto bloccato in aeroporto.", "pl": "Utknąłem na lotnisku." } },
+    { "id": "imprevisti.smarrire", "it": ["smarrire", "perdere"], "pl": "zgubić (oficjalnie, np. bagaż)", "pron": "zmar-RI-re", "ex": { "it": "La compagnia ha smarrito la mia valigia.", "pl": "Linia lotnicza zgubiła moją walizkę." } }
+  ],
+  "grammar": {
+    "title": "Dam radę, idę sobie: farcela, andarsene",
+    "points": [
+      { "text": "Niektóre czasowniki mają na stałe doczepione dwa małe słowa i dzięki nim znaczą coś nowego. *Fare* to „robić”, a *farcela* to „dać radę”. Tych słówek nie tłumacz osobno, naucz się całości.", "table": [["farcela", "dać radę"], ["andarsene", "pójść sobie"], ["cavarsela", "poradzić sobie, wybrnąć"], ["prendersela (con)", "obrazić się (na)"]] },
+      { "text": "W *farcela* początek *ce la* nigdy się nie zmienia. Po *a* możesz dodać bezokolicznik.", "table": [["ce la faccio", "daję radę"], ["ce la fai", "dajesz radę"], ["ce la fa", "daje radę"], ["ce la facciamo", "dajemy radę"], ["ce la fate", "dajecie radę"], ["ce la fanno", "dają radę"]], "examples": [{ "it": "Non ce la faccio a finire oggi.", "pl": "Nie dam rady skończyć dzisiaj." }] },
+      { "text": "W pozostałych pierwsze słówko zmienia się razem z osobą, jak w czasownikach zwrotnych. *Mi, ti, si* przechodzą w *me, te, se*.", "table": [["me ne vado / me la cavo", "ja"], ["te ne vai / te la cavi", "ty"], ["se ne va / se la cava", "on, ona"], ["ce ne andiamo / ce la caviamo", "my"], ["ve ne andate / ve la cavate", "wy"], ["se ne vanno / se la cavano", "oni"]] },
+      { "text": "W czasie przeszłym imiesłów przy *la* zawsze kończy się na *-a*. Przy *andarsene* zgadza się z osobą.", "examples": [{ "it": "Ce l'ho fatta!", "pl": "Udało mi się! Dałem radę!" }, { "it": "Marco se l'è presa.", "pl": "Marco się obraził." }, { "it": "Anna se n'è andata.", "pl": "Anna sobie poszła." }] },
+      { "text": "Z bezokolicznikiem i w poleceniach słówka doczepiasz na końcu. Po *non* mogą stać też przed bezokolicznikiem.", "examples": [{ "it": "Devo andarmene.", "pl": "Muszę sobie iść." }, { "it": "Vattene!", "pl": "Idź sobie!" }, { "it": "Non prendertela! / Non te la prendere!", "pl": "Nie obrażaj się!" }] }
+    ]
+  },
+  "exercises": [
+    { "id": "imprevisti.e01", "type": "choice", "q": "Które słówka pasują?", "it": "Sono stanchissimo, non ___ faccio più.", "pl": "Jestem wykończony, już nie daję rady.", "options": ["ci la", "ce la", "ce lo"], "answer": 1, "why": "Przed *la* zamiast *ci* stoi *ce*, a całość *ce la* jest niezmienna." },
+    { "id": "imprevisti.e02", "type": "choice", "q": "Które słówka pasują?", "it": "È tardi, io ___ vado.", "pl": "Jest późno, idę sobie.", "options": ["me ne", "mi ne", "se ne"], "answer": 0, "why": "Przy „ja” zwrotne *mi* zmienia się przed *ne* w *me*." },
+    { "id": "imprevisti.e03", "type": "choice", "q": "Która forma pasuje?", "it": "È stato difficile, ma ce l'abbiamo ___!", "pl": "Było trudno, ale daliśmy radę!", "options": ["fatto", "fatti", "fatta"], "answer": 2, "why": "Imiesłów zgadza się z *la*, a nie z osobą, dlatego zawsze *fatta*." },
+    { "id": "imprevisti.e04", "type": "gap", "it": "In italiano ___ cavi bene.", "pl": "Po włosku całkiem nieźle sobie radzisz.", "hint": "cavarsela", "answers": ["te la"], "why": "Przy „ty” zwrotne *ti* zmienia się przed *la* w *te*." },
+    { "id": "imprevisti.e05", "type": "listen", "it": "Marta se n'è andata senza salutare.", "options": ["Marta przyszła, ale nikogo nie zastała.", "Marta obraziła się, bo nikt się nie przywitał.", "Marta poszła sobie bez pożegnania."], "answer": 2, "why": "*Se n'è andata* to *andarsene* w czasie przeszłym, a *salutare* to także „pożegnać się”." },
+    { "id": "imprevisti.e06", "type": "gap", "it": "Alle dieci se ne sono ___ tutti.", "pl": "O dziesiątej wszyscy sobie poszli.", "hint": "andarsene", "answers": ["andati"], "why": "Z *essere* imiesłów zgadza się z osobą, a *tutti* to liczba mnoga: *andati*." },
+    { "id": "imprevisti.e07", "type": "gap", "it": "Non ce la faccio ___ portare tutto da solo.", "pl": "Nie dam rady nieść wszystkiego sam.", "answers": ["a"], "why": "*Farcela* łączy się z bezokolicznikiem za pomocą *a*." },
+    { "id": "imprevisti.e08", "type": "gap", "it": "Era solo uno scherzo, ma lui se l'è ___.", "pl": "To był tylko żart, ale on się obraził.", "hint": "prendersela", "answers": ["presa"], "why": "Imiesłów od *prendere* to *preso*, ale tutaj zgadza się ze słówkiem *la*, więc nawet o mężczyźnie mówisz *se l'è presa*." },
+    { "id": "imprevisti.e09", "type": "order", "pl": "Dasz radę przyjść jutro?", "words": ["Ce", "la", "fai", "a", "venire", "domani"], "answers": ["Ce la fai a venire domani", "Domani ce la fai a venire"], "why": "Po *ce la fai* bezokolicznik wymaga przyimka *a*." },
+    { "id": "imprevisti.e10", "type": "rewrite", "q": "Opowiedz, że to już się stało (passato prossimo).", "it": "Me la cavo da solo.", "pl": "Poradziłem sobie sam.", "answers": ["Me la sono cavata da solo.", "Me la sono cavata da sola.", "Io me la sono cavata da solo."], "why": "Czasowniki ze słówkiem zwrotnym łączą się z *essere*, a imiesłów zgadza się z *la*: *cavata*." },
+    { "id": "imprevisti.e11", "type": "translate", "pl": "Muszę sobie iść (użyj: andarsene).", "answers": ["Devo andarmene.", "Me ne devo andare.", "Devo andarmene via.", "Io devo andarmene.", "Io me ne devo andare."], "needs": ["imprevisti.andarsene"], "why": "Słówka mogą stać na końcu bezokolicznika albo przed odmienionym *devo*, ale zawsze razem." },
+    { "id": "imprevisti.e12", "type": "translate", "pl": "Pociąg był spóźniony, ale dałem radę (użyj: farcela).", "answers": ["Il treno era in ritardo, ma ce l'ho fatta.", "Il treno era in ritardo, però ce l'ho fatta.", "Il treno aveva ritardo, ma ce l'ho fatta.", "Il treno è arrivato in ritardo, ma ce l'ho fatta.", "Il treno ha fatto ritardo, ma ce l'ho fatta."], "needs": ["imprevisti.farcela"], "why": "Przed *ho* słówko *la* traci samogłoskę: *ce l'ho fatta*." }
+  ],
+  "phrases": [
+    { "id": "imprevisti.f01", "it": ["Ce la faccio, grazie."], "pl": "Dam radę, dziękuję.", "pron": "cze la FAT-czo, GRA-cje" },
+    { "id": "imprevisti.f02", "it": ["Ce l'abbiamo fatta!"], "pl": "Udało nam się!", "pron": "cze lab-BJA-mo FAT-ta" },
+    { "id": "imprevisti.f03", "it": ["Ho perso la coincidenza. Cosa posso fare?"], "pl": "Uciekła mi przesiadka. Co mogę zrobić?", "pron": "o PER-so la ko-in-czi-DEN-ca. KO-za POS-so FA-re" },
+    { "id": "imprevisti.f04", "it": ["Vorrei chiedere un rimborso."], "pl": "Chciałbym prosić o zwrot pieniędzy.", "pron": "wor-REJ KJE-de-re un rim-BOR-so" },
+    { "id": "imprevisti.f05", "it": ["Non te la prendere, può succedere."], "pl": "Nie przejmuj się, to się zdarza.", "pron": "non te la PREN-de-re, puo sut-CZE-de-re" },
+    { "id": "imprevisti.f06", "it": ["Adesso me ne vado, è tardi."], "pl": "Idę już, jest późno.", "pron": "a-DES-so me ne WA-do, e TAR-di" }
+  ],
+  "reading": {
+    "id": "imprevisti.r01", "title": "Una notte in stazione",
+    "parts": [
+      { "it": "L'estate scorsa sono rimasto bloccato per una notte in una piccola stazione della Calabria. Il mio treno aveva avuto un guasto e avevo perso l'ultima coincidenza.", "pl": "Zeszłego lata utknąłem na jedną noc na małej stacji w Kalabrii. Mój pociąg miał awarię i uciekła mi ostatnia przesiadka." },
+      { "it": "Lo sportello era chiuso, i bar anche, e il telefono si stava scaricando. All'inizio me la sono presa con tutti: con le ferrovie, con il caldo, perfino con la mia valigia.", "pl": "Okienko było zamknięte, bary też, a telefon się rozładowywał. Na początku byłem zły na wszystkich: na kolej, na upał, nawet na swoją walizkę." },
+      { "it": "Sulla panchina accanto c'era una signora anziana con una borsa enorme. «La prima volta non è facile», mi ha detto, «ma vedrai che ce la fai.» Poi ha tirato fuori pane, formaggio e due bicchieri.", "pl": "Na ławce obok siedziała starsza pani z ogromną torbą. „Za pierwszym razem nie jest łatwo”, powiedziała mi, „ale zobaczysz, dasz radę”. Potem wyjęła chleb, ser i dwie szklanki." },
+      { "it": "Abbiamo parlato fino all'alba. Mi ha raccontato che prendeva quel treno ogni mese per andare a trovare il figlio, e che gli imprevisti erano ormai la parte più interessante del viaggio.", "pl": "Rozmawialiśmy do świtu. Opowiedziała mi, że jeździ tym pociągiem co miesiąc do syna i że nieprzewidziane kłopoty stały się już najciekawszą częścią podróży." },
+      { "it": "Alle sei è arrivato il mio treno e lei se n'è andata nella direzione opposta. Potevo chiedere un rimborso, ma non l'ho mai fatto. In fondo, quella cena non era compresa nel biglietto.", "pl": "O szóstej przyjechał mój pociąg, a ona odjechała w przeciwną stronę. Mogłem wystąpić o zwrot pieniędzy, ale nigdy tego nie zrobiłem. W końcu tamta kolacja nie była wliczona w cenę biletu." }
+    ],
+    "questions": [
+      { "id": "imprevisti.q01", "q": "Dlaczego narrator spędził noc na stacji?", "options": ["Zgubił walizkę.", "Był strajk kolei.", "Uciekł mu ostatni pociąg na przesiadkę."], "answer": 2, "why": "*Avevo perso l'ultima coincidenza*, a przyczyną była awaria: *un guasto*." },
+      { "id": "imprevisti.q02", "q": "Skąd starsza pani miała tyle spokoju?", "options": ["Pracowała na kolei.", "Często jeździła tą trasą i była przyzwyczajona do kłopotów.", "Mieszkała tuż obok stacji."], "answer": 1, "why": "Jeździła tam *ogni mese*, a nieprzewidziane kłopoty zdążyła nawet polubić." },
+      { "id": "imprevisti.q03", "q": "Dlaczego narrator nie wystąpił o zwrot pieniędzy?", "options": ["Uznał, że w sumie wygrał na tej przygodzie.", "Okienko wciąż było zamknięte.", "Nie wiedział, że ma takie prawo."], "answer": 0, "why": "Ostatnie zdanie to żart: kolacja i rozmowa były prezentem, za który nie zapłacił." }
+    ]
+  },
+  "dialogue": {
+    "id": "imprevisti.d01", "title": "Przesiadka w Bolonii", "scene": "Twój pociąg przyjechał z godzinnym opóźnieniem. Podchodzisz do okienka na dworcu.",
+    "lines": [
+      { "who": "Impiegata", "it": "Buonasera, mi dica.", "pl": "Dobry wieczór, słucham pana." },
+      { "who": "Ty", "ty": true, "it": "Buonasera. Ho perso la coincidenza per Ancona.", "pl": "Dobry wieczór. Uciekła mi przesiadka do Ankony." },
+      { "who": "Impiegata", "it": "Mi dispiace, c'è stato un guasto sulla linea.", "pl": "Przykro mi, była awaria na linii." },
+      { "who": "Ty", "ty": true, "it": "Ce la faccio ad arrivare stasera?", "pl": "Dam radę dojechać dziś wieczorem?" },
+      { "who": "Impiegata", "it": "Sì, c'è un treno alle 21:10, ma deve cambiare a Rimini.", "pl": "Tak, jest pociąg o 21:10, ale musi się pan przesiąść w Rimini." },
+      { "who": "Ty", "ty": true, "it": "Va bene, me la cavo. Devo pagare un altro biglietto?", "pl": "Dobrze, poradzę sobie. Czy muszę płacić za nowy bilet?" },
+      { "who": "Impiegata", "it": "No, il Suo è ancora valido. E può chiedere un rimborso.", "pl": "Nie, pański jest nadal ważny. I może pan wystąpić o zwrot pieniędzy." },
+      { "who": "Ty", "ty": true, "it": "Ottimo. A chi devo presentare il reclamo?", "pl": "Świetnie. Komu mam złożyć reklamację?" },
+      { "who": "Impiegata", "it": "Può farlo sul nostro sito. Mi scusi ancora per il ritardo.", "pl": "Może pan to zrobić na naszej stronie. Jeszcze raz przepraszam za opóźnienie." },
+      { "who": "Ty", "ty": true, "it": "Non fa niente, non me la prendo. Grazie mille!", "pl": "Nic nie szkodzi, nie gniewam się. Bardzo dziękuję!" }
+    ]
+  }
+}

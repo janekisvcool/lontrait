@@ -1,0 +1,83 @@
+{
+  "id": "rimpianti", "order": 38, "level": "B1",
+  "title": "Żale i niewykorzystane szanse", "titleIt": "Rimpianti",
+  "goal": "Powiesz, co zrobiłbyś inaczej, i wytłumaczysz, dlaczego coś się nie udało.",
+  "words": [
+    { "id": "rimpianti.rimpianto", "it": ["il rimpianto"], "g": "m", "pl": "żal (za tym, czego się nie zrobiło)", "pron": "il rim-PJAN-to", "ex": { "it": "Ho un solo rimpianto: non ho mai imparato a suonare.", "pl": "Żałuję tylko jednego: nigdy nie nauczyłem się grać na żadnym instrumencie." }, "note": "*Rimpianto* dotyczy tego, czego nie zrobiłeś, *rimorso* tego, co zrobiłeś źle." },
+    { "id": "rimpianti.rimorso", "it": ["il rimorso"], "g": "m", "pl": "wyrzut sumienia", "pron": "il ri-MOR-so", "ex": { "it": "Ho detto una cosa cattiva e adesso provo rimorso.", "pl": "Powiedziałem coś niemiłego i teraz mam wyrzuty sumienia." } },
+    { "id": "rimpianti.pentirsi", "it": ["pentirsi"], "pl": "żałować swojego czynu (czasownik zwrotny)", "pron": "pen-TIR-si", "ex": { "it": "Mi sono pentito di quelle parole.", "pl": "Pożałowałem tych słów." }, "note": "Zawsze z *di*: *mi pento di tutto*." },
+    { "id": "rimpianti.rimpiangere", "it": ["rimpiangere"], "pl": "wspominać z żalem, tęsknić za tym, co minęło", "pron": "rim-PJAN-dże-re", "ex": { "it": "Mio nonno rimpiange la vita in campagna.", "pl": "Mój dziadek z żalem wspomina życie na wsi." } },
+    { "id": "rimpianti.occasione", "it": ["l'occasione", "l'opportunità"], "g": "f", "pl": "okazja, szansa", "pron": "lok-ka-ZJO-ne", "ex": { "it": "È stata un'occasione perduta.", "pl": "To była stracona szansa." } },
+    { "id": "rimpianti.scelta", "it": ["la scelta"], "g": "f", "pl": "wybór", "pron": "la SZEL-ta", "ex": { "it": "Per me è stata la scelta giusta.", "pl": "Dla mnie to był słuszny wybór." } },
+    { "id": "rimpianti.rinunciare", "it": ["rinunciare"], "pl": "zrezygnować", "pron": "ri-nun-CZA-re", "ex": { "it": "Ho rinunciato al viaggio.", "pl": "Zrezygnowałem z podróży." }, "note": "Po polsku „z czegoś”, po włosku *a qualcosa*." },
+    { "id": "rimpianti.rifiutare", "it": ["rifiutare"], "pl": "odmówić, odrzucić", "pron": "ri-fju-TA-re", "ex": { "it": "Ha rifiutato un ottimo posto di lavoro.", "pl": "Odrzucił świetną posadę." } },
+    { "id": "rimpianti.accettare", "it": ["accettare"], "pl": "przyjąć (np. propozycję)", "pron": "at-czet-TA-re", "ex": { "it": "Avrei dovuto accettare il tuo aiuto.", "pl": "Powinienem był przyjąć twoją pomoc." } },
+    { "id": "rimpianti.esitare", "it": ["esitare"], "pl": "wahać się", "pron": "e-zi-TA-re", "ex": { "it": "Ho esitato troppo e ho perso l'occasione.", "pl": "Za długo się wahałem i straciłem okazję." }, "note": "Po włosku ten czasownik nie jest zwrotny." },
+    { "id": "rimpianti.ormai", "it": ["ormai"], "pl": "już (i nic się na to nie poradzi)", "pron": "or-MAJ", "ex": { "it": "Ormai è tardi per cambiare tutto.", "pl": "Teraz jest już za późno, żeby wszystko zmienić." } },
+    { "id": "rimpianti.sbaglio", "it": ["lo sbaglio", "l'errore"], "g": "m", "pl": "błąd, pomyłka", "pron": "lo ZBA-ljo", "ex": { "it": "È stato uno sbaglio partire così presto.", "pl": "Wyjazd tak wcześnie to był błąd." } },
+    { "id": "rimpianti.scusarsi", "it": ["scusarsi", "chiedere scusa"], "pl": "przeprosić (kogoś)", "pron": "sku-ZAR-si", "ex": { "it": "Mi sarei scusato subito, ma lei era già andata via.", "pl": "Od razu bym przeprosił, ale ona już sobie poszła." } },
+    { "id": "rimpianti.retta", "it": ["dare retta", "dare ascolto"], "pl": "posłuchać kogoś, jego rady (wyrażenie z dare)", "pron": "DA-re RET-ta", "ex": { "it": "Avrei dovuto dare retta a mia sorella.", "pl": "Powinienem był posłuchać siostry." }, "note": "Łączy się z *a*: *dammi retta*, czyli „posłuchaj mnie”." }
+  ],
+  "grammar": {
+    "title": "Zrobiłbym wtedy: condizionale passato",
+    "points": [
+      { "text": "Po polsku „pomógłbym ci” może dotyczyć jutra albo wczoraj. Po włosku to dwie różne formy. Dopóki coś jest jeszcze możliwe, używasz *condizionale presente*. Gdy szansa minęła, używasz *condizionale passato*.", "examples": [{ "it": "Ti aiuterei, ma domani lavoro.", "pl": "Pomógłbym ci, ale jutro pracuję." }, { "it": "Ti avrei aiutato, ma ieri lavoravo.", "pl": "Pomógłbym ci, ale wczoraj pracowałem." }] },
+      { "text": "Budowa: *avere* albo *essere* w condizionale i imiesłów. Wybór między *avere* a *essere* jest taki sam jak w passato prossimo.", "table": [["avrei comprato", "kupiłbym"], ["avresti comprato", "kupiłbyś"], ["avrebbe comprato", "kupiłby, kupiłaby"], ["avremmo comprato", "kupilibyśmy"], ["avreste comprato", "kupilibyście"], ["avrebbero comprato", "kupiliby"]] },
+      { "text": "Z *essere* końcówka imiesłowu zależy od osoby, tak jak w *sono andato, sono andata*.", "table": [["sarei andato / andata", "poszedłbym / poszłabym"], ["saresti andato / andata", "poszedłbyś / poszłabyś"], ["sarebbe andato / andata", "poszedłby / poszłaby"], ["saremmo andati / andate", "poszlibyśmy / poszłybyśmy"], ["sareste andati / andate", "poszlibyście / poszłybyście"], ["sarebbero andati / andate", "poszliby / poszłyby"]] },
+      { "text": "Najbardziej przydatne są trzy zwroty z bezokolicznikiem. Służą do żalu, wyrzutów i niespełnionych planów.", "table": [["avrei dovuto", "powinienem był"], ["avrei potuto", "mogłem był"], ["avrei voluto", "chciałem (ale się nie udało)"]], "examples": [{ "it": "Avresti dovuto dirmelo prima.", "pl": "Powinieneś był mi to powiedzieć wcześniej." }] },
+      { "text": "Po *volere*, *dovere*, *potere* bezokolicznik taki jak *andare* lub *partire* zwykle przyciąga *essere*: *sarei dovuto partire*. W mowie często usłyszysz też *avrei dovuto partire* i to również jest przyjęte." }
+    ]
+  },
+  "exercises": [
+    { "id": "rimpianti.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Ti ___ ieri, ma non avevo il tuo numero.", "pl": "Zadzwoniłbym do ciebie wczoraj, ale nie miałem twojego numeru.", "options": ["avrei chiamato", "chiamerei", "sarei chiamato"], "answer": 0, "why": "Wczoraj już minęło, więc potrzebne jest condizionale passato, a *chiamare* łączy się z *avere*." },
+    { "id": "rimpianti.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Noi ___ venuti volentieri, ma eravamo malati.", "pl": "Chętnie byśmy przyszli, ale byliśmy chorzy.", "options": ["avremmo", "saremmo", "saremo"], "answer": 1, "why": "*Venire* łączy się z *essere*. *Saremmo* z dwoma *m* to „byśmy”, a *saremo* to czas przyszły." },
+    { "id": "rimpianti.e03", "type": "choice", "q": "Co to znaczy?", "it": "Avrei dovuto ascoltarti.", "options": ["Muszę cię posłuchać.", "Powinieneś był mnie posłuchać.", "Powinienem był cię posłuchać."], "answer": 2, "optLang": "pl", "why": "*Avrei* to forma „ja”, a *ti* na końcu bezokolicznika to „ciebie”." },
+    { "id": "rimpianti.e04", "type": "gap", "it": "Io ___ comprato quella casa, ma costava troppo.", "pl": "Kupiłbym ten dom, ale był za drogi.", "hint": "avere", "answers": ["avrei"], "why": "Dom nie został kupiony, więc *avere* stoi w condizionale: *avrei*." },
+    { "id": "rimpianti.e05", "type": "listen", "it": "Avrei voluto salutarti, ma eri già partito.", "options": ["Chciałem się z tobą pożegnać, ale już wyjechałeś.", "Chciałbym się z tobą pożegnać, zanim wyjedziesz.", "Chciałeś się ze mną pożegnać, ale już wyjechałem."], "answer": 0, "why": "*Avrei voluto* mówi o planie, który się nie udał, a *eri partito* o tym, co stało się wcześniej." },
+    { "id": "rimpianti.e06", "type": "gap", "it": "Avresti ___ dirmelo subito.", "pl": "Powinieneś był mi to od razu powiedzieć.", "hint": "dovere", "answers": ["dovuto"], "why": "„Powinieneś był” to *avresti* i imiesłów od *dovere*, czyli *dovuto*." },
+    { "id": "rimpianti.e07", "type": "gap", "it": "Anna sarebbe ___ prima, ma aspettava sua sorella.", "pl": "Anna wyjechałaby wcześniej, ale czekała na siostrę.", "hint": "partire", "answers": ["partita"], "why": "Z *essere* imiesłów zgadza się z osobą: Anna to kobieta, więc *partita*." },
+    { "id": "rimpianti.e08", "type": "gap", "it": "Ci ___ restare di più, ma dovevamo tornare.", "pl": "Chętnie zostalibyśmy dłużej, ale musieliśmy wracać.", "hint": "piacere", "answers": ["sarebbe piaciuto"], "why": "*Piacere* łączy się z *essere*, a podobało się „zostać”, czyli jedna rzecz, więc stoi liczba pojedyncza: *ci sarebbe piaciuto*." },
+    { "id": "rimpianti.e09", "type": "order", "pl": "Mogłem był przyjąć tę pracę.", "words": ["Avrei", "potuto", "accettare", "quel", "lavoro"], "answers": ["Avrei potuto accettare quel lavoro"], "why": "Po *avrei potuto* od razu stoi bezokolicznik, bez żadnego przyimka." },
+    { "id": "rimpianti.e10", "type": "rewrite", "q": "Powiedz to samo o wczorajszym dniu. Zacznij od *Sarei*.", "it": "Verrei con voi, ma devo lavorare.", "pl": "Poszedłbym z wami, ale musiałem pracować.", "answers": ["Sarei venuto con voi, ma dovevo lavorare.", "Sarei venuto con voi, ma ho dovuto lavorare.", "Sarei venuta con voi, ma dovevo lavorare.", "Sarei venuta con voi, ma ho dovuto lavorare.", "Sarei venuto con voi ieri, ma dovevo lavorare."], "why": "*Verrei* zmienia się w *sarei venuto*, bo szansa minęła, a *devo* przechodzi w czas przeszły." },
+    { "id": "rimpianti.e11", "type": "translate", "pl": "Powinienem był odmówić.", "answers": ["Avrei dovuto rifiutare.", "Avrei dovuto rifiutarmi.", "Avrei dovuto dire di no.", "Mi sarei dovuto rifiutare.", "Io avrei dovuto rifiutare.", "Avrei dovuto dire no."], "needs": ["rimpianti.rifiutare"], "why": "„Powinienem był” to *avrei dovuto*, a zaraz po nim bezokolicznik." },
+    { "id": "rimpianti.e12", "type": "translate", "pl": "Poszedłbym do kina, ale byłem zmęczony.", "answers": ["Sarei andato al cinema, ma ero stanco.", "Sarei andato al cinema, però ero stanco.", "Sarei andata al cinema, ma ero stanca.", "Sarei andata al cinema, però ero stanca.", "Io sarei andato al cinema, ma ero stanco."], "why": "Niespełniony plan to *sarei andato*, a powód, czyli stan w tle, stoi w imperfetto: *ero*." }
+  ],
+  "phrases": [
+    { "id": "rimpianti.f01", "it": ["Avrei dovuto pensarci prima."], "pl": "Powinienem był pomyśleć o tym wcześniej.", "pron": "aw-REJ do-WU-to pen-SAR-czi PRI-ma" },
+    { "id": "rimpianti.f02", "it": ["Avresti potuto dirmelo!"], "pl": "Mogłeś mi to powiedzieć!", "pron": "aw-RES-ti po-TU-to DIR-me-lo" },
+    { "id": "rimpianti.f03", "it": ["Sarei venuto volentieri, ma non potevo."], "pl": "Chętnie bym przyszedł, ale nie mogłem.", "pron": "sa-REJ we-NU-to wo-len-TJE-ri, ma non po-TE-wo" },
+    { "id": "rimpianti.f04", "it": ["Al posto tuo avrei fatto lo stesso."], "pl": "Na twoim miejscu zrobiłbym to samo.", "pron": "al POS-to TU-o aw-REJ FAT-to lo STES-so" },
+    { "id": "rimpianti.f05", "it": ["Ormai è andata così."], "pl": "Trudno, stało się.", "pron": "or-MAJ e an-DA-ta ko-ZI" },
+    { "id": "rimpianti.f06", "it": ["Non mi pento di niente."], "pl": "Niczego nie żałuję.", "pron": "non mi PEN-to di NJEN-te" }
+  ],
+  "reading": {
+    "id": "rimpianti.r01", "title": "Il biglietto nel cassetto",
+    "parts": [
+      { "it": "Ettore ha settantotto anni e fa ancora il barbiere in un paese di collina. In un cassetto, tra le forbici e i pettini, tiene un vecchio biglietto del treno per Lisbona.", "pl": "Ettore ma siedemdziesiąt osiem lat i nadal jest fryzjerem w miasteczku na wzgórzu. W szufladzie, między nożyczkami a grzebieniami, trzyma stary bilet na pociąg do Lizbony." },
+      { "it": "Da giovane suonava il clarinetto e un'orchestra portoghese gli aveva offerto un posto. «Sarei dovuto partire un lunedì mattina», racconta. «Ma la domenica sera ho avuto paura e ho rinunciato.»", "pl": "W młodości grał na klarnecie i portugalska orkiestra zaproponowała mu miejsce. „Miałem wyjechać w poniedziałek rano”, opowiada. „Ale w niedzielę wieczorem przestraszyłem się i zrezygnowałem”." },
+      { "it": "Per anni ha pensato a quell'occasione perduta. Avrebbe visto il mondo, avrebbe imparato un'altra lingua, forse sarebbe diventato famoso.", "pl": "Przez lata myślał o tej straconej szansie. Zobaczyłby świat, nauczyłby się innego języka, może stałby się sławny." },
+      { "it": "Un giorno un cliente gli ha chiesto se si era pentito della sua scelta. «Un rimpianto ce l'ho», ha risposto Ettore. «Però a Lisbona non avrei conosciuto mia moglie: proprio quel lunedì è entrata qui per chiedere un'informazione.»", "pl": "Pewnego dnia klient zapytał go, czy pożałował swojego wyboru. „Jeden żal mam”, odpowiedział Ettore. „Ale w Lizbonie nie poznałbym żony: właśnie w tamten poniedziałek weszła tutaj, żeby o coś zapytać”." },
+      { "it": "Oggi Ettore insegna musica ai bambini del paese. Quando uno di loro esita prima di un concerto, lui apre il cassetto e gli mostra il biglietto. Poi dice soltanto: «Vai. Io lo so come ci si sente dopo.»", "pl": "Dziś Ettore uczy muzyki dzieci z miasteczka. Kiedy któreś z nich waha się przed koncertem, otwiera szufladę i pokazuje mu bilet. Potem mówi tylko: „Idź. Ja wiem, jak człowiek czuje się potem”." }
+    ],
+    "questions": [
+      { "id": "rimpianti.q01", "q": "Dlaczego Ettore nie pojechał do Lizbony?", "options": ["Spóźnił się na pociąg.", "Zabrakło mu odwagi.", "Zakochał się dzień wcześniej."], "answer": 1, "why": "*Ho avuto paura e ho rinunciato*: przestraszył się wieczorem przed wyjazdem. Żonę poznał dopiero następnego dnia." },
+      { "id": "rimpianti.q02", "q": "Co dobrego wynikło z tego, że został?", "options": ["Poznał swoją żonę.", "Został sławnym muzykiem.", "Nauczył się portugalskiego."], "answer": 0, "why": "*A Lisbona non avrei conosciuto mia moglie*. Pozostałe rzeczy tylko mogłyby się zdarzyć, na co wskazuje condizionale." },
+      { "id": "rimpianti.q03", "q": "Po co Ettore pokazuje dzieciom bilet?", "options": ["Żeby zachęcić je do podróży pociągiem.", "Żeby pochwalić się dawnym talentem.", "Żeby nie zrezygnowały ze strachu, tak jak on."], "answer": 2, "why": "Pokazuje go dziecku, które się waha, i mówi *vai*. Wie, jak czuje się ktoś, kto zrezygnował." }
+    ]
+  },
+  "dialogue": {
+    "id": "rimpianti.d01", "title": "Oferta z Bolonii", "scene": "Siedzisz z Giulią na tarasie. Rozmowa schodzi na pracę, której kiedyś nie przyjąłeś.",
+    "lines": [
+      { "who": "Giulia", "it": "Ma è vero che ti avevano offerto un lavoro a Bologna?", "pl": "Czy to prawda, że proponowano ci pracę w Bolonii?" },
+      { "who": "Ty", "ty": true, "it": "Sì, tre anni fa. E io ho rifiutato.", "pl": "Tak, trzy lata temu. A ja odmówiłem." },
+      { "who": "Giulia", "it": "Davvero? Io avrei accettato subito!", "pl": "Naprawdę? Ja przyjęłabym od razu!" },
+      { "who": "Ty", "ty": true, "it": "Avrei voluto, ma mio padre stava male.", "pl": "Chciałem, ale mój ojciec był chory." },
+      { "who": "Giulia", "it": "Capisco. Avresti potuto chiedere un po' di tempo, però.", "pl": "Rozumiem. Ale mogłeś poprosić o trochę czasu." },
+      { "who": "Ty", "ty": true, "it": "Hai ragione, avrei dovuto spiegare la situazione.", "pl": "Masz rację, powinienem był wyjaśnić sytuację." },
+      { "who": "Giulia", "it": "E adesso te ne penti?", "pl": "I teraz tego żałujesz?" },
+      { "who": "Ty", "ty": true, "it": "Un po'. Ma altrimenti non avrei passato quei mesi con mio padre.", "pl": "Trochę. Ale inaczej nie spędziłbym tych miesięcy z ojcem." },
+      { "who": "Giulia", "it": "Allora non è stato uno sbaglio. E poi Bologna è sempre lì!", "pl": "W takim razie to nie był błąd. A poza tym Bolonia wciąż tam jest!" },
+      { "who": "Ty", "ty": true, "it": "Infatti. La prossima volta non esito, te lo prometto.", "pl": "No właśnie. Następnym razem się nie zawaham, obiecuję ci." }
+    ]
+  }
+}

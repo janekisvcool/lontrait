@@ -37,14 +37,25 @@ export const exerciseSchema = z.discriminatedUnion('type', [
   z.strictObject({ ...base, type: z.literal('translate'), pl: text, answers: z.array(text).min(1) }),
   /** Ułożenie zdania z kafelków. `answers[0]` musi zużyć wszystkie kafelki. */
   z.strictObject({ ...base, type: z.literal('order'), pl: text, words: z.array(text).min(3), answers: z.array(text).min(1) }),
+  /** Przekształcenie zdania według polecenia, np. na stronę bierną. */
+  z.strictObject({ ...base, type: z.literal('rewrite'), q: text, it: text, pl: text, answers: z.array(text).min(1) }),
   /** Ze słuchu: wybór znaczenia po polsku. */
   z.strictObject({ ...base, type: z.literal('listen'), it: text, options: z.array(text).min(2).max(4), answer: z.number().int().min(0) }),
 ])
 
+/** Tekst do czytania i słuchania, z pytaniami o zrozumienie. */
+export const readingSchema = z.strictObject({
+  id,
+  title: text,
+  /** Kolejne fragmenty (1–3 zdania) z tłumaczeniem. */
+  parts: z.array(pair).min(3),
+  questions: z.array(z.strictObject({ id, q: text, options: z.array(text).length(3), answer: z.number().int().min(0).max(2), why: text })).min(3),
+})
+
 export const lessonSchema = z.strictObject({
   id,
   order: z.number().int().positive(),
-  level: z.enum(['A0', 'A1', 'A2', 'B1']),
+  level: z.enum(['A0', 'A1', 'A2', 'B1', 'B2', 'C1']),
   title: text,
   titleIt: text,
   goal: text,
@@ -56,6 +67,8 @@ export const lessonSchema = z.strictObject({
   }),
   exercises: z.array(exerciseSchema).min(8),
   phrases: z.array(phraseSchema).min(5),
+  /** Wymagany od poziomu A2. */
+  reading: readingSchema.optional(),
   dialogue: z.strictObject({
     id,
     title: text,
@@ -68,4 +81,5 @@ export const lessonSchema = z.strictObject({
 export type Word = z.infer<typeof wordSchema>
 export type Phrase = z.infer<typeof phraseSchema>
 export type Exercise = z.infer<typeof exerciseSchema>
+export type Reading = z.infer<typeof readingSchema>
 export type Lesson = z.infer<typeof lessonSchema>

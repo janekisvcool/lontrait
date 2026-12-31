@@ -1,0 +1,81 @@
+{
+  "id": "confronti", "order": 26, "level": "A2",
+  "title": "Porównania", "titleIt": "Più, meno, come",
+  "goal": "Porównasz miejsca, rzeczy i ludzi i powiesz, co jest najlepsze.",
+  "words": [
+    { "id": "confronti.economico", "it": ["economico", "a buon mercato"], "pl": "tani", "pron": "e-ko-NO-mi-ko", "ex": { "it": "È un ristorante economico.", "pl": "To tania restauracja." } },
+    { "id": "confronti.costoso", "it": ["costoso", "caro"], "pl": "drogi (dużo kosztuje)", "pron": "kos-TO-zo", "ex": { "it": "Questo albergo è troppo costoso.", "pl": "Ten hotel jest za drogi." } },
+    { "id": "confronti.comodo", "it": ["comodo"], "pl": "wygodny", "pron": "KO-mo-do", "ex": { "it": "Il divano è molto comodo.", "pl": "Kanapa jest bardzo wygodna." } },
+    { "id": "confronti.veloce", "it": ["veloce", "rapido"], "pl": "szybki", "pron": "we-LO-cze", "ex": { "it": "Questo treno è veloce.", "pl": "Ten pociąg jest szybki." } },
+    { "id": "confronti.lento", "it": ["lento"], "pl": "powolny", "pron": "LEN-to", "ex": { "it": "Il mio computer è lento.", "pl": "Mój komputer jest powolny." } },
+    { "id": "confronti.leggero", "it": ["leggero"], "pl": "lekki", "pron": "led-DŻE-ro", "ex": { "it": "Preferisco una cena leggera.", "pl": "Wolę lekką kolację." } },
+    { "id": "confronti.pesante", "it": ["pesante"], "pl": "ciężki", "pron": "pe-ZAN-te", "ex": { "it": "La valigia è pesante.", "pl": "Walizka jest ciężka." } },
+    { "id": "confronti.tranquillo", "it": ["tranquillo", "calmo"], "pl": "spokojny", "pron": "tran-KUIL-lo", "ex": { "it": "Abito in una zona tranquilla.", "pl": "Mieszkam w spokojnej okolicy." } },
+    { "id": "confronti.rumoroso", "it": ["rumoroso"], "pl": "hałaśliwy, głośny", "pron": "ru-mo-RO-zo", "ex": { "it": "La mia strada è molto rumorosa.", "pl": "Moja ulica jest bardzo głośna." } },
+    { "id": "confronti.affollato", "it": ["affollato"], "pl": "zatłoczony", "pron": "af-fol-LA-to", "ex": { "it": "La mattina l'autobus è affollato.", "pl": "Rano autobus jest zatłoczony." } },
+    { "id": "confronti.uguale", "it": ["uguale", "identico"], "pl": "taki sam, jednakowy", "pron": "u-GUA-le", "ex": { "it": "La tua giacca è uguale alla mia.", "pl": "Twoja kurtka jest taka sama jak moja." }, "note": "„Taki sam jak” to *uguale a*." },
+    { "id": "confronti.differenza", "it": ["la differenza"], "g": "f", "pl": "różnica", "pron": "la dif-fe-REN-ca", "ex": { "it": "Che differenza c'è?", "pl": "Jaka jest różnica?" } },
+    { "id": "confronti.qualita", "it": ["la qualità"], "g": "f", "pl": "jakość", "pron": "la kua-li-TA", "ex": { "it": "La qualità è buona.", "pl": "Jakość jest dobra." }, "note": "Słowa z akcentem na końcu nie zmieniają się w liczbie mnogiej: *le qualità*." },
+    { "id": "confronti.preferire", "it": ["preferire"], "pl": "woleć", "pron": "pre-fe-RI-re", "ex": { "it": "Preferisco il tè al caffè.", "pl": "Wolę herbatę od kawy." }, "note": "Odmiana jak *finire*: *preferisco, preferisci, preferisce*. „Od” to tutaj *a*." }
+  ],
+  "grammar": {
+    "title": "Więcej, mniej, tak samo, najbardziej",
+    "points": [
+      { "text": "Stopień wyższy tworzysz bez zmiany przymiotnika: *più* znaczy „bardziej”, *meno* znaczy „mniej”. „Niż” to *di*, które łączy się z rodzajnikiem.", "examples": [{ "it": "Roma è più grande di Torino.", "pl": "Rzym jest większy niż Turyn." }, { "it": "L'autobus è meno comodo del treno.", "pl": "Autobus jest mniej wygodny niż pociąg." }] },
+      { "text": "Zamiast *di* używasz *che*, gdy porównujesz dwie cechy, dwie czynności albo dwa wyrażenia z przyimkiem.", "table": [["È più bello che comodo.", "Jest bardziej ładny niż wygodny."], ["È più facile leggere che scrivere.", "Łatwiej jest czytać niż pisać."], ["Fa più caldo a Roma che a Milano.", "W Rzymie jest cieplej niż w Mediolanie."]] },
+      { "text": "„Taki jak” i „tak samo jak” to *come* albo *quanto*.", "examples": [{ "it": "Marta è alta come sua madre.", "pl": "Marta jest tak wysoka jak jej matka." }] },
+      { "text": "Stopień najwyższy to rodzajnik i *più*. „W mieście, w regionie, na świecie” po takim porównaniu to *di*.", "examples": [{ "it": "È la piazza più bella della città.", "pl": "To najładniejszy plac w mieście." }] },
+      { "text": "„Lepszy” i „lepiej” to dwa różne słowa, tak jak po polsku. *Migliore* opisuje rzecz lub osobę, *meglio* opisuje czynność.", "table": [["buono: migliore, il migliore", "dobry: lepszy, najlepszy"], ["cattivo: peggiore, il peggiore", "zły: gorszy, najgorszy"], ["bene: meglio", "dobrze: lepiej"], ["male: peggio", "źle: gorzej"]], "examples": [{ "it": "Questo vino è migliore.", "pl": "To wino jest lepsze." }, { "it": "Oggi sto meglio.", "pl": "Dziś czuję się lepiej." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "confronti.e01", "type": "choice", "q": "Które słowo pasuje?", "it": "Milano è più grande ___ Bologna.", "pl": "Mediolan jest większy niż Bolonia.", "options": ["di", "che", "come"], "answer": 0, "why": "Porównujesz dwa miasta pod względem jednej cechy, więc „niż” to *di*." },
+    { "id": "confronti.e02", "type": "gap", "it": "Questa borsa costa ___ di quella.", "pl": "Ta torebka kosztuje mniej niż tamta.", "answers": ["meno"], "why": "„Mniej” to *meno*, a „niż” to *di*." },
+    { "id": "confronti.e03", "type": "gap", "it": "Marco è alto ___ suo padre.", "pl": "Marco jest tak wysoki jak jego ojciec.", "answers": ["come", "quanto"], "why": "Przy równości „jak” to *come* albo *quanto*." },
+    { "id": "confronti.e04", "type": "choice", "q": "Które słowo pasuje?", "it": "È più facile leggere ___ scrivere.", "pl": "Łatwiej jest czytać niż pisać.", "options": ["che", "di", "come"], "answer": 0, "why": "Porównujesz dwie czynności, a przed bezokolicznikiem „niż” to *che*." },
+    { "id": "confronti.e05", "type": "listen", "it": "Oggi fa meno freddo di ieri.", "options": ["Dziś jest mniej zimno niż wczoraj.", "Dziś jest zimniej niż wczoraj.", "Dziś jest tak samo zimno jak wczoraj."], "answer": 0, "why": "*Meno freddo* znaczy „mniej zimno”, a „zimniej” to *più freddo*." },
+    { "id": "confronti.e06", "type": "choice", "q": "Które słowo pasuje?", "it": "Marta cucina ___ di me.", "pl": "Marta gotuje lepiej ode mnie.", "options": ["meglio", "migliore", "buono"], "answer": 0, "why": "Opisujesz czynność („jak gotuje?”), więc potrzebujesz *meglio*, a nie *migliore*." },
+    { "id": "confronti.e07", "type": "gap", "it": "È il ristorante ___ della città.", "pl": "To najtańsza restauracja w mieście.", "hint": "economico", "answers": ["più economico", "meno caro", "meno costoso"], "why": "Rodzajnik *il* i *più* tworzą razem stopień najwyższy." },
+    { "id": "confronti.e08", "type": "gap", "it": "Questo è il ___ vino della regione.", "pl": "To najlepsze wino w regionie.", "answers": ["miglior", "migliore"], "why": "„Najlepszy” to *il migliore*, a przed rzeczownikiem zwykle skracasz je do *miglior*." },
+    { "id": "confronti.e09", "type": "order", "pl": "Pociąg jest wygodniejszy niż samochód.", "words": ["Il", "treno", "è", "più", "comodo", "della", "macchina"], "answers": ["Il treno è più comodo della macchina."], "why": "„Niż” to *di*, które łączy się tu z rodzajnikiem *la* w *della*." },
+    { "id": "confronti.e10", "type": "rewrite", "q": "Powiedz to samo, zaczynając od „Anna”.", "it": "Paolo è più alto di Anna.", "pl": "Anna jest niższa niż Paolo.", "answers": ["Anna è più bassa di Paolo.", "Anna è meno alta di Paolo."], "why": "Możesz użyć przeciwnego przymiotnika z *più* albo tego samego z *meno*, zawsze w formie żeńskiej." },
+    { "id": "confronti.e11", "type": "translate", "pl": "Dziś czuję się lepiej. (stare)", "answers": ["Oggi sto meglio.", "Sto meglio oggi.", "Io oggi sto meglio.", "Oggi io sto meglio."], "why": "„Lepiej” opisuje, jak się czujesz, więc to *meglio*." },
+    { "id": "confronti.e12", "type": "translate", "pl": "Wolę pociąg, bo jest szybszy.", "answers": ["Preferisco il treno perché è più veloce.", "Preferisco il treno perché è più rapido.", "Io preferisco il treno perché è più veloce."], "needs": ["confronti.preferire", "confronti.veloce"], "why": "Przymiotnik zostaje bez zmian, a stopień wyższy pokazuje samo *più*." }
+  ],
+  "phrases": [
+    { "id": "confronti.f01", "it": ["È più comodo dell'autobus."], "pl": "Jest wygodniejszy niż autobus.", "pron": "e pju KO-mo-do del-LAU-to-bus" },
+    { "id": "confronti.f02", "it": ["Qual è il migliore?"], "pl": "Który jest najlepszy?", "pron": "kua-LE il mi-LJO-re" },
+    { "id": "confronti.f03", "it": ["Costa troppo. C'è qualcosa di più economico?"], "pl": "Za drogo. Jest coś tańszego?", "pron": "KOS-ta TROP-po. cze kual-KO-za di pju e-ko-NO-mi-ko" },
+    { "id": "confronti.f04", "it": ["Preferisco il vino bianco."], "pl": "Wolę białe wino.", "pron": "pre-fe-RIS-ko il WI-no BJAN-ko" },
+    { "id": "confronti.f05", "it": ["Oggi sto molto meglio."], "pl": "Dziś czuję się dużo lepiej.", "pron": "OD-dżi sto MOL-to ME-ljo" },
+    { "id": "confronti.f06", "it": ["È il gelato più buono della città!"], "pl": "To najlepsze lody w mieście!", "pron": "e il dże-LA-to pju BUO-no del-la czit-TA" }
+  ],
+  "dialogue": {
+    "id": "confronti.d01", "title": "Pociąg czy autobus?", "scene": "Planujesz z Sarą weekend we Florencji.",
+    "lines": [
+      { "who": "Sara", "it": "Come andiamo a Firenze? L'autobus è più economico del treno.", "pl": "Jak jedziemy do Florencji? Autobus jest tańszy niż pociąg." },
+      { "who": "Ty", "ty": true, "it": "Sì, ma è più lento. Il treno arriva in due ore.", "pl": "Tak, ale jest wolniejszy. Pociąg dojeżdża w dwie godziny." },
+      { "who": "Sara", "it": "È vero. E in treno possiamo dormire meglio.", "pl": "To prawda. I w pociągu możemy lepiej się wyspać." },
+      { "who": "Ty", "ty": true, "it": "Allora prendiamo il treno. Per dormire ho trovato due alberghi.", "pl": "Więc jedziemy pociągiem. Na nocleg znalazłem dwa hotele." },
+      { "who": "Sara", "it": "Che differenza c'è?", "pl": "Jaka jest różnica?" },
+      { "who": "Ty", "ty": true, "it": "Il primo è in centro, ma è più rumoroso e più caro. Il secondo è tranquillo come un museo!", "pl": "Pierwszy jest w centrum, ale jest głośniejszy i droższy. Drugi jest spokojny jak muzeum!" },
+      { "who": "Sara", "it": "Preferisco il secondo. La sera sono sempre stanca.", "pl": "Wolę ten drugi. Wieczorem jestem zawsze zmęczona." },
+      { "who": "Ty", "ty": true, "it": "Perfetto. Così risparmiamo e mangiamo nel ristorante migliore di Firenze!", "pl": "Świetnie. W ten sposób zaoszczędzimy i zjemy w najlepszej restauracji we Florencji!" }
+    ]
+  },
+  "reading": {
+    "id": "confronti.r01", "title": "Due appartamenti",
+    "parts": [
+      { "it": "Cerco casa a Bologna e ho visto due appartamenti. Il primo è in centro: è più grande e più bello del secondo, ma è anche più costoso.", "pl": "Szukam mieszkania w Bolonii i obejrzałem dwa mieszkania. Pierwsze jest w centrum: jest większe i ładniejsze niż drugie, ale też droższe." },
+      { "it": "Sotto casa c'è un bar, aperto fino alle due di notte. È la strada più rumorosa della città!", "pl": "Na dole jest bar, otwarty do drugiej w nocy. To najgłośniejsza ulica w mieście!" },
+      { "it": "Il secondo appartamento è lontano dal centro. È meno elegante, ma è tranquillo e dalla cucina vedo le colline.", "pl": "Drugie mieszkanie jest daleko od centrum. Jest mniej eleganckie, ale spokojne, a z kuchni widzę wzgórza." },
+      { "it": "Mio fratello preferisce il primo: «È meglio uscire che dormire!» Mia madre preferisce il secondo: «Dormirai come un bambino!»", "pl": "Mój brat woli pierwsze: „Lepiej wychodzić, niż spać!”. Mama woli drugie: „Będziesz spać jak dziecko!”." },
+      { "it": "Ieri sono tornato al bar e ho bevuto il caffè migliore della mia vita. Adesso ho deciso: farò colazione in centro, ma dormirò vicino alle colline.", "pl": "Wczoraj wróciłem do tego baru i wypiłem najlepszą kawę w życiu. Teraz już zdecydowałem: śniadania będę jeść w centrum, ale spać będę blisko wzgórz." }
+    ],
+    "questions": [
+      { "id": "confronti.q01", "q": "Jaka jest wada pierwszego mieszkania?", "options": ["Na ulicy jest bardzo głośno.", "Jest małe.", "Jest daleko od centrum."], "answer": 0, "why": "Na dole jest bar otwarty do drugiej w nocy: *la strada più rumorosa della città*." },
+      { "id": "confronti.q02", "q": "Dlaczego mama woli drugie mieszkanie?", "options": ["Bo syn będzie tam dobrze spać.", "Bo jest większe.", "Bo jest bliżej jej domu."], "answer": 0, "why": "Mama mówi: *Dormirai come un bambino!*" },
+      { "id": "confronti.q03", "q": "Które mieszkanie wybrał autor?", "options": ["Drugie, a do baru w centrum będzie chodzić na śniadania.", "Pierwsze, z powodu dobrej kawy.", "Żadne, szuka dalej."], "answer": 0, "why": "*Dormirò vicino alle colline*, a wzgórza widać z drugiego mieszkania." }
+    ]
+  }
+}

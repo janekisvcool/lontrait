@@ -1,0 +1,87 @@
+{
+  "id": "storia", "order": 46, "level": "B2",
+  "title": "Historia", "titleIt": "La storia",
+  "goal": "Zrozumiesz opowieść przewodnika, tablicę w muzeum i książkę historyczną.",
+  "words": [
+    { "id": "storia.secolo", "it": ["il secolo"], "g": "m", "pl": "wiek, stulecie", "pron": "il SE-ko-lo", "ex": { "it": "La chiesa è del dodicesimo secolo.", "pl": "Kościół pochodzi z dwunastego wieku." }, "note": "Wieki często podaje się setkami: *il Quattrocento* to lata 1400–1499, czyli wiek XV." },
+    { "id": "storia.regno", "it": ["il regno"], "g": "m", "pl": "królestwo", "pron": "il RE-njo", "ex": { "it": "Il regno durò tre secoli.", "pl": "Królestwo przetrwało trzy stulecia." } },
+    { "id": "storia.regina", "it": ["la regina"], "g": "f", "pl": "królowa", "pron": "la re-DŻI-na", "ex": { "it": "La regina visse in questo palazzo.", "pl": "Królowa mieszkała w tym pałacu." }, "note": "Król to *il re*, w liczbie mnogiej *i re*." },
+    { "id": "storia.imperatore", "it": ["l'imperatore"], "g": "m", "pl": "cesarz", "pron": "lim-pe-ra-TO-re", "ex": { "it": "L'imperatore morì lontano da Roma.", "pl": "Cesarz umarł z dala od Rzymu." } },
+    { "id": "storia.esercito", "it": ["l'esercito"], "g": "m", "pl": "armia, wojsko", "pron": "le-ZER-czi-to", "ex": { "it": "L'esercito attraversò le Alpi.", "pl": "Armia przeszła przez Alpy." } },
+    { "id": "storia.guerra", "it": ["la guerra"], "g": "f", "pl": "wojna", "pron": "la GUER-ra", "ex": { "it": "Durante la guerra la città rimase vuota.", "pl": "Podczas wojny miasto pozostało puste." } },
+    { "id": "storia.battaglia", "it": ["la battaglia"], "g": "f", "pl": "bitwa", "pron": "la bat-TA-lja", "ex": { "it": "Vinsero la battaglia, ma persero la guerra.", "pl": "Wygrali bitwę, ale przegrali wojnę." } },
+    { "id": "storia.pace", "it": ["la pace"], "g": "f", "pl": "pokój (przeciwieństwo wojny)", "pron": "la PA-cze", "ex": { "it": "I due regni firmarono la pace.", "pl": "Oba królestwa podpisały pokój." } },
+    { "id": "storia.alleato", "it": ["l'alleato"], "g": "m", "pl": "sojusznik", "pron": "lal-le-A-to", "ex": { "it": "Il re trovò un alleato a Venezia.", "pl": "Król znalazł sojusznika w Wenecji." } },
+    { "id": "storia.fondare", "it": ["fondare"], "pl": "założyć (np. miasto)", "pron": "fon-DA-re", "ex": { "it": "I Greci fondarono Siracusa.", "pl": "Grecy założyli Syrakuzy." } },
+    { "id": "storia.conquistare", "it": ["conquistare"], "pl": "podbić, zdobyć (kraj, miasto)", "pron": "kon-kuis-TA-re", "ex": { "it": "I Normanni conquistarono la Sicilia.", "pl": "Normanowie podbili Sycylię." } },
+    { "id": "storia.scoppiare", "it": ["scoppiare"], "pl": "wybuchnąć (o wojnie, kłótni)", "pron": "skop-PJA-re", "ex": { "it": "La guerra scoppiò in estate.", "pl": "Wojna wybuchła latem." }, "note": "*Scoppiare a ridere* to „wybuchnąć śmiechem”." },
+    { "id": "storia.crollare", "it": ["crollare"], "pl": "zawalić się, runąć", "pron": "krol-LA-re", "ex": { "it": "Il ponte crollò durante la notte.", "pl": "Most zawalił się w nocy." } },
+    { "id": "storia.scoperta", "it": ["la scoperta"], "g": "f", "pl": "odkrycie", "pron": "la sko-PER-ta", "ex": { "it": "Fu una scoperta casuale.", "pl": "To było przypadkowe odkrycie." } },
+    { "id": "storia.risalire", "it": ["risalire a", "risalire"], "pl": "pochodzić z (jakiejś epoki), sięgać (jej)", "pron": "ri-sa-LI-re a", "ex": { "it": "Il castello risale al Medioevo.", "pl": "Zamek pochodzi ze średniowiecza." }, "note": "Odmienia się jak *salire*: *risalgo, risale, risalgono*." },
+    { "id": "storia.cristo", "it": ["avanti Cristo", "prima di Cristo", "a.C."], "pl": "przed naszą erą", "pron": "a-WAN-ti KRIS-to", "ex": { "it": "Il tempio risale al quinto secolo avanti Cristo.", "pl": "Świątynia pochodzi z piątego wieku przed naszą erą." }, "note": "W tekstach w skrócie *a.C.*, a „naszej ery” to *d.C.* (*dopo Cristo*)." }
+  ],
+  "grammar": {
+    "title": "Czas opowieści: passato remoto",
+    "points": [
+      { "text": "*Passato remoto* mówi o wydarzeniach zamkniętych i odległych. Znajdziesz go w podręcznikach, powieściach, baśniach i na tablicach w muzeach. W rozmowie o wczoraj na północy i w centrum Włoch zwykle używa się passato prossimo, a na południu remoto słychać też na co dzień.", "examples": [{ "it": "Dante nacque a Firenze.", "pl": "Dante urodził się we Florencji." }, { "it": "Mio figlio è nato a Firenze.", "pl": "Mój syn urodził się we Florencji." }] },
+      { "text": "Formy regularne poznasz po akcencie w „on, ona” i po końcówce *-rono* w „oni”.", "table": [["io parlai, credei, dormii", "ja"], ["tu parlasti, credesti, dormisti", "ty"], ["lui / lei parlò, credé, dormì", "on, ona"], ["noi parlammo, credemmo, dormimmo", "my"], ["voi parlaste, credeste, dormiste", "wy"], ["loro parlarono, crederono, dormirono", "oni"]] },
+      { "text": "Czasowniki na *-ere* mają często formy równoległe: *credetti, credette, credettero*. Znaczą to samo i są bardzo używane." },
+      { "text": "Wiele czasowników jest nieregularnych, ale tylko w trzech osobach: „ja”, „on” i „oni”. Naucz się formy „ja”, a „on” i „oni” utworzysz sam: *presi, prese, presero*. Reszta osób jest regularna.", "table": [["prendere", "presi, prendesti, prese, prendemmo, prendeste, presero"], ["scrivere", "scrissi, scrisse, scrissero"], ["vivere", "vissi, visse, vissero"], ["vincere", "vinsi, vinse, vinsero"], ["vedere", "vidi, vide, videro"], ["venire", "venni, venne, vennero"], ["nascere", "nacqui, nacque, nacquero"], ["avere", "ebbi, ebbe, ebbero"]] },
+      { "text": "Osobno zapamiętaj trzy najczęstsze.", "table": [["essere", "fui, fosti, fu, fummo, foste, furono"], ["fare", "feci, facesti, fece, facemmo, faceste, fecero"], ["dire", "dissi, dicesti, disse, dicemmo, diceste, dissero"]] },
+      { "text": "Podział ról zostaje taki, jaki znasz: tło w imperfetto, wydarzenia w remoto.", "examples": [{ "it": "Era notte quando il castello crollò.", "pl": "Była noc, kiedy zamek się zawalił." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "storia.e01", "type": "choice", "q": "Od jakiego czasownika pochodzi ta forma?", "it": "Il re vide il mare.", "pl": "Król zobaczył morze.", "options": ["vivere", "vedere", "venire"], "answer": 1, "why": "*Vide* to *vedere*. *Vivere* daje *visse*, a *venire* daje *venne*." },
+    { "id": "storia.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Dante ___ a Firenze nel 1265.", "pl": "Dante urodził się we Florencji w 1265 roku.", "options": ["nacque", "nacqui", "nascì"], "answer": 0, "why": "*Nascere* jest nieregularne: „ja” to *nacqui*, a „on” *nacque*." },
+    { "id": "storia.e03", "type": "choice", "q": "Która forma pasuje?", "it": "I Romani ___ molte strade.", "pl": "Rzymianie zbudowali wiele dróg.", "options": ["costruì", "costruimmo", "costruirono"], "answer": 2, "why": "*I Romani* to „oni”, a regularna końcówka dla „oni” to *-rono*." },
+    { "id": "storia.e04", "type": "gap", "it": "La Prima guerra mondiale ___ nel 1914.", "pl": "Pierwsza wojna światowa wybuchła w 1914 roku.", "hint": "scoppiare", "answers": ["scoppiò"], "why": "Czasowniki na *-are* mają dla „on, ona” akcentowane *-ò*." },
+    { "id": "storia.e05", "type": "listen", "it": "Il re visse a lungo, ma non vinse mai una battaglia.", "options": ["Król długo walczył, ale w końcu wygrał bitwę.", "Król żył długo, ale nigdy nie wygrał bitwy.", "Król widział wiele bitew, ale żadnej nie wygrał."], "answer": 1, "why": "*Visse* to *vivere*, a *vinse* to *vincere*. Nie myl ich z *vide*, czyli „zobaczył”." },
+    { "id": "storia.e06", "type": "gap", "it": "Leonardo ___ anche molti disegni di macchine.", "pl": "Leonardo wykonał też wiele rysunków maszyn.", "hint": "fare", "answers": ["fece"], "why": "*Fare* ma nieregularne *feci, fece, fecero*." },
+    { "id": "storia.e07", "type": "gap", "it": "I due re ___ una decisione coraggiosa.", "pl": "Dwaj królowie podjęli odważną decyzję.", "hint": "prendere", "answers": ["presero"], "why": "Od *presi* powstaje „oni” z końcówką *-ero*: *presero*." },
+    { "id": "storia.e08", "type": "gap", "it": "Quando la regina morì, suo figlio ___ solo dieci anni.", "pl": "Kiedy królowa umarła, jej syn miał zaledwie dziesięć lat.", "hint": "avere", "answers": ["aveva"], "why": "Wiek to tło, a nie wydarzenie, więc nawet obok passato remoto stoi imperfetto." },
+    { "id": "storia.e09", "type": "order", "pl": "Zamek zawalił się w nocy.", "words": ["Il", "castello", "crollò", "durante", "la", "notte"], "answers": ["Il castello crollò durante la notte", "Durante la notte il castello crollò", "Durante la notte crollò il castello", "Crollò il castello durante la notte", "Crollò durante la notte il castello"], "why": "Akcent na końcu *crollò* odróżnia przeszłość od *crollo*, czyli „walę się”." },
+    { "id": "storia.e10", "type": "rewrite", "q": "Opowiedz to jak w książce historycznej (passato remoto).", "it": "La regina ha scritto una lettera al re.", "pl": "Królowa napisała list do króla.", "answers": ["La regina scrisse una lettera al re.", "La regina scrisse al re una lettera."], "why": "*Scrivere* ma w remoto podwójne *s*: *scrissi, scrisse, scrissero*." },
+    { "id": "storia.e11", "type": "rewrite", "q": "Opowiedz to jak w książce historycznej (passato remoto).", "it": "Sono venuti da lontano e hanno fondato una città.", "pl": "Przybyli z daleka i założyli miasto.", "answers": ["Vennero da lontano e fondarono una città.", "Loro vennero da lontano e fondarono una città."], "why": "*Venire* jest nieregularne (*vennero*), a *fondare* regularne (*fondarono*). Remoto to jedno słowo, bez *essere* i *avere*." },
+    { "id": "storia.e12", "type": "translate", "pl": "Cesarz żył długo i umarł w Rzymie (passato remoto; „długo”: a lungo).", "answers": ["L'imperatore visse a lungo e morì a Roma."], "needs": ["storia.imperatore"], "why": "*Vivere* jest nieregularne (*visse*), a *morire* regularne: *morì* z akcentem." }
+  ],
+  "phrases": [
+    { "id": "storia.f01", "it": ["A quando risale questo palazzo?"], "pl": "Z jakiego okresu pochodzi ten pałac?", "pron": "a KUAN-do ri-SA-le KUES-to pa-LAC-co" },
+    { "id": "storia.f02", "it": ["Fu costruito nel dodicesimo secolo."], "pl": "Został zbudowany w dwunastym wieku.", "pron": "fu kos-tru-I-to nel do-di-CZE-zi-mo SE-ko-lo" },
+    { "id": "storia.f03", "it": ["Chi vinse la guerra?"], "pl": "Kto wygrał wojnę?", "pron": "ki WIN-se la GUER-ra" },
+    { "id": "storia.f04", "it": ["C'era una volta un re."], "pl": "Był sobie raz król.", "pron": "CZE-ra U-na WOL-ta un re" },
+    { "id": "storia.f05", "it": ["Che cosa successe dopo?"], "pl": "Co się stało potem?", "pron": "ke KO-za sut-CZES-se DO-po" },
+    { "id": "storia.f06", "it": ["E vissero tutti felici e contenti."], "pl": "I żyli długo i szczęśliwie.", "pron": "e WIS-se-ro TUT-ti fe-LI-czi e kon-TEN-ti" }
+  ],
+  "reading": {
+    "id": "storia.r01", "title": "La città sotto la cenere",
+    "parts": [
+      { "it": "Nel primo secolo dopo Cristo Pompei era una città vivace e rumorosa. Si producevano vino e olio, i muri erano pieni di scritte e pochi immaginavano che il Vesuvio fosse pericoloso.", "pl": "W pierwszym wieku naszej ery Pompeje były miastem ożywionym i gwarnym. Produkowano wino i oliwę, ściany były pełne napisów i mało kto przypuszczał, że Wezuwiusz jest niebezpieczny." },
+      { "it": "Intorno all'anno 62 un forte terremoto danneggiò molte case. Gli abitanti, tuttavia, non se ne andarono: molti ricostruirono e ricominciarono da capo.", "pl": "Około roku 62 silne trzęsienie ziemi uszkodziło wiele domów. Mieszkańcy jednak nie odeszli: wielu odbudowało domy i zaczęło od nowa." },
+      { "it": "Poi, nel 79, il vulcano si svegliò. Una colonna altissima di cenere e pietre coprì il sole e in meno di due giorni la città scomparve. Molti riuscirono a fuggire; altri si nascosero in casa e non ne uscirono più.", "pl": "Potem, w roku 79, wulkan się przebudził. Olbrzymi słup popiołu i kamieni zasłonił słońce i w niespełna dwa dni miasto zniknęło. Wielu zdołało uciec, inni schronili się w domach i już z nich nie wyszli." },
+      { "it": "Un ragazzo di diciassette anni, Plinio il Giovane, vide l'eruzione dall'altra parte del golfo. Anni dopo la descrisse in due lettere allo storico Tacito, che ancora oggi vengono studiate dagli scienziati.", "pl": "Siedemnastoletni chłopak, Pliniusz Młodszy, widział erupcję z drugiej strony zatoki. Wiele lat później opisał ją w dwóch listach do historyka Tacyta, które do dziś są badane przez naukowców." },
+      { "it": "Per secoli quasi nessuno pensò più a Pompei. Gli scavi cominciarono nel 1748 e, a poco a poco, tornarono alla luce strade, botteghe, affreschi e perfino il pane rimasto in un forno.", "pl": "Przez stulecia prawie nikt już nie myślał o Pompejach. Wykopaliska zaczęły się w 1748 roku i stopniowo wyszły na światło dzienne ulice, warsztaty, freski, a nawet chleb pozostawiony w piecu." },
+      { "it": "Chi la visita oggi rimane colpito soprattutto dalle piccole cose: un bancone di bar, il disegno di un cane all'ingresso, la scritta di un innamorato. I libri raccontano le guerre e gli imperatori. Pompei racconta un giorno qualunque.", "pl": "Dzisiejszych zwiedzających poruszają przede wszystkim drobiazgi: lada baru, wizerunek psa przy wejściu, napis zakochanego. Książki opowiadają o wojnach i cesarzach. Pompeje opowiadają o zwykłym dniu." }
+    ],
+    "questions": [
+      { "id": "storia.q01", "q": "Che cosa fecero gli abitanti dopo il terremoto?", "options": ["Lasciarono la città per sempre.", "In gran parte restarono e ricostruirono.", "Chiesero aiuto a Plinio."], "answer": 1, "why": "*Non se ne andarono: molti ricostruirono*. *Andarono* to remoto od *andare*." },
+      { "id": "storia.q02", "q": "Come conosciamo il racconto di un testimone diretto?", "options": ["Grazie alle lettere di Plinio il Giovane", "Grazie alle scritte sui muri", "Grazie agli scavi del 1748"], "answer": 0, "why": "Pliniusz widział erupcję na własne oczy i opisał ją w listach do Tacyta." },
+      { "id": "storia.q03", "q": "Secondo il testo, perché Pompei è diversa dai libri di storia?", "options": ["Perché ci fu una grande battaglia.", "Perché ci vissero molti imperatori.", "Perché mostra la vita quotidiana della gente comune."], "answer": 2, "why": "Ostatnie zdania przeciwstawiają wojny i cesarzy zwykłemu dniowi: *un giorno qualunque*." }
+    ]
+  },
+  "dialogue": {
+    "id": "storia.d01", "title": "Zwiedzanie zamku", "scene": "Zwiedzasz mały zamek w Toskanii. Przewodniczka opowiada legendę o jego dawnej pani.",
+    "lines": [
+      { "who": "Guida", "it": "Questo castello risale al tredicesimo secolo.", "pl": "Ten zamek pochodzi z trzynastego wieku." },
+      { "who": "Ty", "ty": true, "it": "E chi lo costruì? Un re?", "pl": "A kto go zbudował? Jakiś król?" },
+      { "who": "Guida", "it": "No, una donna. La leggenda dice che si chiamava Isotta.", "pl": "Nie, kobieta. Legenda mówi, że miała na imię Isotta." },
+      { "who": "Ty", "ty": true, "it": "Interessante. E che cosa successe?", "pl": "Ciekawe. I co się stało?" },
+      { "who": "Guida", "it": "Scoppiò una guerra e l'esercito nemico arrivò fin qui.", "pl": "Wybuchła wojna i armia wroga dotarła aż tutaj." },
+      { "who": "Ty", "ty": true, "it": "Ci fu una battaglia?", "pl": "Doszło do bitwy?" },
+      { "who": "Guida", "it": "No. Isotta aprì le porte e invitò tutti a cena.", "pl": "Nie. Isotta otworzyła bramy i zaprosiła wszystkich na kolację." },
+      { "who": "Ty", "ty": true, "it": "Davvero? E i nemici accettarono?", "pl": "Naprawdę? I wrogowie się zgodzili?" },
+      { "who": "Guida", "it": "Sì! Mangiarono, bevvero e la mattina dopo firmarono la pace.", "pl": "Tak! Najedli się, napili, a następnego ranka podpisali pokój." },
+      { "who": "Ty", "ty": true, "it": "Allora il vino di queste parti vinse la guerra!", "pl": "Czyli wojnę wygrało tutejsze wino!" }
+    ]
+  }
+}

@@ -6,10 +6,10 @@ import type { AppState, Session, Step } from './state'
 
 export type Pillar = 'v' | 'g' | 's'
 export const pillarOf = (s: Step): Pillar =>
-  s.kind === 'newWord' || s.kind === 'recall' || s.kind === 'hear' ? 'v' : s.kind === 'grammar' || s.kind === 'exercise' ? 'g' : 's'
+  s.kind === 'newWord' || s.kind === 'recall' || s.kind === 'hear' || s.kind === 'text' ? 'v' : s.kind === 'grammar' || s.kind === 'exercise' ? 'g' : 's'
 
 /** Szacowany czas kroku w sekundach. */
-export const SECONDS: Record<Step['kind'], number> = { newWord: 30, recall: 18, hear: 12, grammar: 90, exercise: 28, repeat: 35, say: 25, dialogue: 120 }
+export const SECONDS: Record<Step['kind'], number> = { newWord: 30, recall: 18, hear: 12, grammar: 90, exercise: 28, repeat: 35, say: 25, dialogue: 120, text: 150 }
 /** Trzy równe filary po pięć minut. */
 export const PILLAR_BUDGET = 300
 const MAX_REVIEWS = 10
@@ -21,7 +21,7 @@ export interface LessonProgress { words: number; exercises: number; speaking: nu
 
 export function lessonProgress(st: AppState, l: Lesson): LessonProgress {
   const share = (n: number, of: number) => (of ? n / of : 1)
-  const words = share(l.words.filter((w) => st.cards[w.id]).length, l.words.length)
+  const words = share(l.words.filter((w) => st.cards[w.id]).length + (l.reading && st.texts[l.id] ? 1 : 0), l.words.length + (l.reading ? 1 : 0))
   const exercises = share(l.exercises.filter((e) => (st.exercises[e.id]?.right ?? 0) > 0).length + (st.grammar[l.id] ? 1 : 0), l.exercises.length + 1)
   const speaking = share(l.phrases.filter((p) => st.cards[p.id]).length + (st.dialogues[l.id] ? 1 : 0), l.phrases.length + 1)
   const total = (words + exercises + speaking) / 3
@@ -30,7 +30,7 @@ export function lessonProgress(st: AppState, l: Lesson): LessonProgress {
 
 export const currentLesson = (st: AppState, lessons: Lesson[]) => lessons.find((l) => !lessonProgress(st, l).done)
 
-export function buildSession(st: AppState, lessons: Lesson[], now: number, voice: boolean): Step[] {
+export function buildSession(st: AppState, lessons: Lesson[], now: number): Step[] {
   const current = currentLesson(st, lessons)
   const seen = lessons.filter((l) => l === current || lessonProgress(st, l).started)
   const byDue = (a: { id: string }, b: { id: string }) => st.cards[a.id]!.due - st.cards[b.id]!.due
@@ -41,14 +41,18 @@ export function buildSession(st: AppState, lessons: Lesson[], now: number, voice
   const due = known.filter((w) => isDue(st.cards[w.id], now)).slice(0, MAX_REVIEWS)
   for (const w of due) vocab.push({ kind: 'recall', id: w.id })
   const fresh = current?.words.filter((w) => !st.cards[w.id]) ?? []
-  const room = Math.floor((PILLAR_BUDGET - secondsOf(vocab)) / (SECONDS.newWord + SECONDS.recall))
+  // Tekst przychodzi, gdy większość słów z lekcji już była.
+  const met = current ? current.words.length - fresh.length : 0
+  const reading: Step[] = current?.reading && !st.texts[current.id] && met >= current.words.length * 0.6 ? [{ kind: 'text', id: current.id }] : []
+  const room = Math.floor((PILLAR_BUDGET - secondsOf([...vocab, ...reading])) / (SECONDS.newWord + SECONDS.recall))
   const today = fresh.slice(0, Math.min(MAX_NEW, Math.max(2, room)))
   for (let i = 0; i < today.length; i += 3) {
     const part = today.slice(i, i + 3)
     vocab.push(...part.map((w): Step => ({ kind: 'newWord', id: w.id })), ...part.map((w): Step => ({ kind: 'recall', id: w.id })))
   }
+  vocab.push(...reading)
   for (const w of known.filter((x) => !due.includes(x))) {
-    const step: Step = voice ? { kind: 'hear', id: w.id } : { kind: 'recall', id: w.id, extra: true }
+    const step: Step = { kind: 'hear', id: w.id }
     if (secondsOf([...vocab, step]) > PILLAR_BUDGET) break
     vocab.push(step)
   }
@@ -91,5 +95,5 @@ export function buildSession(st: AppState, lessons: Lesson[], now: number, voice
   return [...vocab, ...grammar, ...speaking]
 }
 
-export const newSession = (st: AppState, lessons: Lesson[], now: number, voice: boolean): Session =>
-  ({ day: dayKey(now), steps: buildSession(st, lessons, now, voice), index: 0, right: 0, wrong: 0, sec: 0 })
+export const newSession = (st: AppState, lessons: Lesson[], now: number): Session =>
+  ({ day: dayKey(now), steps: buildSession(st, lessons, now), index: 0, right: 0, wrong: 0, sec: 0 })

@@ -49,7 +49,7 @@
     { "id": "numeri.f06", "it": ["Uno, due, tre, quattro, cinque."], "pl": "Jeden, dwa, trzy, cztery, pięć.", "pron": "U-no, DU-e, tre, KUAT-tro, CZIN-kue" }
   ],
   "dialogue": {
-    "id": "numeri.d01", "title": "Umawiacie się", "scene": "Luca chce się z Tobą spotkać na kawie.",
+    "id": "numeri.d01", "title": "Umawiacie się", "scene": "Luca chce się z tobą spotkać na kawie.",
     "lines": [
       { "who": "Luca", "it": "Un caffè alle cinque?", "pl": "Kawa o piątej?" },
       { "who": "Ty", "ty": true, "it": "Che ore sono adesso?", "pl": "Która jest teraz godzina?" },

@@ -1,0 +1,81 @@
+{
+  "id": "favori", "order": 23, "level": "A2",
+  "title": "Przysługi", "titleIt": "I favori",
+  "goal": "Poprosisz o przysługę i powiesz, komu coś dajesz, pożyczasz lub wyjaśniasz.",
+  "words": [
+    { "id": "favori.favore", "it": ["il favore", "il piacere"], "g": "m", "pl": "przysługa", "pron": "il fa-WO-re", "ex": { "it": "Mi fai un favore?", "pl": "Zrobisz mi przysługę?" } },
+    { "id": "favori.aiutare", "it": ["aiutare"], "pl": "pomagać", "pron": "a-ju-TA-re", "ex": { "it": "Aiuto Marco con i compiti.", "pl": "Pomagam Markowi w lekcjach." }, "note": "Po polsku pomagasz „komu”, po włosku „kogo”: *aiuto Marco*, bez *a*." },
+    { "id": "favori.mano", "it": ["dare una mano"], "pl": "pomóc (dosłownie: „dać rękę”)", "pron": "DA-re U-na MA-no", "ex": { "it": "Mi dai una mano in cucina?", "pl": "Pomożesz mi w kuchni?" }, "note": "*La mano* kończy się na *-o*, ale jest rodzaju żeńskiego." },
+    { "id": "favori.prestare", "it": ["prestare"], "pl": "pożyczać (komuś)", "pron": "pres-TA-re", "ex": { "it": "Mi presti la bicicletta?", "pl": "Pożyczysz mi rower?" }, "note": "Pożyczyć od kogoś to *prendere in prestito*." },
+    { "id": "favori.restituire", "it": ["restituire", "ridare", "rendere"], "pl": "oddać, zwrócić (pożyczoną rzecz)", "pron": "res-ti-tu-I-re", "ex": { "it": "Devo restituire un libro a Giulia.", "pl": "Muszę oddać Giulii książkę." } },
+    { "id": "favori.chiedere", "it": ["chiedere", "domandare"], "pl": "pytać, prosić", "pron": "KJE-de-re", "ex": { "it": "Chiedo aiuto a mio padre.", "pl": "Proszę ojca o pomoc." }, "note": "Pytasz „komuś”: *chiedere a qualcuno*. Czas przeszły: *ho chiesto*." },
+    { "id": "favori.ringraziare", "it": ["ringraziare"], "pl": "dziękować (komuś)", "pron": "rin-gra-CJA-re", "ex": { "it": "Ringrazio Marta per l'aiuto.", "pl": "Dziękuję Marcie za pomoc." }, "note": "Po polsku dziękujesz „komu”, po włosku „kogo”: *ringrazio Marta*, bez *a*." },
+    { "id": "favori.telefonare", "it": ["telefonare", "chiamare"], "pl": "dzwonić (do kogoś)", "pron": "te-le-fo-NA-re", "ex": { "it": "Telefono a mia madre ogni domenica.", "pl": "Dzwonię do mamy w każdą niedzielę." }, "note": "*Telefonare a Marco*, ale *chiamare Marco* bez *a*." },
+    { "id": "favori.spiegare", "it": ["spiegare"], "pl": "wyjaśniać, tłumaczyć (coś trudnego)", "pron": "spje-GA-re", "ex": { "it": "Mi spieghi questa parola?", "pl": "Wyjaśnisz mi to słowo?" } },
+    { "id": "favori.mandare", "it": ["mandare", "inviare", "spedire"], "pl": "wysyłać", "pron": "man-DA-re", "ex": { "it": "Ti mando l'indirizzo.", "pl": "Wysyłam ci adres." } },
+    { "id": "favori.vicino", "it": ["il vicino di casa", "il vicino"], "g": "m", "pl": "sąsiad", "pron": "il wi-CZI-no di KA-za", "ex": { "it": "Il mio vicino di casa ha due cani.", "pl": "Mój sąsiad ma dwa psy." }, "note": "Sąsiadka to *la vicina di casa*." },
+    { "id": "favori.gentile", "it": ["gentile", "cortese"], "pl": "miły, uprzejmy", "pron": "dżen-TI-le", "ex": { "it": "Grazie, sei molto gentile.", "pl": "Dziękuję, jesteś bardzo miły." } },
+    { "id": "favori.disturbare", "it": ["disturbare"], "pl": "przeszkadzać", "pron": "dis-tur-BA-re", "ex": { "it": "Scusa, ti disturbo?", "pl": "Przepraszam, przeszkadzam ci?" } },
+    { "id": "favori.scala", "it": ["la scala"], "g": "f", "pl": "drabina", "pron": "la SKA-la", "ex": { "it": "Il vicino mi ha prestato la scala.", "pl": "Sąsiad pożyczył mi drabinę." }, "note": "*Le scale* w liczbie mnogiej to najczęściej schody." }
+  ],
+  "grammar": {
+    "title": "Mi, ci, jemu, jej: mi, ti, gli, le",
+    "points": [
+      { "text": "Te zaimki odpowiadają na pytanie „komu? czemu?”. Stoją przed czasownikiem, tak jak *lo* i *la*.", "table": [["mi", "mi"], ["ti", "ci (tobie)"], ["gli", "mu (jemu)"], ["le", "jej"], ["Le", "panu, pani"], ["ci", "nam"], ["vi", "wam"], ["gli", "im"]], "examples": [{ "it": "Gli do le chiavi.", "pl": "Daję mu klucze." }, { "it": "Le ho scritto ieri.", "pl": "Napisałem do niej wczoraj." }] },
+      { "text": "Porównaj „kogo? co?” i „komu? czemu?”. Różnią się tylko w trzeciej osobie. *Mi, ti, ci, vi* służą do obu.", "table": [["lo vedo / gli scrivo", "widzę go / piszę do niego"], ["la vedo / le scrivo", "widzę ją / piszę do niej"], ["li vedo, le vedo / gli scrivo", "widzę ich, je / piszę do nich"], ["ti vedo / ti scrivo", "widzę cię / piszę do ciebie"]] },
+      { "text": "Uwaga, tu włoski różni się od polskiego. Zapamiętaj czasownik razem z zaimkiem.", "table": [["lo aiuto", "pomagam mu (kogo?)"], ["lo ringrazio", "dziękuję mu (kogo?)"], ["gli telefono", "dzwonię do niego (komu?)"], ["gli chiedo", "pytam go (komu?)"]] },
+      { "text": "Z bezokolicznikiem zaimek stoi przed całością albo dokleja się na końcu, jak w poprzedniej lekcji.", "examples": [{ "it": "Mi puoi aiutare? Puoi aiutarmi?", "pl": "Możesz mi pomóc?" }] },
+      { "text": "W *passato prossimo* po *gli* i *le* w znaczeniu „mu” i „jej” nic się nie zmienia: nie skracasz zaimka i nie zmieniasz końcówki imiesłowu.", "examples": [{ "it": "Le ho mandato un messaggio.", "pl": "Wysłałem jej wiadomość." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "favori.e01", "type": "choice", "q": "Który zaimek pasuje?", "it": "Vedo Marco e ___ do le chiavi.", "pl": "Widzę się z Markiem i daję mu klucze.", "options": ["gli", "lo", "le"], "answer": 0, "why": "Dajesz „komu?”, mężczyźnie, więc *gli*; *lo* odpowiada na pytanie „kogo?”." },
+    { "id": "favori.e02", "type": "choice", "q": "Który zaimek pasuje?", "it": "Anna ha fame. ___ preparo un panino.", "pl": "Anna jest głodna. Robię jej kanapkę.", "options": ["Le", "La", "Gli"], "answer": 0, "why": "„Jej” na pytanie „komu?” to *le*, a *la* znaczy „ją”." },
+    { "id": "favori.e03", "type": "gap", "it": "Piove! ___ presti l'ombrello?", "pl": "Pada! Pożyczysz mi parasol?", "answers": ["Mi"], "why": "„Mi” brzmi po włosku tak samo jak po polsku i stoi przed czasownikiem." },
+    { "id": "favori.e04", "type": "choice", "q": "Który zaimek pasuje?", "it": "Mario non trova la strada. ___ aiuto io.", "pl": "Mario nie może znaleźć drogi. Ja mu pomogę.", "options": ["Lo", "Gli", "Le"], "answer": 0, "why": "*Aiutare* łączy się z „kogo?”, dlatego polskie „mu” to tutaj *lo*." },
+    { "id": "favori.e05", "type": "listen", "it": "Le ho mandato un messaggio, ma non ha risposto.", "options": ["Wysłałem jej wiadomość, ale nie odpowiedziała.", "Wysłałem im wiadomość, ale nie odpowiedzieli.", "Wysłała mi wiadomość, ale nie odpowiedziałem."], "answer": 0, "why": "*Le* to „jej”, a *ho mandato* to „wysłałem”." },
+    { "id": "favori.e06", "type": "gap", "it": "Oggi è il compleanno di Sara. ___ telefono subito.", "pl": "Dziś są urodziny Sary. Zaraz do niej dzwonię.", "answers": ["Le"], "why": "*Telefonare* łączy się z *a*, więc „do niej” to *le*, a nie *la*." },
+    { "id": "favori.e07", "type": "gap", "it": "Ho visto i vicini e ___ ho chiesto aiuto.", "pl": "Zobaczyłem sąsiadów i poprosiłem ich o pomoc.", "answers": ["gli"], "why": "*Chiedere* to po włosku prosić „komuś”, a „im” to dziś zwykle *gli*." },
+    { "id": "favori.e08", "type": "gap", "it": "Professore, posso ___ una domanda?", "pl": "Panie profesorze, czy mogę zadać panu pytanie?", "hint": "fare + Le", "answers": ["farLe"], "why": "Forma grzecznościowa „panu, pani” to *Le*, a po bezokoliczniku bez *-e* pisze się ją razem." },
+    { "id": "favori.e09", "type": "order", "pl": "Sąsiad pożyczył mi drabinę.", "words": ["Il", "vicino", "mi", "ha", "prestato", "la", "scala"], "answers": ["Il vicino mi ha prestato la scala."], "why": "W passato prossimo zaimek stoi przed *ha*, nigdy między *ha* a imiesłowem." },
+    { "id": "favori.e10", "type": "rewrite", "q": "Zastąp „a mio fratello” zaimkiem.", "it": "Ho spiegato tutto a mio fratello.", "pl": "Wszystko mu wyjaśniłem.", "answers": ["Gli ho spiegato tutto."], "why": "*A mio fratello* odpowiada na „komu?”, więc zastępuje je *gli* przed *ho*." },
+    { "id": "favori.e11", "type": "translate", "pl": "Dałem jej klucze.", "answers": ["Le ho dato le chiavi.", "Ho dato le chiavi a lei.", "Ho dato a lei le chiavi."], "why": "„Jej” to *le*, a po nim imiesłów zostaje bez zmian: *dato*, nie *data*." },
+    { "id": "favori.e12", "type": "translate", "pl": "Możesz mi pomóc?", "answers": ["Puoi aiutarmi?", "Mi puoi aiutare?", "Mi aiuti?", "Puoi darmi una mano?", "Mi puoi dare una mano?", "Mi dai una mano?"], "needs": ["favori.aiutare"], "why": "Zaimek *mi* dokleja się do bezokolicznika albo stoi przed *puoi*." }
+  ],
+  "phrases": [
+    { "id": "favori.f01", "it": ["Mi fai un favore?", "Mi puoi fare un favore?", "Puoi farmi un favore?"], "pl": "Zrobisz mi przysługę?", "pron": "mi faj un fa-WO-re" },
+    { "id": "favori.f02", "it": ["Mi dai una mano?", "Mi aiuti?"], "pl": "Pomożesz mi?", "pron": "mi daj U-na MA-no" },
+    { "id": "favori.f03", "it": ["Scusi, posso farLe una domanda?", "Scusi, Le posso fare una domanda?"], "pl": "Przepraszam, czy mogę zadać pani pytanie?", "pron": "SKU-zi, POS-so FAR-le U-na do-MAN-da" },
+    { "id": "favori.f04", "it": ["Ti mando un messaggio stasera."], "pl": "Wyślę ci wiadomość wieczorem.", "pron": "ti MAN-do un mes-SAD-dżo sta-SE-ra" },
+    { "id": "favori.f05", "it": ["Gli ho telefonato, ma non ha risposto."], "pl": "Dzwoniłem do niego, ale nie odebrał.", "pron": "lji o te-le-fo-NA-to, ma non a ris-POS-to" },
+    { "id": "favori.f06", "it": ["Grazie mille, sei molto gentile!"], "pl": "Wielkie dzięki, jesteś bardzo miły!", "pron": "GRA-cje MIL-le, sej MOL-to dżen-TI-le" }
+  ],
+  "dialogue": {
+    "id": "favori.d01", "title": "Kot na weekend", "scene": "Spotykasz na schodach sąsiada Paola.",
+    "lines": [
+      { "who": "Ty", "ty": true, "it": "Ciao, Paolo! Ti disturbo? Devo chiederti un favore.", "pl": "Cześć, Paolo! Przeszkadzam ci? Muszę cię poprosić o przysługę." },
+      { "who": "Paolo", "it": "No, figurati! Come posso aiutarti?", "pl": "Nie, skądże! Jak mogę ci pomóc?" },
+      { "who": "Ty", "ty": true, "it": "Questo fine settimana vado a Bologna. Puoi dare da mangiare al gatto?", "pl": "W ten weekend jadę do Bolonii. Możesz nakarmić kota?" },
+      { "who": "Paolo", "it": "Certo! Che cosa gli do?", "pl": "Jasne! Co mu dać?" },
+      { "who": "Ty", "ty": true, "it": "Il pesce la mattina e la carne la sera. Ti lascio le chiavi domani.", "pl": "Rybę rano, a mięso wieczorem. Zostawię ci jutro klucze." },
+      { "who": "Paolo", "it": "Perfetto. E se ho un problema, ti telefono.", "pl": "Świetnie. A jak będę miał problem, zadzwonię do ciebie." },
+      { "who": "Ty", "ty": true, "it": "Grazie, sei molto gentile. Ti porto un regalo da Bologna!", "pl": "Dzięki, jesteś bardzo miły. Przywiozę ci prezent z Bolonii!" },
+      { "who": "Paolo", "it": "Mi piacciono molto i tortellini!", "pl": "Bardzo lubię tortellini!" }
+    ]
+  },
+  "reading": {
+    "id": "favori.r01", "title": "La scala",
+    "parts": [
+      { "it": "A gennaio Piero, il mio vicino di casa, mi ha chiesto un favore: voleva la mia scala per un'ora. Gli ho detto di sì.", "pl": "W styczniu Piero, mój sąsiad, poprosił mnie o przysługę: chciał moją drabinę na godzinę. Zgodziłem się." },
+      { "it": "A marzo la scala era ancora da lui. Gli ho telefonato, ma non mi ha risposto. Allora ho bussato alla sua porta.", "pl": "W marcu drabina nadal była u niego. Zadzwoniłem do niego, ale nie odebrał. Więc zapukałem do jego drzwi." },
+      { "it": "«Ah, la scala! L'ho prestata alla signora Conti, al terzo piano.»", "pl": "„Ach, drabina! Pożyczyłem ją pani Conti, na trzecim piętrze”." },
+      { "it": "La signora Conti mi ha offerto un caffè e mi ha spiegato tutto: la scala era da Luca, al primo piano.", "pl": "Pani Conti poczęstowała mnie kawą i wszystko mi wyjaśniła: drabina była u Luki, na pierwszym piętrze." },
+      { "it": "Luca non l'aveva, ma mi ha dato un pezzo di torta. Non ho ancora la mia scala, ma adesso conosco tutto il palazzo.", "pl": "Luca jej nie miał, ale dał mi kawałek ciasta. Nadal nie mam swojej drabiny, ale teraz znam cały blok." }
+    ],
+    "questions": [
+      { "id": "favori.q01", "q": "Na jak długo Piero chciał pożyczyć drabinę?", "options": ["Na godzinę.", "Na jeden dzień.", "Do marca."], "answer": 0, "why": "W tekście: *voleva la mia scala per un'ora*." },
+      { "id": "favori.q02", "q": "Co zrobiła pani Conti?", "options": ["Poczęstowała autora kawą.", "Oddała mu drabinę.", "Nie otworzyła drzwi."], "answer": 0, "why": "*Mi ha offerto un caffè* znaczy „poczęstowała mnie kawą”." },
+      { "id": "favori.q03", "q": "Co dobrego wynikło z tej historii?", "options": ["Autor poznał wszystkich sąsiadów.", "Autor dostał nową drabinę.", "Piero przeprosił autora."], "answer": 0, "why": "Drabiny nie odzyskał, ale szukając jej, chodził od drzwi do drzwi: *adesso conosco tutto il palazzo*." }
+    ]
+  }
+}

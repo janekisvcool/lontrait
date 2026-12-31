@@ -17,9 +17,9 @@ export function Options({ id, options, answer, lang, picked, onPick }: { id: str
   return (
     <div className="grid gap-3">
       {order.map((i) => {
-        const look = picked === null ? 'border-line bg-card' : i === answer ? 'border-ok bg-ok-bg' : i === picked ? 'border-bad bg-bad-bg' : 'border-line bg-card opacity-55'
-        return <button key={i} type="button" data-option={i} disabled={picked !== null} onClick={() => onPick(i)} className={`flex min-h-15 items-center justify-between gap-3 rounded-2xl border-2 px-5 py-3 text-left text-xl ${look}`}>
-          {lang === 'it' ? <It>{options[i]}</It> : <span>{options[i]}</span>}
+        const look = picked === null ? 'border-line' : i === answer ? 'border-ok bg-ok-bg' : i === picked ? 'border-bad bg-bad-bg' : 'border-line opacity-45'
+        return <button key={i} type="button" data-option={i} disabled={picked !== null} onClick={() => onPick(i)} className={`flex min-h-15 items-center justify-between gap-3 rounded-2xl border px-5 py-3 text-left text-xl ${look}`}>
+          {lang === 'it' ? <It className="text-2xl">{options[i]}</It> : <span>{options[i]}</span>}
           {picked !== null && i === answer && <Icon name="check" />}{picked === i && i !== answer && <Icon name="close" />}
         </button>
       })}

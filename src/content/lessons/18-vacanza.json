@@ -1,0 +1,81 @@
+{
+  "id": "vacanza", "order": 18, "level": "A2",
+  "title": "Wakacje", "titleIt": "Le vacanze",
+  "goal": "Opowiesz, dokąd pojechałeś na wakacje, kiedy wróciłeś i co się wydarzyło.",
+  "words": [
+    { "id": "vacanza.vacanze", "it": ["le vacanze"], "g": "f", "plural": true, "pl": "wakacje", "pron": "le wa-KAN-ce", "ex": { "it": "Dove vai per le vacanze?", "pl": "Dokąd jedziesz na wakacje?" }, "note": "„Na wakacjach” to *in vacanza*, w liczbie pojedynczej." },
+    { "id": "vacanza.viaggio", "it": ["il viaggio"], "g": "m", "pl": "podróż", "pron": "il WJAD-dżo", "ex": { "it": "Buon viaggio!", "pl": "Szczęśliwej podróży!" } },
+    { "id": "vacanza.valigia", "it": ["la valigia"], "g": "f", "pl": "walizka", "pron": "la wa-LI-dża", "ex": { "it": "La mia valigia non è arrivata.", "pl": "Moja walizka nie dotarła." } },
+    { "id": "vacanza.albergo", "it": ["l'albergo", "l'hotel"], "g": "m", "pl": "hotel", "pron": "lal-BER-go", "ex": { "it": "L'albergo è vicino al mare.", "pl": "Hotel jest blisko morza." } },
+    { "id": "vacanza.spiaggia", "it": ["la spiaggia"], "g": "f", "pl": "plaża", "pron": "la SPJAD-dża", "ex": { "it": "Siamo andati in spiaggia.", "pl": "Poszliśmy na plażę." } },
+    { "id": "vacanza.isola", "it": ["l'isola"], "g": "f", "pl": "wyspa", "pron": "LI-zo-la", "ex": { "it": "La Sicilia è un'isola.", "pl": "Sycylia jest wyspą." }, "note": "„Na wyspie” to *sull'isola*, ale „na Sycylii” to *in Sicilia*." },
+    { "id": "vacanza.aereo", "it": ["l'aereo", "l'aeroplano"], "g": "m", "pl": "samolot", "pron": "la-E-re-o", "ex": { "it": "L'aereo parte alle nove.", "pl": "Samolot odlatuje o dziewiątej." } },
+    { "id": "vacanza.gita", "it": ["la gita", "l'escursione"], "g": "f", "pl": "wycieczka", "pron": "la DŻI-ta", "ex": { "it": "Domenica facciamo una gita al lago.", "pl": "W niedzielę robimy wycieczkę nad jezioro." } },
+    { "id": "vacanza.uscire", "it": ["uscire"], "pl": "wychodzić, wyjść", "pron": "u-SZI-re", "ex": { "it": "Ieri sera sono uscito con gli amici.", "pl": "Wczoraj wieczorem wyszedłem z przyjaciółmi." }, "note": "Nieregularny: *esco*, *esci*, *esce*." },
+    { "id": "vacanza.entrare", "it": ["entrare"], "pl": "wchodzić, wejść (do środka)", "pron": "en-TRA-re", "ex": { "it": "Siamo entrati in un museo.", "pl": "Weszliśmy do muzeum." } },
+    { "id": "vacanza.restare", "it": ["restare", "rimanere"], "pl": "zostać (na miejscu)", "pron": "res-TA-re", "ex": { "it": "Sono restato a casa.", "pl": "Zostałem w domu." }, "note": "W mowie częściej usłyszysz *sono rimasto*, od *rimanere*." },
+    { "id": "vacanza.cadere", "it": ["cadere"], "pl": "upaść, spaść", "pron": "ka-DE-re", "ex": { "it": "Il telefono è caduto in acqua.", "pl": "Telefon wpadł do wody." } },
+    { "id": "vacanza.salire", "it": ["salire"], "pl": "wchodzić na górę, wsiadać", "pron": "sa-LI-re", "ex": { "it": "Siamo saliti sul treno.", "pl": "Wsiedliśmy do pociągu." }, "note": "W teraźniejszości: *salgo*, *sali*, *sale*." },
+    { "id": "vacanza.prenotare", "it": ["prenotare"], "pl": "rezerwować", "pron": "pre-no-TA-re", "ex": { "it": "Ho prenotato una camera per due notti.", "pl": "Zarezerwowałem pokój na dwie noce." } }
+  ],
+  "grammar": {
+    "title": "Czas przeszły z essere",
+    "points": [
+      { "text": "Czasowniki, które mówią o ruchu dokądś, pozostaniu albo zmianie stanu, tworzą przeszłość z *essere*, a nie z *avere*. Wtedy imiesłów zgadza się z osobą, dokładnie jak w polskim „poszedł, poszła, poszli”.", "table": [["Marco è andato", "Marco poszedł"], ["Marta è andata", "Marta poszła"], ["i ragazzi sono andati", "chłopcy poszli"], ["le ragazze sono andate", "dziewczyny poszły"]] },
+      { "text": "Odmieniasz *essere*, a końcówkę imiesłowu dobierasz jak w przymiotniku. W grupie mieszanej wygrywa rodzaj męski.", "table": [["sono andato, sono andata", "poszedłem, poszłam"], ["sei andato, sei andata", "poszedłeś, poszłaś"], ["siamo andati, siamo andate", "poszliśmy, poszłyśmy"], ["siete andati, siete andate", "poszliście, poszłyście"]] },
+      { "text": "Najważniejsze czasowniki z *essere* warto zapamiętać. *Essere* i *venire* mają imiesłów nieregularny.", "table": [["andare, venire", "andato, venuto"], ["arrivare, partire, tornare", "arrivato, partito, tornato"], ["uscire, entrare", "uscito, entrato"], ["salire, cadere, restare", "salito, caduto, restato"], ["essere", "stato"]] },
+      { "text": "Wszystkie czasowniki zwrotne też łączą się z *essere*.", "examples": [{ "it": "Mi sono alzato tardi.", "pl": "Wstałem późno." }, { "it": "Giulia si è alzata presto.", "pl": "Giulia wstała wcześnie." }] },
+      { "text": "Uwaga na pułapkę: *viaggiare*, *nuotare*, *camminare* („chodzić”) i *dormire* łączą się z *avere*. Mówią, co robiłeś, a nie dokąd dotarłeś.", "examples": [{ "it": "Abbiamo viaggiato in treno.", "pl": "Podróżowaliśmy pociągiem." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "vacanza.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Marta ___ andata al mare.", "pl": "Marta pojechała nad morze.", "options": ["è", "ha", "sono"], "answer": 0, "why": "*Andare* mówi o ruchu dokądś, więc łączy się z *essere*." },
+    { "id": "vacanza.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Le ragazze sono ___ ieri.", "pl": "Dziewczyny wyjechały wczoraj.", "options": ["partite", "partiti", "partita"], "answer": 0, "why": "Przy *essere* imiesłów zgadza się z osobą, a *le ragazze* to liczba mnoga żeńska." },
+    { "id": "vacanza.e03", "type": "gap", "it": "Io e Luca siamo ___ domenica sera.", "pl": "Ja i Luca wróciliśmy w niedzielę wieczorem.", "hint": "tornare", "answers": ["tornati"], "why": "Dwóch mężczyzn to liczba mnoga męska, więc końcówka *-i*." },
+    { "id": "vacanza.e04", "type": "listen", "it": "Siamo usciti presto e siamo tornati tardi.", "options": ["Wyszliśmy wcześnie i wróciliśmy późno.", "Wyszliśmy późno i wróciliśmy wcześnie.", "Wyszli wcześnie i wrócili późno."], "answer": 0, "why": "*Usciti* to „wyszliśmy”, *tornati* to „wróciliśmy”, a *siamo* wskazuje na „nas”." },
+    { "id": "vacanza.e05", "type": "choice", "q": "Która forma pasuje?", "it": "Ieri ___ per un'ora.", "pl": "Wczoraj pływałem przez godzinę.", "options": ["ho nuotato", "sono nuotato", "è nuotato"], "answer": 0, "why": "*Nuotare* mówi, co robiłeś, a nie dokąd dotarłeś, więc łączy się z *avere*." },
+    { "id": "vacanza.e06", "type": "gap", "it": "Anna, a che ora ___?", "pl": "Anno, o której przyjechałaś?", "hint": "arrivare", "answers": ["sei arrivata"], "why": "Mówisz do kobiety, więc przy *sei* imiesłów kończy się na *-a*." },
+    { "id": "vacanza.e07", "type": "gap", "it": "I bambini ___ in spiaggia.", "pl": "Dzieci zostały na plaży.", "hint": "restare", "answers": ["sono restati", "sono rimasti"], "why": "*Restare* łączy się z *essere*, a *i bambini* to liczba mnoga męska." },
+    { "id": "vacanza.e08", "type": "gap", "it": "Stamattina mi ___ alle sei.", "pl": "Dziś rano wstałem o szóstej.", "hint": "alzarsi", "answers": ["sono alzato"], "why": "Czasowniki zwrotne zawsze tworzą przeszłość z *essere*, a *mi* zostaje na początku." },
+    { "id": "vacanza.e09", "type": "order", "pl": "Moja siostra spadła ze schodów.", "words": ["Mia", "sorella", "è", "caduta", "dalle", "scale"], "answers": ["Mia sorella è caduta dalle scale"], "why": "*Cadere* bierze *essere*, a „ze schodów” to *da + le*, czyli *dalle scale*." },
+    { "id": "vacanza.e10", "type": "rewrite", "q": "Powiedz to samo o Marcie. Zmień tylko to, co trzeba.", "it": "Marco è uscito alle otto ed è tornato tardi.", "pl": "Marta wyszła o ósmej i wróciła późno.", "answers": ["Marta è uscita alle otto ed è tornata tardi.", "Marta è uscita alle otto e è tornata tardi.", "Marta è uscita alle otto e tornata tardi."], "why": "Oba czasowniki łączą się z *essere*, więc oba imiesłowy dostają końcówkę *-a*." },
+    { "id": "vacanza.e11", "type": "translate", "pl": "Samolot przyleciał z opóźnieniem.", "answers": ["L'aereo è arrivato in ritardo.", "L'aereo è arrivato con ritardo.", "L'aereo è atterrato in ritardo."], "needs": ["vacanza.aereo"], "why": "*Arrivare* łączy się z *essere*, a *aereo* jest męski, stąd *arrivato*." },
+    { "id": "vacanza.e12", "type": "translate", "pl": "Wczoraj poszliśmy na plażę.", "answers": ["Ieri siamo andati in spiaggia.", "Ieri siamo andati alla spiaggia.", "Siamo andati in spiaggia ieri.", "Siamo andati alla spiaggia ieri.", "Ieri noi siamo andati in spiaggia.", "Noi ieri siamo andati in spiaggia."], "needs": ["vacanza.spiaggia"], "why": "„Poszliśmy” to *siamo andati*, a „na plażę” najczęściej *in spiaggia*." }
+  ],
+  "phrases": [
+    { "id": "vacanza.f01", "it": ["Dove sei andato in vacanza?", "Dove sei andata in vacanza?"], "pl": "Dokąd pojechałeś na wakacje?", "pron": "DO-we sej an-DA-to in wa-KAN-ca" },
+    { "id": "vacanza.f02", "it": ["Sono andato in Sicilia con mia moglie."], "pl": "Pojechałem z żoną na Sycylię.", "pron": "SO-no an-DA-to in si-CZI-lja kon MI-a MO-lje" },
+    { "id": "vacanza.f03", "it": ["Siamo tornati ieri sera."], "pl": "Wróciliśmy wczoraj wieczorem.", "pron": "SJA-mo tor-NA-ti JE-ri SE-ra" },
+    { "id": "vacanza.f04", "it": ["La mia valigia non è arrivata."], "pl": "Moja walizka nie dotarła.", "pron": "la MI-a wa-LI-dża non e ar-ri-WA-ta" },
+    { "id": "vacanza.f05", "it": ["Ho prenotato una camera per due notti."], "pl": "Zarezerwowałem pokój na dwie noce.", "pron": "o pre-no-TA-to U-na KA-me-ra per DU-e NOT-ti" },
+    { "id": "vacanza.f06", "it": ["Siamo restati in spiaggia tutto il giorno.", "Siamo rimasti in spiaggia tutto il giorno."], "pl": "Zostaliśmy na plaży cały dzień.", "pron": "SJA-mo res-TA-ti in SPJAD-dża TUT-to il DŻOR-no" }
+  ],
+  "dialogue": {
+    "id": "vacanza.d01", "title": "Po powrocie", "scene": "Pierwszy dzień po urlopie. Chiara pyta, jak było.",
+    "lines": [
+      { "who": "Chiara", "it": "Bentornato! Dove sei andato in vacanza?", "pl": "Witaj z powrotem! Dokąd pojechałeś na wakacje?" },
+      { "who": "Ty", "ty": true, "it": "Sono andato in Sicilia con mia moglie.", "pl": "Pojechałem z żoną na Sycylię." },
+      { "who": "Chiara", "it": "Che bello! E quando siete tornati?", "pl": "Super! A kiedy wróciliście?" },
+      { "who": "Ty", "ty": true, "it": "Ieri notte. L'aereo è partito con tre ore di ritardo!", "pl": "Wczoraj w nocy. Samolot odleciał z trzygodzinnym opóźnieniem!" },
+      { "who": "Chiara", "it": "Mamma mia! E l'albergo?", "pl": "O rany! A hotel?" },
+      { "who": "Ty", "ty": true, "it": "Piccolo ma molto bello, vicino alla spiaggia.", "pl": "Mały, ale bardzo ładny, blisko plaży." },
+      { "who": "Chiara", "it": "Siete stati anche sull'Etna?", "pl": "Byliście też na Etnie?" },
+      { "who": "Ty", "ty": true, "it": "Mia moglie è salita in cima. Io sono restato al bar!", "pl": "Żona weszła na szczyt. Ja zostałem w barze!" }
+    ]
+  },
+  "reading": {
+    "id": "vacanza.r01", "title": "Due valigie nere",
+    "parts": [
+      { "it": "L'estate scorsa io e mia moglie siamo andati in Sardegna. L'aereo è arrivato alle dieci e siamo andati subito in albergo.", "pl": "Zeszłego lata pojechaliśmy z żoną na Sardynię. Samolot przyleciał o dziesiątej i od razu pojechaliśmy do hotelu." },
+      { "it": "In camera mia moglie ha guardato nella valigia e ha trovato dodici libri di matematica e una cravatta verde.", "pl": "W pokoju żona zajrzała do walizki i znalazła dwanaście książek do matematyki i zielony krawat." },
+      { "it": "Così siamo tornati in aeroporto. All'entrata abbiamo incontrato un signore alto, con una valigia nera come la nostra.", "pl": "Wróciliśmy więc na lotnisko. Przy wejściu spotkaliśmy wysokiego pana z czarną walizką, taką jak nasza." },
+      { "it": "«Buongiorno, signora», ha domandato, «questo cappello è Suo?» Così è cominciata la nostra amicizia con Paolo, professore di matematica.", "pl": "„Dzień dobry pani” – zapytał – „czy to pani kapelusz?”. Tak zaczęła się nasza przyjaźń z Paolem, profesorem matematyki." },
+      { "it": "Il mese scorso Paolo è venuto a Varsavia. È uscito dall'aeroporto con un grande sorriso e con una valigia rossa.", "pl": "W zeszłym miesiącu Paolo przyjechał do Warszawy. Wyszedł z lotniska z szerokim uśmiechem i z czerwoną walizką." }
+    ],
+    "questions": [
+      { "id": "vacanza.q01", "q": "Co żona znalazła w walizce?", "options": ["książki do matematyki i krawat", "damski kapelusz", "zielone ubrania profesora"], "answer": 0, "why": "W tekście jest *dodici libri di matematica e una cravatta verde*." },
+      { "id": "vacanza.q02", "q": "Gdzie autor i jego żona spotkali Paola?", "options": ["przy wejściu na lotnisko", "w hotelowym pokoju", "w samolocie"], "answer": 0, "why": "Wrócili *in aeroporto* i spotkali go *all'entrata*." },
+      { "id": "vacanza.q03", "q": "Dlaczego Paolo przyjechał do Warszawy z czerwoną walizką?", "options": ["Nie chciał, żeby ktoś znów pomylił ją ze swoją.", "Zgubił czarną walizkę na Sardynii.", "Dostał ją w prezencie od autora."], "answer": 0, "why": "Tekst nie mówi tego wprost, ale cała przygoda wzięła się z dwóch jednakowych czarnych walizek." }
+    ]
+  }
+}

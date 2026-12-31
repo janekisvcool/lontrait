@@ -1,0 +1,86 @@
+{
+  "id": "notizie", "order": 44, "level": "B2",
+  "title": "Wiadomości", "titleIt": "Le notizie",
+  "goal": "Zrozumiesz wiadomości w radiu i gazecie i sam opowiesz, co się wydarzyło.",
+  "words": [
+    { "id": "notizie.telegiornale", "it": ["il telegiornale", "il tg", "il notiziario"], "g": "m", "pl": "wiadomości telewizyjne, dziennik", "pron": "il te-le-dżor-NA-le", "ex": { "it": "L'ho sentito al telegiornale.", "pl": "Usłyszałem to w wiadomościach." }, "note": "Skrót *tg* czytaj *ti-dżi*." },
+    { "id": "notizie.quotidiano", "it": ["il quotidiano", "il giornale"], "g": "m", "pl": "gazeta codzienna", "pron": "il kuo-ti-DJA-no", "ex": { "it": "Questo quotidiano viene letto in tutta Italia.", "pl": "Tę gazetę czyta się w całych Włoszech." }, "note": "Jako przymiotnik *quotidiano* znaczy „codzienny”." },
+    { "id": "notizie.fonte", "it": ["la fonte"], "g": "f", "pl": "źródło (informacji)", "pron": "la FON-te", "ex": { "it": "La fonte non è affidabile.", "pl": "To źródło nie jest wiarygodne." } },
+    { "id": "notizie.diffondere", "it": ["diffondere una notizia"], "pl": "rozpowszechnić wiadomość", "pron": "dif-FON-de-re U-na no-TI-cja", "ex": { "it": "La notizia è stata diffusa ieri sera.", "pl": "Wiadomość rozpowszechniono wczoraj wieczorem." }, "note": "Imiesłów: *diffuso*." },
+    { "id": "notizie.smentire", "it": ["smentire"], "pl": "zdementować", "pron": "zmen-TI-re", "ex": { "it": "Il ministro ha smentito tutto.", "pl": "Minister wszystko zdementował." } },
+    { "id": "notizie.furto", "it": ["il furto"], "g": "m", "pl": "kradzież", "pron": "il FUR-to", "ex": { "it": "Il furto è stato scoperto la mattina dopo.", "pl": "Kradzież odkryto następnego ranka." } },
+    { "id": "notizie.ladro", "it": ["il ladro"], "g": "m", "pl": "złodziej", "pron": "il LA-dro", "ex": { "it": "Il ladro è entrato dalla finestra.", "pl": "Złodziej wszedł przez okno." } },
+    { "id": "notizie.arrestare", "it": ["arrestare"], "pl": "aresztować", "pron": "ar-res-TA-re", "ex": { "it": "Due uomini sono stati arrestati all'alba.", "pl": "O świcie aresztowano dwóch mężczyzn." } },
+    { "id": "notizie.inchiesta", "it": ["l'inchiesta", "l'indagine"], "g": "f", "pl": "śledztwo, dochodzenie", "pron": "lin-KJES-ta", "ex": { "it": "È stata aperta un'inchiesta.", "pl": "Wszczęto śledztwo." }, "note": "*L'inchiesta* to też duży reportaż śledczy." },
+    { "id": "notizie.testimone", "it": ["il testimone", "la testimone"], "g": "m", "pl": "świadek", "pron": "il tes-ti-MO-ne", "ex": { "it": "L'unico testimone non ricorda niente.", "pl": "Jedyny świadek nic nie pamięta." } },
+    { "id": "notizie.vittima", "it": ["la vittima"], "g": "f", "pl": "ofiara (np. wypadku)", "pron": "la WIT-ti-ma", "ex": { "it": "Per fortuna non ci sono state vittime.", "pl": "Na szczęście nie było ofiar." }, "note": "Zawsze rodzaju żeńskiego, także gdy chodzi o mężczyznę." },
+    { "id": "notizie.ferire", "it": ["ferire"], "pl": "zranić", "pron": "fe-RI-re", "ex": { "it": "Nell'incidente sono state ferite due persone.", "pl": "W wypadku ranne zostały dwie osoby." } },
+    { "id": "notizie.incendio", "it": ["l'incendio"], "g": "m", "pl": "pożar", "pron": "lin-CZEN-djo", "ex": { "it": "L'incendio è stato spento in due ore.", "pl": "Pożar ugaszono w dwie godziny." } },
+    { "id": "notizie.sindaco", "it": ["il sindaco"], "g": "m", "pl": "burmistrz", "pron": "il SIN-da-ko", "ex": { "it": "Il sindaco viene eletto ogni cinque anni.", "pl": "Burmistrza wybiera się co pięć lat." } },
+    { "id": "notizie.inaugurare", "it": ["inaugurare"], "pl": "uroczyście otworzyć", "pron": "i-nau-gu-RA-re", "ex": { "it": "Il nuovo ponte sarà inaugurato a maggio.", "pl": "Nowy most zostanie otwarty w maju." } },
+    { "id": "notizie.luogo", "it": ["avere luogo", "aver luogo", "svolgersi", "tenersi"], "pl": "odbyć się (o wydarzeniu)", "pron": "a-WE-re LUO-go", "ex": { "it": "L'incontro avrà luogo in municipio.", "pl": "Spotkanie odbędzie się w ratuszu." } }
+  ],
+  "grammar": {
+    "title": "Został aresztowany: strona bierna",
+    "points": [
+      { "text": "Stronę bierną tworzysz jak po polsku: *essere* i imiesłów. Imiesłów zawsze zgadza się z tym, o czym mówisz. Sprawcę, czyli polskie „przez”, wprowadza *da* (z rodzajnikiem: *dal, dalla, dai…*).", "examples": [{ "it": "La lettera è stata scritta da Anna.", "pl": "List został napisany przez Annę." }, { "it": "I ladri sono stati visti dalla vicina.", "pl": "Złodzieje zostali zauważeni przez sąsiadkę." }] },
+      { "text": "O czasie mówi samo *essere*. Reszta się nie zmienia.", "table": [["è chiuso", "jest zamykany / zamknięty"], ["è stato chiuso", "został zamknięty"], ["era chiuso", "był zamykany / zamknięty"], ["sarà chiuso", "zostanie zamknięty"], ["deve essere chiuso", "musi zostać zamknięty"]] },
+      { "text": "Zamiast *essere* może stać *venire*, które pokazuje samą czynność, a nie stan. Uwaga: *venire* działa tylko w czasach prostych, więc nie ma *è venuto chiuso*.", "examples": [{ "it": "Il museo è chiuso.", "pl": "Muzeum jest zamknięte." }, { "it": "Il museo viene chiuso alle sei.", "pl": "Muzeum zamyka się o szóstej." }] },
+      { "text": "*Andare* i imiesłów to „trzeba, należy”. Spotkasz to w instrukcjach i na lekach.", "examples": [{ "it": "Questo modulo va compilato.", "pl": "Ten formularz trzeba wypełnić." }, { "it": "Le medicine vanno prese dopo i pasti.", "pl": "Leki należy brać po posiłkach." }] },
+      { "text": "Gdy sprawca nie jest ważny, Polak powie „aresztowano, otwarto, zbudowano”. Włoch użyje strony biernej: *è stato arrestato, è stato aperto, è stato costruito*." }
+    ]
+  },
+  "exercises": [
+    { "id": "notizie.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Il ladro ___ arrestato ieri.", "pl": "Złodziej został wczoraj aresztowany.", "options": ["ha", "è stato", "è venuto"], "answer": 1, "why": "„Został” to *è stato*. *Venire* w stronie biernej nie tworzy czasów złożonych." },
+    { "id": "notizie.e02", "type": "choice", "q": "Które słowo pasuje?", "it": "Il museo è stato inaugurato ___ sindaco.", "pl": "Muzeum zostało otwarte przez burmistrza.", "options": ["per il", "del", "dal"], "answer": 2, "why": "Sprawcę wprowadza *da*, a razem z *il* daje *dal*." },
+    { "id": "notizie.e03", "type": "choice", "q": "Które słowo pasuje?", "it": "Questa medicina ___ presa la mattina.", "pl": "Ten lek trzeba brać rano.", "options": ["va", "bisogna", "deve"], "answer": 0, "why": "*Andare* i imiesłów znaczy „trzeba”. *Deve* wymagałoby jeszcze *essere*, a *bisogna* bezokolicznika." },
+    { "id": "notizie.e04", "type": "gap", "it": "Le finestre sono ___ rotte dal vento.", "pl": "Okna zostały wybite przez wiatr.", "hint": "essere", "answers": ["state"], "why": "*Finestre* to rodzaj żeński w liczbie mnogiej, więc zgadza się nie tylko *rotte*, ale też *state*." },
+    { "id": "notizie.e05", "type": "listen", "it": "La notizia è stata smentita dal ministro.", "options": ["Minister zdementował tę wiadomość.", "Minister został zaskoczony tą wiadomością.", "Ta wiadomość dotyczy ministra."], "answer": 0, "why": "*Dal ministro* wskazuje sprawcę: to minister zdementował wiadomość." },
+    { "id": "notizie.e06", "type": "gap", "it": "Ogni giorno il giornale ___ letto da migliaia di persone.", "pl": "Codziennie gazetę czytają tysiące ludzi.", "hint": "venire", "answers": ["viene"], "why": "*Venire* podkreśla powtarzającą się czynność i stoi w formie „on”: *viene letto*." },
+    { "id": "notizie.e07", "type": "gap", "it": "L'incendio è stato ___ da un vicino.", "pl": "Pożar został odkryty przez sąsiada.", "hint": "scoprire", "answers": ["scoperto"], "why": "Imiesłów *scoprire* jest nieregularny, tak jak *aprire*: *aperto, scoperto*." },
+    { "id": "notizie.e08", "type": "gap", "it": "Questi errori ___ corretti subito.", "pl": "Te błędy trzeba od razu poprawić.", "hint": "andare", "answers": ["vanno"], "why": "*Andare* zgadza się z *errori*, więc liczba mnoga: *vanno corretti*." },
+    { "id": "notizie.e09", "type": "order", "pl": "Ulica zostanie zamknięta na trzy miesiące.", "words": ["La", "strada", "verrà", "chiusa", "per", "tre", "mesi"], "answers": ["La strada verrà chiusa per tre mesi", "Per tre mesi la strada verrà chiusa", "La strada per tre mesi verrà chiusa", "Verrà chiusa la strada per tre mesi", "Verrà chiusa per tre mesi la strada"], "why": "*Verrà* to czas przyszły od *venire*, a imiesłów zgadza się z *strada*: *chiusa*." },
+    { "id": "notizie.e10", "type": "rewrite", "q": "Zamień na stronę bierną. Zacznij od *Due ladri*.", "it": "La polizia ha arrestato due ladri.", "pl": "Dwaj złodzieje zostali aresztowani przez policję.", "answers": ["Due ladri sono stati arrestati dalla polizia."], "why": "*Ha arrestato* zmienia się w *sono stati arrestati*, a dawny podmiot dostaje *da*: *dalla polizia*." },
+    { "id": "notizie.e11", "type": "rewrite", "q": "Powiedz to krócej, z czasownikiem *andare*.", "it": "Il conto deve essere pagato subito.", "pl": "Rachunek trzeba zapłacić od razu.", "answers": ["Il conto va pagato subito.", "Il conto va subito pagato."], "why": "*Va pagato* zastępuje całe *deve essere pagato*." },
+    { "id": "notizie.e12", "type": "translate", "pl": "Dom został sprzedany przez moich rodziców.", "answers": ["La casa è stata venduta dai miei genitori.", "La casa è stata venduta dai miei."], "why": "*Casa* wymaga *stata venduta*, a *da* łączy się z rodzajnikiem przed *miei*: *dai miei genitori*." }
+  ],
+  "phrases": [
+    { "id": "notizie.f01", "it": ["Hai sentito la notizia?"], "pl": "Słyszałeś tę wiadomość?", "pron": "aj sen-TI-to la no-TI-cja" },
+    { "id": "notizie.f02", "it": ["Non è ancora stato deciso niente.", "Non è stato ancora deciso niente."], "pl": "Nic jeszcze nie zostało postanowione.", "pron": "non e an-KO-ra STA-to de-CZI-zo NJEN-te" },
+    { "id": "notizie.f03", "it": ["Mi hanno rubato il portafoglio."], "pl": "Ukradziono mi portfel.", "pron": "mi AN-no ru-BA-to il por-ta-FO-ljo" },
+    { "id": "notizie.f04", "it": ["Va fatto entro domani."], "pl": "To trzeba zrobić do jutra.", "pron": "wa FAT-to EN-tro do-MA-ni" },
+    { "id": "notizie.f05", "it": ["Da chi è stato scritto questo libro?"], "pl": "Kto napisał tę książkę?", "pron": "da ki e STA-to SKRIT-to KUES-to LI-bro" },
+    { "id": "notizie.f06", "it": ["Secondo alcune fonti, il volo è stato cancellato."], "pl": "Według niektórych źródeł lot został odwołany.", "pron": "se-KON-do al-KU-ne FON-ti, il WO-lo e STA-to kan-czel-LA-to" }
+  ],
+  "reading": {
+    "id": "notizie.r01", "title": "Una biblioteca al binario 2",
+    "parts": [
+      { "it": "La vecchia stazione di Valchiara, chiusa da vent'anni, è stata riaperta sabato scorso. Non arriverà nessun treno, però: lungo i binari sono stati messi novemila libri.", "pl": "Stara stacja w Valchiarze, nieczynna od dwudziestu lat, została w zeszłą sobotę ponownie otwarta. Nie przyjedzie tu jednak żaden pociąg: wzdłuż torów ustawiono dziewięć tysięcy książek." },
+      { "it": "L'edificio era stato danneggiato da un incendio e doveva essere demolito. L'idea di salvarlo è venuta a un gruppo di pendolari che lì, da giovani, avevano aspettato insieme centinaia di treni.", "pl": "Budynek został wcześniej zniszczony przez pożar i miał być zburzony. Na pomysł, żeby go ocalić, wpadła grupa osób, które w młodości dojeżdżały stąd do pracy i razem czekały na setki pociągów." },
+      { "it": "Il progetto è stato finanziato in gran parte dagli abitanti. Per due anni sono state organizzate cene, lotterie e perfino una gara di torte, vinta, secondo alcune fonti, dal sindaco. La notizia è stata subito smentita dall'interessato.", "pl": "Projekt został sfinansowany w dużej części przez mieszkańców. Przez dwa lata organizowano kolacje, loterie, a nawet konkurs na ciasto, który według niektórych źródeł wygrał burmistrz. Sam zainteresowany natychmiast zdementował tę wiadomość." },
+      { "it": "Le regole sono insolite. Il silenzio viene rispettato solo nella sala d'attesa; al binario 2, invece, si può leggere ad alta voce. I libri vanno restituiti entro un mese, ma chi è in ritardo non paga: scrive due righe su quello che ha letto.", "pl": "Zasady są nietypowe. Cisza obowiązuje tylko w poczekalni, natomiast na peronie drugim można czytać na głos. Książki trzeba zwrócić w ciągu miesiąca, ale spóźnialscy nie płacą: piszą parę zdań o tym, co przeczytali." },
+      { "it": "Durante la festa è stato molto fotografato il tabellone delle partenze. Al posto delle città, oggi ci sono i titoli dei libri più richiesti.", "pl": "Podczas uroczystości chętnie fotografowano tablicę odjazdów. Zamiast nazw miast są na niej dziś tytuły najczęściej wypożyczanych książek." },
+      { "it": "Solo l'orologio in fondo al binario non è stato riparato. «È stata una nostra scelta», spiega la bibliotecaria. «Chi entra qui non deve correre a prendere nessun treno.»", "pl": "Tylko zegar na końcu peronu nie został naprawiony. „To był nasz wybór”, wyjaśnia bibliotekarka. „Kto tu wchodzi, nie musi biec na żaden pociąg”." }
+    ],
+    "questions": [
+      { "id": "notizie.q01", "q": "Chi ha pagato la maggior parte dei lavori?", "options": ["Le ferrovie", "Gli abitanti del posto", "Il sindaco"], "answer": 1, "why": "*È stato finanziato in gran parte dagli abitanti*: sprawcę wskazuje *dagli*." },
+      { "id": "notizie.q02", "q": "Che cosa succede a chi restituisce un libro in ritardo?", "options": ["Deve scrivere qualcosa sul libro letto.", "Paga una piccola somma.", "Non può più entrare."], "answer": 0, "why": "*Non paga: scrive due righe*, czyli krótką notatkę o przeczytanej książce." },
+      { "id": "notizie.q03", "q": "Perché l'orologio è rimasto fermo?", "options": ["Mancavano i soldi per ripararlo.", "Era stato distrutto dall'incendio.", "Per invitare i lettori a non avere fretta."], "answer": 2, "why": "Bibliotekarka mówi, że to świadomy wybór: tutaj nikt nie musi się spieszyć na pociąg." }
+    ]
+  },
+  "dialogue": {
+    "id": "notizie.d01", "title": "Kradzież w muzeum", "scene": "Rano w barze barista Franco komentuje wiadomości z gazety.",
+    "lines": [
+      { "who": "Franco", "it": "Hai letto? Stanotte è stato rubato un quadro al museo!", "pl": "Czytałeś? Dziś w nocy z muzeum skradziono obraz!" },
+      { "who": "Ty", "ty": true, "it": "Davvero? Da chi è stato scoperto il furto?", "pl": "Naprawdę? Kto odkrył kradzież?" },
+      { "who": "Franco", "it": "Da una signora delle pulizie, alle sei di mattina.", "pl": "Sprzątaczka, o szóstej rano." },
+      { "who": "Ty", "ty": true, "it": "E i ladri sono stati arrestati?", "pl": "A złodzieje zostali aresztowani?" },
+      { "who": "Franco", "it": "No, ma c'è un testimone. È stata vista una macchina rossa.", "pl": "Nie, ale jest świadek. Widziano czerwony samochód." },
+      { "who": "Ty", "ty": true, "it": "Strano, però. Il museo non viene sorvegliato di notte?", "pl": "Dziwne jednak. Czy muzeum nie jest w nocy pilnowane?" },
+      { "who": "Franco", "it": "Dovrebbe! Infatti è stata aperta un'inchiesta.", "pl": "Powinno być! I rzeczywiście wszczęto śledztwo." },
+      { "who": "Ty", "ty": true, "it": "Quale quadro è stato portato via?", "pl": "Który obraz został skradziony?" },
+      { "who": "Franco", "it": "Il bello è che era una copia! L'originale è a Roma, dove viene restaurato.", "pl": "Najlepsze jest to, że to była kopia! Oryginał jest w Rzymie, w renowacji." },
+      { "who": "Ty", "ty": true, "it": "Allora ai ladri va spiegata una cosa: prima si legge il giornale!", "pl": "W takim razie złodziejom trzeba coś wytłumaczyć: najpierw czyta się gazetę!" }
+    ]
+  }
+}

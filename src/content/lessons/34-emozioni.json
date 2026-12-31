@@ -1,0 +1,85 @@
+{
+  "id": "emozioni", "order": 34, "level": "B1",
+  "title": "Emocje i nadzieje", "titleIt": "Che emozione!",
+  "goal": "Powiesz, na co masz nadzieję, czego się boisz i z czego się cieszysz.",
+  "words": [
+    { "id": "emozioni.sperare", "it": ["sperare"], "pl": "mieć nadzieję", "pron": "spe-RA-re", "ex": { "it": "Spero di rivederti presto.", "pl": "Mam nadzieję, że wkrótce znów cię zobaczę." } },
+    { "id": "emozioni.umore", "it": ["l'umore"], "g": "m", "pl": "humor, nastrój", "pron": "lu-MO-re", "ex": { "it": "Oggi il capo è di cattivo umore.", "pl": "Szef ma dziś zły humor." }, "note": "Po włosku humoru się nie „ma”, tylko się w nim „jest”: *essere di buon umore*, *essere di cattivo umore*." },
+    { "id": "emozioni.preoccuparsi", "it": ["preoccuparsi"], "pl": "martwić się", "pron": "pre-ok-ku-PAR-si", "ex": { "it": "Non ti preoccupare, va tutto bene.", "pl": "Nie martw się, wszystko w porządku." } },
+    { "id": "emozioni.arrabbiarsi", "it": ["arrabbiarsi"], "pl": "zezłościć się, rozgniewać się", "pron": "ar-rab-BJAR-si", "ex": { "it": "Si arrabbia per ogni piccola cosa.", "pl": "Złości się o każdą drobnostkę." }, "note": "„Zły na kogoś” to *arrabbiato con qualcuno*." },
+    { "id": "emozioni.calmarsi", "it": ["calmarsi", "tranquillizzarsi"], "pl": "uspokoić się", "pron": "kal-MAR-si", "ex": { "it": "Calmati e respira.", "pl": "Uspokój się i oddychaj." } },
+    { "id": "emozioni.vergognarsi", "it": ["vergognarsi"], "pl": "wstydzić się", "pron": "wer-go-NIAR-si", "ex": { "it": "Mi vergogno di parlare in pubblico.", "pl": "Wstydzę się mówić publicznie." } },
+    { "id": "emozioni.mancare", "it": ["mancare"], "pl": "brakować (też o kimś, za kim się tęskni)", "pron": "man-KA-re", "ex": { "it": "Mi manchi tanto.", "pl": "Bardzo za tobą tęsknię." }, "note": "Dosłownie „brakujesz mi”. Podmiotem jest osoba, za którą tęsknisz." },
+    { "id": "emozioni.abbracciare", "it": ["abbracciare"], "pl": "przytulić, objąć", "pron": "ab-brat-CZA-re", "ex": { "it": "Mi ha abbracciato forte.", "pl": "Mocno mnie przytulił." }, "note": "Na końcu wiadomości: *ti abbraccio*, czyli „ściskam”." },
+    { "id": "emozioni.sorridere", "it": ["sorridere"], "pl": "uśmiechać się", "pron": "sor-RI-de-re", "ex": { "it": "Sorridi, ti faccio una foto!", "pl": "Uśmiechnij się, robię ci zdjęcie!" }, "note": "Bez *si*, inaczej niż po polsku. Imiesłów: *sorriso*." },
+    { "id": "emozioni.gioia", "it": ["la gioia"], "g": "f", "pl": "radość", "pron": "la DŻO-ja", "ex": { "it": "Che gioia vederti qui!", "pl": "Co za radość widzieć cię tutaj!" } },
+    { "id": "emozioni.ansia", "it": ["l'ansia"], "g": "f", "pl": "niepokój, trema (silne zdenerwowanie)", "pron": "LAN-sja", "ex": { "it": "Prima degli esami ho sempre l'ansia.", "pl": "Przed egzaminami zawsze jestem niespokojny." } },
+    { "id": "emozioni.deluso", "it": ["deluso"], "pl": "rozczarowany", "pron": "de-LU-zo", "ex": { "it": "Sono rimasto deluso dal concerto.", "pl": "Koncert mnie rozczarował." }, "note": "„Rozczarowany czymś” to *deluso da* albo *deluso di*." },
+    { "id": "emozioni.commosso", "it": ["commosso"], "pl": "wzruszony", "pron": "kom-MOS-so", "ex": { "it": "Alla cerimonia erano tutti commossi.", "pl": "Na uroczystości wszyscy byli wzruszeni." } },
+    { "id": "emozioni.geloso", "it": ["geloso"], "pl": "zazdrosny (o kogoś)", "pron": "dże-LO-zo", "ex": { "it": "È geloso di sua moglie.", "pl": "Jest zazdrosny o żonę." }, "note": "Gdy zazdrościsz komuś na przykład domu, jesteś *invidioso*, a nie *geloso*." }
+  ],
+  "grammar": {
+    "title": "Spero che tu possa: congiuntivo nieregularny",
+    "points": [
+      { "text": "Większość form nieregularnych zrobisz sam. Weź formę „ja” z czasu teraźniejszego i zamień *-o* na *-a*: *faccio*, więc *faccia*. Ta forma służy dla *io*, *tu* i *lui / lei*, a dla *loro* dodajesz *-no*.", "table": [["fare: faccia, facciano", "robić"], ["andare: vada, vadano", "iść, jechać"], ["venire: venga, vengano", "przychodzić"], ["potere: possa, possano", "móc"], ["dire: dica, dicano", "mówić"], ["uscire: esca, escano", "wychodzić"], ["volere: voglia, vogliano", "chcieć"]] },
+      { "text": "Cztery czasowniki trzeba zapamiętać osobno. Przy *noi* forma jest taka sama jak w czasie teraźniejszym: *andiamo*. Przy *voi* zamieniasz w niej *-mo* na *-te*: *andiate*, *possiate*, *facciate*.", "table": [["stare: stia, stiano", "czuć się, być"], ["dare: dia, diano", "dawać"], ["sapere: sappia, sappiano", "wiedzieć"], ["dovere: debba, debbano", "musieć"]] },
+      { "text": "*Congiuntivo* stoi nie tylko po opiniach, ale też po uczuciach, życzeniach i konieczności. W polskim często masz tam „żeby”.", "table": [["spero che", "mam nadzieję, że"], ["ho paura che", "boję się, że"], ["sono contento che", "cieszę się, że"], ["mi dispiace che", "przykro mi, że"], ["voglio che", "chcę, żeby"], ["bisogna che", "trzeba, żeby"], ["è meglio che", "lepiej, żeby"]] },
+      { "text": "Jeśli po obu stronach chodzi o tę samą osobę, nie ma *che* ani *congiuntivo*. Zamiast tego dajesz *di* i bezokolicznik. Po *voglio* i *bisogna* bezokolicznik stoi bez *di*.", "examples": [{ "it": "Spero che tu arrivi in tempo.", "pl": "Mam nadzieję, że (ty) zdążysz." }, { "it": "Spero di arrivare in tempo.", "pl": "Mam nadzieję, że (ja) zdążę." }, { "it": "Voglio restare qui.", "pl": "Chcę tu zostać." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "emozioni.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Spero che tu ___ bene.", "pl": "Mam nadzieję, że dobrze się czujesz.", "options": ["stia", "stai", "stare"], "answer": 0, "why": "Po *spero che* stoi *congiuntivo*, a *stare* ma w nim formę *stia*." },
+    { "id": "emozioni.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Bisogna che lui ___ dal medico.", "pl": "Trzeba, żeby poszedł do lekarza.", "options": ["vada", "va", "andare"], "answer": 0, "why": "Po *bisogna che* stoi *congiuntivo*. *Vada* powstaje z *vado*." },
+    { "id": "emozioni.e03", "type": "gap", "it": "Ho paura che lui non ___ venire.", "pl": "Boję się, że on nie może przyjść.", "hint": "potere", "answers": ["possa"], "why": "Z *posso* robisz *possa*, bo po *ho paura che* potrzebny jest *congiuntivo*." },
+    { "id": "emozioni.e04", "type": "listen", "it": "Mi dispiace che tu non possa venire.", "options": ["Szkoda, że nie możesz przyjść.", "Szkoda, że nie mogę przyjść.", "Szkoda, że ona nie chce przyjść."], "answer": 0, "why": "*Possa* pasuje do kilku osób, ale *tu* wskazuje, że chodzi o ciebie." },
+    { "id": "emozioni.e05", "type": "choice", "q": "Która wersja pasuje?", "it": "Spero ___ presto.", "pl": "Mam nadzieję, że szybko wrócę.", "options": ["di tornare", "che torno", "a tornare"], "answer": 0, "why": "To ja mam nadzieję i to ja wrócę, więc zamiast *che* jest *di* i bezokolicznik." },
+    { "id": "emozioni.e06", "type": "gap", "it": "Voglio che tu mi ___ la verità.", "pl": "Chcę, żebyś mi powiedział prawdę.", "hint": "dire", "answers": ["dica"], "why": "Chcę, żeby ktoś inny coś zrobił, więc *voglio che* i *congiuntivo*: z *dico* robisz *dica*." },
+    { "id": "emozioni.e07", "type": "gap", "it": "Non credo che i bambini lo ___ apposta.", "pl": "Nie sądzę, żeby dzieci robiły to specjalnie.", "hint": "fare", "answers": ["facciano"], "why": "Z *faccio* powstaje *faccia*, a przy *loro* dodajesz *-no*." },
+    { "id": "emozioni.e08", "type": "order", "pl": "Boję się, że ona jest rozczarowana.", "words": ["Ho", "paura", "che", "lei", "sia", "delusa"], "answers": ["Ho paura che lei sia delusa", "Ho paura che sia delusa lei"], "why": "Po *ho paura che* „jest” to *sia*, a nie *è*." },
+    { "id": "emozioni.e09", "type": "gap", "it": "Sono felice ___ essere qui con voi.", "pl": "Cieszę się, że tu z wami jestem.", "answers": ["di"], "why": "W obu częściach chodzi o mnie, dlatego *di* i bezokolicznik." },
+    { "id": "emozioni.e10", "type": "rewrite", "q": "Zacznij zdanie od *spero che* i użyj *congiuntivo*.", "it": "Viene anche Paola.", "pl": "Paola też przychodzi. → Mam nadzieję, że Paola też przyjdzie.", "answers": ["Spero che venga anche Paola.", "Spero che anche Paola venga.", "Io spero che venga anche Paola.", "Io spero che anche Paola venga."], "why": "*Vengo* daje w *congiuntivo* formę *venga*, dobrą także dla *lei*." },
+    { "id": "emozioni.e11", "type": "rewrite", "q": "Zacznij zdanie od *bisogna che*.", "it": "Devi uscire di più.", "pl": "Musisz częściej wychodzić. → Trzeba, żebyś częściej wychodził.", "answers": ["Bisogna che tu esca di più.", "Bisogna che esca di più tu.", "Bisogna che tu esca più spesso."], "why": "*Bisogna che* zastępuje *devi*, a *uscire* przechodzi w *esca*." },
+    { "id": "emozioni.e12", "type": "translate", "pl": "Cieszę się, że możesz przyjść. (użyj *contento*)", "answers": ["Sono contento che tu possa venire.", "Sono molto contento che tu possa venire.", "Sono contento che possa venire tu."], "why": "Uczucie wobec kogoś innego wymaga *che* i *congiuntivo*: *che tu possa*." }
+  ],
+  "phrases": [
+    { "id": "emozioni.f01", "it": ["Spero che vada tutto bene."], "pl": "Mam nadzieję, że wszystko pójdzie dobrze.", "pron": "SPE-ro ke WA-da TUT-to BE-ne" },
+    { "id": "emozioni.f02", "it": ["Sono contento che tu sia qui."], "pl": "Cieszę się, że tu jesteś.", "pron": "SO-no kon-TEN-to ke tu SI-a kui" },
+    { "id": "emozioni.f03", "it": ["Non ti preoccupare, ci penso io.", "Non preoccuparti, ci penso io."], "pl": "Nie martw się, ja się tym zajmę.", "pron": "non ti pre-ok-ku-PA-re, czi PEN-so I-o" },
+    { "id": "emozioni.f04", "it": ["Ho paura che sia troppo tardi."], "pl": "Boję się, że jest za późno.", "pron": "o pa-U-ra ke SI-a TROP-po TAR-di" },
+    { "id": "emozioni.f05", "it": ["Mi manchi tanto."], "pl": "Bardzo za tobą tęsknię.", "pron": "mi MAN-ki TAN-to" },
+    { "id": "emozioni.f06", "it": ["Oggi sono di buon umore."], "pl": "Dzisiaj mam dobry humor.", "pron": "OD-dżi SO-no di buon u-MO-re" }
+  ],
+  "reading": {
+    "id": "emozioni.r01", "title": "Una frase sola",
+    "parts": [
+      { "it": "Stasera mio nonno recita a teatro per la prima volta. Ha ottantun anni e una frase sola: «Signora, è arrivato il treno».", "pl": "Dziś wieczorem mój dziadek po raz pierwszy gra w teatrze. Ma osiemdziesiąt jeden lat i tylko jedno zdanie: „Proszę pani, przyjechał pociąg”." },
+      { "it": "La ripete da tre settimane: in cucina, in ascensore, dal dentista.", "pl": "Powtarza je od trzech tygodni: w kuchni, w windzie, u dentysty." },
+      { "it": "Mia madre si preoccupa: «Ho paura che dimentichi tutto». Mia nonna ride: «Io spero solo che non dica altro!»", "pl": "Moja mama się martwi: „Boję się, że wszystko zapomni”. Babcia się śmieje: „Ja mam tylko nadzieję, że nie powie nic więcej!”" },
+      { "it": "Prima dello spettacolo gli porto un bicchiere d'acqua. È seduto su una valigia, bianco come un foglio. «Nonno, vuoi che andiamo a casa?»", "pl": "Przed przedstawieniem zanoszę mu szklankę wody. Siedzi na walizce, blady jak kartka papieru. „Dziadku, chcesz, żebyśmy poszli do domu?”" },
+      { "it": "«No», mi risponde. «Ho l'ansia, ma sono contento di avere ancora l'ansia alla mia età.»", "pl": "„Nie” – odpowiada. „Mam tremę, ale cieszę się, że w moim wieku jeszcze ją mam”." },
+      { "it": "Finalmente entra. Guarda il pubblico, poi guarda la nonna, in prima fila, e dice: «Signora, il treno è in ritardo. Per fortuna, così resto ancora un po' con Lei».", "pl": "Wreszcie wchodzi. Patrzy na publiczność, potem na babcię w pierwszym rzędzie i mówi: „Proszę pani, pociąg jest spóźniony. Na szczęście, bo dzięki temu zostanę z panią jeszcze trochę”." },
+      { "it": "Il pubblico applaude. L'attrice non sa che cosa fare. La nonna, che non piange mai, cerca un fazzoletto.", "pl": "Publiczność bije brawo. Aktorka nie wie, co zrobić. Babcia, która nigdy nie płacze, szuka chusteczki." },
+      { "it": "«Ha sbagliato la frase», dice mia madre. «No», risponde la nonna, commossa. «Finalmente l'ha detta bene.»", "pl": "„Pomylił zdanie” – mówi mama. „Nie” – odpowiada wzruszona babcia. „Wreszcie powiedział je dobrze”." }
+    ],
+    "questions": [
+      { "id": "emozioni.q01", "q": "Czego bała się mama?", "options": ["Że dziadek zapomni tekstu.", "Że dziadek powie za dużo.", "Że nikt nie przyjdzie."], "answer": 0, "why": "Mówi: *Ho paura che dimentichi tutto*. O mówieniu za dużo żartowała babcia." },
+      { "id": "emozioni.q02", "q": "Jak dziadek czuł się przed występem?", "options": ["Denerwował się, ale był z tego zadowolony.", "Chciał wrócić do domu.", "Był zupełnie spokojny."], "answer": 0, "why": "Ma *l'ansia*, ale jest *contento di avere ancora l'ansia*, czyli cieszy się, że życie go jeszcze porusza." },
+      { "id": "emozioni.q03", "q": "Dlaczego babcia uważa, że dziadek powiedział zdanie dobrze?", "options": ["Bo tak naprawdę mówił do niej, od serca.", "Bo nie słyszała, że się pomylił.", "Bo tak było napisane w sztuce."], "answer": 0, "why": "Dziadek patrzy na nią i zmienia tekst w wyznanie: *resto ancora un po' con Lei*." }
+    ]
+  },
+  "dialogue": {
+    "id": "emozioni.d01", "title": "Czekanie na telefon", "scene": "Elena była na ważnej rozmowie o pracę i od rana czeka na odpowiedź.",
+    "lines": [
+      { "who": "Elena", "it": "Non mi hanno ancora chiamato. Ho paura che non mi vogliano.", "pl": "Jeszcze nie zadzwonili. Boję się, że mnie nie chcą." },
+      { "who": "Ty", "ty": true, "it": "Calmati, sono solo le undici. È normale che ci voglia un po' di tempo.", "pl": "Uspokój się, jest dopiero jedenasta. To normalne, że trzeba trochę poczekać." },
+      { "who": "Elena", "it": "Lo so, ma ho un'ansia terribile. Stanotte non ho dormito.", "pl": "Wiem, ale strasznie się denerwuję. Dziś w nocy nie spałam." },
+      { "who": "Ty", "ty": true, "it": "Vuoi che facciamo due passi?", "pl": "Chcesz, żebyśmy się przeszli?" },
+      { "who": "Elena", "it": "E la telefonata?", "pl": "A telefon?" },
+      { "who": "Ty", "ty": true, "it": "Hai un cellulare, Elena. Bisogna che tu esca da questa cucina.", "pl": "Masz komórkę, Eleno. Musisz wyjść z tej kuchni." },
+      { "who": "Elena", "it": "Hai ragione. Sono contenta che tu sia qui.", "pl": "Masz rację. Cieszę się, że tu jesteś." },
+      { "who": "Ty", "ty": true, "it": "Aspetta... non è il tuo telefono?", "pl": "Czekaj… czy to nie twój telefon?" },
+      { "who": "Elena", "it": "Sì! Oddio, spero che siano loro. Rispondi tu!", "pl": "Tak! O matko, mam nadzieję, że to oni. Odbierz ty!" },
+      { "who": "Ty", "ty": true, "it": "Io? No, no. Respira e rispondi. Andrà tutto bene.", "pl": "Ja? Nie, nie. Oddychaj i odbierz. Wszystko będzie dobrze." }
+    ]
+  }
+}

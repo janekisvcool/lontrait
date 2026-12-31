@@ -1,0 +1,86 @@
+{
+  "id": "ricordi", "order": 35, "level": "B1",
+  "title": "Wspomnienia", "titleIt": "Ricordi",
+  "goal": "Opowiesz o przeszłości i powiesz, co wydarzyło się jeszcze wcześniej.",
+  "words": [
+    { "id": "ricordi.ricordo", "it": ["il ricordo"], "g": "m", "pl": "wspomnienie", "pron": "il ri-KOR-do", "ex": { "it": "Ho un bel ricordo di quell'estate.", "pl": "Mam miłe wspomnienie z tamtego lata." } },
+    { "id": "ricordi.ricordarsi", "it": ["ricordarsi", "ricordare"], "pl": "pamiętać, przypominać sobie", "pron": "ri-kor-DAR-si", "ex": { "it": "Non mi ricordo il suo nome.", "pl": "Nie pamiętam jego imienia." }, "note": "Przed bezokolicznikiem *di*: *ricordati di telefonare!*" },
+    { "id": "ricordi.nostalgia", "it": ["la nostalgia"], "g": "f", "pl": "tęsknota, nostalgia", "pron": "la nos-tal-DŻI-a", "ex": { "it": "Ho nostalgia di casa.", "pl": "Tęsknię za domem." }, "note": "Akcent pada na *i*: *nostalgìa*. Akcentu się nie zapisuje." },
+    { "id": "ricordi.diario", "it": ["il diario"], "g": "m", "pl": "pamiętnik", "pron": "il di-A-rjo", "ex": { "it": "Da ragazza teneva un diario.", "pl": "Jako dziewczyna prowadziła pamiętnik." }, "note": "„Pisać pamiętnik” to *tenere un diario*." },
+    { "id": "ricordi.riconoscere", "it": ["riconoscere"], "pl": "rozpoznać", "pron": "ri-ko-NO-sze-re", "ex": { "it": "Non ti ho riconosciuto con gli occhiali.", "pl": "Nie poznałem cię w okularach." }},
+    { "id": "ricordi.trasloco", "it": ["il trasloco"], "g": "m", "pl": "przeprowadzka", "pron": "il tras-LO-ko", "ex": { "it": "Durante il trasloco abbiamo rotto uno specchio.", "pl": "Podczas przeprowadzki stłukliśmy lustro." } },
+    { "id": "ricordi.soffitta", "it": ["la soffitta"], "g": "f", "pl": "strych", "pron": "la sof-FIT-ta", "ex": { "it": "In soffitta ci sono le foto dei nonni.", "pl": "Na strychu są zdjęcia dziadków." }, "note": "Sufit to *il soffitto*, z końcówką *-o*." },
+    { "id": "ricordi.odore", "it": ["l'odore"], "g": "m", "pl": "zapach (jakikolwiek)", "pron": "lo-DO-re", "ex": { "it": "Sento odore di pane.", "pl": "Czuję zapach chleba." }, "note": "Przyjemny zapach to częściej *il profumo*, a smród to *la puzza*." },
+    { "id": "ricordi.crescere", "it": ["crescere"], "pl": "rosnąć, dorastać", "pron": "KRE-sze-re", "ex": { "it": "Sono cresciuto in campagna.", "pl": "Dorastałem na wsi." }, "note": "Przeszłość tworzysz z *essere*: *sono cresciuto*." },
+    { "id": "ricordi.nascondere", "it": ["nascondere"], "pl": "schować, ukryć", "pron": "nas-KON-de-re", "ex": { "it": "Dove hai nascosto i regali?", "pl": "Gdzie schowałeś prezenty?" }, "note": "Imiesłów jest nieregularny: *nascosto*." },
+    { "id": "ricordi.scoprire", "it": ["scoprire", "venire a sapere"], "pl": "odkryć, dowiedzieć się", "pron": "sko-PRI-re", "ex": { "it": "Ho scoperto un segreto di famiglia.", "pl": "Odkryłem rodzinną tajemnicę." }, "note": "Imiesłów jest nieregularny: *scoperto*." },
+    { "id": "ricordi.accorgersi", "it": ["accorgersi", "notare"], "pl": "zauważyć, spostrzec", "pron": "ak-KOR-dżer-si", "ex": { "it": "Non mi sono accorto di niente.", "pl": "Niczego nie zauważyłem." }, "note": "„Zauważyć coś” to *accorgersi di qualcosa*. Imiesłów: *accorto*." },
+    { "id": "ricordi.perdersi", "it": ["perdersi di vista"], "pl": "stracić ze sobą kontakt (dosłownie: z oczu)", "pron": "PER-der-si di WIS-ta", "ex": { "it": "Dopo la scuola ci siamo persi di vista.", "pl": "Po szkole straciliśmy ze sobą kontakt." } },
+    { "id": "ricordi.appena", "it": ["appena"], "pl": "dopiero co, właśnie (przed chwilą)", "pron": "ap-PE-na", "ex": { "it": "Sono appena tornato a casa.", "pl": "Dopiero co wróciłem do domu." }, "note": "Stoi między *sono* albo *ho* a imiesłowem." }
+  ],
+  "grammar": {
+    "title": "Jeszcze wcześniej: trapassato prossimo",
+    "points": [
+      { "text": "Opowiadasz o przeszłości i chcesz cofnąć się o krok, do czegoś wcześniejszego. Polski dodaje wtedy „już” albo „wcześniej”, a włoski ma na to osobny czas.", "examples": [{ "it": "Sono arrivato in stazione, ma il treno era già partito.", "pl": "Dotarłem na dworzec, ale pociąg już odjechał." }] },
+      { "text": "Budowa jest prosta. Bierzesz *passato prossimo* i zmieniasz *ho* na *avevo*, a *sono* na *ero*. Imiesłów zostaje ten sam.", "table": [["avevo mangiato", "(wcześniej) zjadłem"], ["avevi visto", "(wcześniej) widziałeś"], ["aveva detto", "(wcześniej) powiedział"], ["ero andato", "(wcześniej) poszedłem"], ["eravamo usciti", "(wcześniej) wyszliśmy"], ["si erano conosciuti", "(wcześniej) się poznali"]] },
+      { "text": "Wybór między *avere* i *essere* się nie zmienia. Przy *essere* imiesłów nadal zgadza się z osobą.", "examples": [{ "it": "Anna era già uscita.", "pl": "Anna już wcześniej wyszła." }, { "it": "I miei erano andati a letto.", "pl": "Rodzice poszli już spać." }] },
+      { "text": "Ten czas lubi towarzystwo kilku słów: *già*, *non ancora*, *appena*, *mai*, *perché*. *Già*, *appena* i *mai* stoją w środku, przed imiesłowem.", "examples": [{ "it": "Avevo appena chiuso la porta.", "pl": "Dopiero co zamknąłem drzwi." }, { "it": "Non avevo mai visto la neve.", "pl": "Nigdy wcześniej nie widziałem śniegu." }] },
+      { "text": "Trzy czasy w jednym zdaniu: tło, zdarzenie i to, co było przed nim.", "table": [["Pioveva", "Padało. (tło: imperfetto)"], ["e sono tornato a casa", "i wróciłem do domu, (zdarzenie: passato prossimo)"], ["perché avevo dimenticato l'ombrello.", "bo zapomniałem parasola. (wcześniej: trapassato prossimo)"]] }
+    ]
+  },
+  "exercises": [
+    { "id": "ricordi.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Quando sono arrivato, il treno ___ già partito.", "pl": "Kiedy przyszedłem, pociąg już odjechał.", "options": ["era", "aveva", "ha"], "answer": 0, "why": "*Partire* łączy się z *essere*, więc w tym czasie z *era*." },
+    { "id": "ricordi.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Non avevo fame perché ___ già pranzato.", "pl": "Nie byłem głodny, bo już wcześniej zjadłem obiad.", "options": ["avevo", "ero", "avevi"], "answer": 0, "why": "*Pranzare* łączy się z *avere*, a mówisz o sobie, więc *avevo pranzato*." },
+    { "id": "ricordi.e03", "type": "gap", "it": "Fino a quel giorno non ___ mai visto il mare.", "pl": "Do tamtego dnia nigdy nie widziałem morza.", "hint": "avere", "answers": ["avevo"], "why": "Cofasz się przed „tamten dzień”, więc *avevo* zamiast *ho*." },
+    { "id": "ricordi.e04", "type": "listen", "it": "Quando ho telefonato, Anna era appena uscita.", "options": ["Gdy zadzwoniłem, Anna dopiero co wyszła.", "Gdy zadzwoniłem, Anna już wróciła.", "Anna wyszła zaraz po tym, jak zadzwoniłem."], "answer": 0, "why": "*Era uscita* to zdarzenie wcześniejsze niż telefon, a *appena* znaczy „dopiero co”." },
+    { "id": "ricordi.e05", "type": "choice", "q": "„Quando è arrivata Sara, avevamo cenato”. Co wydarzyło się najpierw?", "optLang": "pl", "options": ["Kolacja", "Przyjście Sary", "Jedno i drugie naraz"], "answer": 0, "why": "*Avevamo cenato* to czas „wcześniejszy”, więc kolacja była przed przyjściem Sary." },
+    { "id": "ricordi.e06", "type": "gap", "it": "Le mie sorelle erano già ___ a casa.", "pl": "Moje siostry już wcześniej wróciły do domu.", "hint": "tornare", "answers": ["tornate"], "why": "Przy *erano* imiesłów zgadza się z osobami: siostry, więc *-ate*." },
+    { "id": "ricordi.e07", "type": "gap", "it": "Luca era stanco perché non ___ bene.", "pl": "Luca był zmęczony, bo źle spał.", "hint": "dormire", "answers": ["aveva dormito"], "why": "Najpierw źle spał, potem był zmęczony. Wcześniejsza czynność to *aveva* i imiesłów." },
+    { "id": "ricordi.e08", "type": "order", "pl": "Schowałem pamiętnik na strychu. (jeszcze wcześniej)", "words": ["Avevo", "nascosto", "il", "diario", "in", "soffitta"], "answers": ["Avevo nascosto il diario in soffitta", "In soffitta avevo nascosto il diario", "Avevo nascosto in soffitta il diario"], "why": "*Avevo* i imiesłów trzymają się razem, a *nascosto* pochodzi od *nascondere*." },
+    { "id": "ricordi.e09", "type": "gap", "it": "Al bar mi sono accorto che ___ il portafoglio.", "pl": "W barze zauważyłem, że zgubiłem portfel.", "hint": "perdere", "answers": ["avevo perso", "avevo perduto"], "why": "Portfel zginął, zanim to zauważyłem, więc *avevo perso*." },
+    { "id": "ricordi.e10", "type": "rewrite", "q": "Połącz zdania słowem *perché*. Zacznij od *sono arrivato tardi*.", "it": "Ho perso l'autobus. Poi sono arrivato tardi.", "pl": "Uciekł mi autobus. Potem przyszedłem spóźniony. → Przyszedłem spóźniony, bo uciekł mi autobus.", "answers": ["Sono arrivato tardi perché avevo perso l'autobus.", "Sono arrivato tardi perché avevo perduto l'autobus."], "why": "Przyczyna była wcześniejsza niż spóźnienie, dlatego *ho perso* cofa się do *avevo perso*." },
+    { "id": "ricordi.e11", "type": "translate", "pl": "Nigdy wcześniej nie byłem we Włoszech.", "answers": ["Non ero mai stato in Italia.", "Io non ero mai stato in Italia.", "Non ero mai stato in Italia prima.", "Prima non ero mai stato in Italia.", "Non ero mai stato prima in Italia.", "Non ero mai stato in Italia prima di allora."], "why": "*Essere* łączy się z *essere*: *ero stato*, a *mai* wchodzi w środek." },
+    { "id": "ricordi.e12", "type": "translate", "pl": "Kiedy przyszliśmy, film już się zaczął.", "answers": ["Quando siamo arrivati, il film era già cominciato.", "Quando siamo arrivati, il film era già iniziato.", "Il film era già cominciato quando siamo arrivati.", "Il film era già iniziato quando siamo arrivati.", "Quando siamo arrivati, era già cominciato il film.", "Quando siamo arrivati, era già iniziato il film."], "why": "Film zaczął się przed waszym przyjściem. Bez dopełnienia *cominciare* łączy się z *essere*." }
+  ],
+  "phrases": [
+    { "id": "ricordi.f01", "it": ["Me ne ero completamente dimenticato.", "Me n'ero completamente dimenticato."], "pl": "Zupełnie o tym zapomniałem.", "pron": "me ne E-ro kom-ple-ta-MEN-te di-men-ti-KA-to" },
+    { "id": "ricordi.f02", "it": ["Non ci avevo mai pensato."], "pl": "Nigdy wcześniej o tym nie pomyślałem.", "pron": "non czi a-WE-wo maj pen-SA-to" },
+    { "id": "ricordi.f03", "it": ["Te l'avevo detto!"], "pl": "A nie mówiłem!", "pron": "te la-WE-wo DET-to" },
+    { "id": "ricordi.f04", "it": ["Ci eravamo già conosciuti, no?"], "pl": "Już się wcześniej poznaliśmy, prawda?", "pron": "czi e-ra-WA-mo dża ko-no-SZU-ti, no" },
+    { "id": "ricordi.f05", "it": ["Ti ricordi di me?"], "pl": "Pamiętasz mnie?", "pron": "ti ri-KOR-di di me" },
+    { "id": "ricordi.f06", "it": ["Ho dei bellissimi ricordi di quel posto."], "pl": "Mam przepiękne wspomnienia z tego miejsca.", "pron": "o dej bel-LIS-si-mi ri-KOR-di di kuel POS-to" }
+  ],
+  "reading": {
+    "id": "ricordi.r01", "title": "Sette passi dalla porta",
+    "parts": [
+      { "it": "Quando ho comprato la casa, i vecchi proprietari avevano già portato via tutto. In soffitta, però, avevano dimenticato una scatola.", "pl": "Kiedy kupiłem dom, dawni właściciele wszystko już zabrali. Na strychu zapomnieli jednak o pudełku." },
+      { "it": "Dentro c'era un diario. L'aveva scritto un certo Sandro, dieci anni, nell'estate del 1974.", "pl": "W środku był pamiętnik. Napisał go niejaki Sandro, lat dziesięć, latem 1974 roku." },
+      { "it": "Sandro aveva un segreto: aveva nascosto un tesoro in giardino, «a sette passi dalla porta».", "pl": "Sandro miał sekret: schował w ogrodzie skarb, „siedem kroków od drzwi”." },
+      { "it": "Ho contato i passi e ho cominciato a scavare. Niente. Poi mi sono messo a ridere: avevo contato i passi di un adulto!", "pl": "Odliczyłem kroki i zacząłem kopać. Nic. Potem zacząłem się śmiać: odliczyłem kroki dorosłego!" },
+      { "it": "Ho ricominciato con passi più corti e ho trovato un vecchio barattolo. C'erano tre monete, un fischietto e una lettera per «Sandro da grande».", "pl": "Zacząłem od nowa, krótszymi krokami, i znalazłem stary słoik. Były w nim trzy monety, gwizdek i list do „dorosłego Sandra”." },
+      { "it": "Non è stato difficile trovarlo: faceva il fornaio a due chilometri da casa mia. «Me ne ero completamente dimenticato», mi ha detto.", "pl": "Nietrudno było go znaleźć: był piekarzem dwa kilometry od mojego domu. „Zupełnie o tym zapomniałem” – powiedział mi." },
+      { "it": "Poi ha aperto la lettera. C'era una frase sola: «Spero che tu abbia finalmente un cane».", "pl": "Potem otworzył list. Było w nim jedno zdanie: „Mam nadzieję, że masz wreszcie psa”." },
+      { "it": "Sandro non ha risposto. Ha preso il fischietto e ha fischiato piano. Dal retro del negozio è arrivato, di corsa, un enorme cane bianco.", "pl": "Sandro nic nie odpowiedział. Wziął gwizdek i cicho zagwizdał. Z zaplecza sklepu przybiegł ogromny biały pies." }
+    ],
+    "questions": [
+      { "id": "ricordi.q01", "q": "Dlaczego autor za pierwszym razem nie znalazł skarbu?", "options": ["Bo robił za długie kroki.", "Bo szukał na strychu.", "Bo ktoś zabrał skarb wcześniej."], "answer": 0, "why": "*Avevo contato i passi di un adulto*, a skarb schował dziesięciolatek, którego kroki były krótsze." },
+      { "id": "ricordi.q02", "q": "Co Sandro pamiętał o skarbie?", "options": ["Nic, zupełnie o nim zapomniał.", "Tylko to, że był w ogrodzie.", "Wszystko, bo ciągle go szukał."], "answer": 0, "why": "Mówi: *Me ne ero completamente dimenticato*." },
+      { "id": "ricordi.q03", "q": "Co mówi zakończenie o marzeniu małego Sandra?", "options": ["Spełniło się.", "Już nie jest dla niego ważne.", "Dopiero teraz kupi sobie psa."], "answer": 0, "why": "Chłopiec chciał mieć psa, a na gwizdek przybiega *un enorme cane bianco*, który należy do dorosłego Sandra." }
+    ]
+  },
+  "dialogue": {
+    "id": "ricordi.d01", "title": "Czy my się znamy?", "scene": "W pociągu do Bolonii przygląda ci się jakaś kobieta w twoim wieku.",
+    "lines": [
+      { "who": "Chiara", "it": "Scusa, ci conosciamo? Hai una faccia familiare.", "pl": "Przepraszam, czy my się znamy? Masz znajomą twarz." },
+      { "who": "Ty", "ty": true, "it": "Aspetta... Chiara? La scuola di lingue, a Perugia!", "pl": "Czekaj… Chiara? Szkoła językowa w Perugii!" },
+      { "who": "Chiara", "it": "Ma certo! Eravamo compagni di classe. Non ti avevo riconosciuto con la barba.", "pl": "No jasne! Byliśmy w jednej grupie. Nie poznałam cię z brodą." },
+      { "who": "Ty", "ty": true, "it": "Ci siamo persi di vista dopo il corso. Ti avevo scritto due volte!", "pl": "Po kursie straciliśmy ze sobą kontakt. Pisałem do ciebie dwa razy!" },
+      { "who": "Chiara", "it": "Davvero? Che peccato, avevo cambiato indirizzo.", "pl": "Naprawdę? Jaka szkoda, zmieniłam wtedy adres." },
+      { "who": "Ty", "ty": true, "it": "Ti ricordi la gita ad Assisi? Avevamo perso l'ultimo treno.", "pl": "Pamiętasz wycieczkę do Asyżu? Uciekł nam ostatni pociąg." },
+      { "who": "Chiara", "it": "E avevamo mangiato la pizza sulle scale della stazione, sotto la pioggia!", "pl": "I jedliśmy pizzę na schodach dworca, w deszczu!" },
+      { "who": "Ty", "ty": true, "it": "È uno dei miei ricordi più belli. E adesso dove abiti?", "pl": "To jedno z moich najpiękniejszych wspomnień. A gdzie teraz mieszkasz?" },
+      { "who": "Chiara", "it": "A Bologna. Scendo alla prossima. Questa volta non perdiamoci di vista!", "pl": "W Bolonii. Wysiadam na następnej. Tym razem nie traćmy ze sobą kontaktu!" },
+      { "who": "Ty", "ty": true, "it": "No, no. Dammi il tuo numero, e questa volta controllalo due volte!", "pl": "Nie, nie. Daj mi swój numer, i tym razem sprawdź go dwa razy!" }
+    ]
+  }
+}

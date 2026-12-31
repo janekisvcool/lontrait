@@ -1,0 +1,81 @@
+{
+  "id": "medico", "order": 24, "level": "A2",
+  "title": "U lekarza", "titleIt": "Dal medico",
+  "goal": "Powiesz lekarzowi, co ci dolega, i zrozumiesz jego polecenia.",
+  "words": [
+    { "id": "medico.medico", "it": ["il medico", "il dottore"], "g": "m", "pl": "lekarz", "pron": "il ME-di-ko", "ex": { "it": "Domani vado dal medico.", "pl": "Jutro idę do lekarza." }, "note": "Do lekarza zwracasz się *dottore*, do lekarki *dottoressa*." },
+    { "id": "medico.ricetta", "it": ["la ricetta"], "g": "f", "pl": "recepta", "pron": "la ri-CZET-ta", "ex": { "it": "Per questa medicina serve la ricetta.", "pl": "Na to lekarstwo potrzebna jest recepta." }, "note": "To samo słowo oznacza przepis kulinarny." },
+    { "id": "medico.medicina", "it": ["la medicina", "il farmaco", "il medicinale"], "g": "f", "pl": "lekarstwo", "pron": "la me-di-CZI-na", "ex": { "it": "Ha preso la medicina?", "pl": "Wziął pan lekarstwo?" } },
+    { "id": "medico.compressa", "it": ["la compressa", "la pastiglia", "la pillola"], "g": "f", "pl": "tabletka", "pron": "la kom-PRES-sa", "ex": { "it": "Prenda una compressa dopo cena.", "pl": "Proszę wziąć tabletkę po kolacji." } },
+    { "id": "medico.febbre", "it": ["la febbre"], "g": "f", "pl": "gorączka", "pron": "la FEB-bre", "ex": { "it": "Ho la febbre a trentotto.", "pl": "Mam trzydzieści osiem stopni gorączki." } },
+    { "id": "medico.testa", "it": ["il mal di testa"], "g": "m", "pl": "ból głowy", "pron": "il mal di TES-ta", "ex": { "it": "Ho mal di testa.", "pl": "Boli mnie głowa." }, "note": "Tak samo: *mal di gola*, *mal di schiena*, *mal di denti*." },
+    { "id": "medico.raffreddore", "it": ["il raffreddore"], "g": "m", "pl": "przeziębienie, katar", "pron": "il raf-fred-DO-re", "ex": { "it": "È solo un raffreddore.", "pl": "To tylko przeziębienie." } },
+    { "id": "medico.tosse", "it": ["la tosse"], "g": "f", "pl": "kaszel", "pron": "la TOS-se", "ex": { "it": "Di notte ho molta tosse.", "pl": "W nocy mam silny kaszel." } },
+    { "id": "medico.gola", "it": ["la gola"], "g": "f", "pl": "gardło", "pron": "la GO-la", "ex": { "it": "Ho la gola rossa.", "pl": "Mam czerwone gardło." } },
+    { "id": "medico.schiena", "it": ["la schiena"], "g": "f", "pl": "plecy", "pron": "la SKJE-na", "ex": { "it": "Ho mal di schiena.", "pl": "Bolą mnie plecy." }, "note": "Po włosku plecy są w liczbie pojedynczej." },
+    { "id": "medico.faremale", "it": ["fare male", "far male"], "pl": "boleć", "pron": "FA-re MA-le", "ex": { "it": "Mi fa male la schiena.", "pl": "Bolą mnie plecy." }, "note": "Gdy boli kilka rzeczy: *mi fanno male le gambe*, bolą mnie nogi." },
+    { "id": "medico.riposarsi", "it": ["riposarsi", "riposare"], "pl": "odpoczywać", "pron": "ri-po-ZAR-si", "ex": { "it": "Oggi devo riposarmi.", "pl": "Dziś muszę odpocząć." } },
+    { "id": "medico.respirare", "it": ["respirare"], "pl": "oddychać", "pron": "res-pi-RA-re", "ex": { "it": "Non respiro bene.", "pl": "Źle mi się oddycha." } },
+    { "id": "medico.guarire", "it": ["guarire"], "pl": "wyzdrowieć", "pron": "gua-RI-re", "ex": { "it": "Sono guarito in tre giorni.", "pl": "Wyzdrowiałem w trzy dni." } }
+  ],
+  "grammar": {
+    "title": "Tryb rozkazujący: weź, proszę wziąć",
+    "points": [
+      { "text": "Do kolegi (*tu*) i do kilku osób (*voi*) używasz prawie tych samych form co w czasie teraźniejszym. Jedna różnica: przy czasownikach na *-are* forma *tu* kończy się na *-a*.", "table": [["parlare: parla! parlate!", "mów! mówcie!"], ["prendere: prendi! prendete!", "weź! weźcie!"], ["dormire: dormi! dormite!", "śpij! śpijcie!"], ["finire: finisci! finite!", "skończ! skończcie!"]] },
+      { "text": "Do pana i pani (*Lei*) końcówki się odwracają: *-are* dostaje *-i*, a *-ere* i *-ire* dostają *-a*. Po polsku powiesz „proszę” i bezokolicznik.", "table": [["parlare: parli!", "proszę mówić!"], ["prendere: prenda!", "proszę wziąć!"], ["dormire: dorma!", "proszę spać!"], ["finire: finisca!", "proszę skończyć!"]] },
+      { "text": "Zakaz do kolegi to *non* i bezokolicznik. W pozostałych osobach wystarczy dodać *non*.", "table": [["Non bere!", "Nie pij! (tu)"], ["Non beva!", "Proszę nie pić! (Lei)"], ["Non bevete!", "Nie pijcie! (voi)"]] },
+      { "text": "Najczęstsze formy nieregularne. Najpierw *tu*, potem *Lei*.", "table": [["essere: sii, sia", "bądź, proszę być"], ["avere: abbi, abbia", "miej, proszę mieć"], ["andare: va' (vai), vada", "idź, proszę iść"], ["fare: fa' (fai), faccia", "zrób, proszę zrobić"], ["stare: sta' (stai), stia", "zostań, proszę zostać"], ["dire: di', dica", "powiedz, proszę powiedzieć"], ["venire: vieni, venga", "chodź, proszę przyjść"]] },
+      { "text": "Do *tu* i *voi* zaimek doklejasz na końcu, przy *Lei* stawiasz go z przodu. W zakazie do *tu* możliwe są obie pozycje: *non prenderla* i *non la prendere*.", "table": [["Prendila! Riposati!", "Weź ją! Odpocznij!"], ["La prenda! Si riposi!", "Proszę ją wziąć! Proszę odpocząć!"], ["Dimmi! / Mi dica!", "Powiedz mi! / Proszę mi powiedzieć!"]] }
+    ]
+  },
+  "exercises": [
+    { "id": "medico.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Paolo, ___ questa medicina!", "pl": "Paolo, weź to lekarstwo!", "options": ["prendi", "prenda", "prendere"], "answer": 0, "why": "Do kolegi mówisz *prendi*, a *prenda* jest do pana lub pani." },
+    { "id": "medico.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Signora, ___ la bocca, per favore.", "pl": "Proszę otworzyć usta.", "options": ["apra", "apri", "aprire"], "answer": 0, "why": "Przy *Lei* czasowniki na *-ire* dostają końcówkę *-a*." },
+    { "id": "medico.e03", "type": "gap", "it": "Marco, ___ piano, non capisco!", "pl": "Marco, mów wolno, nie rozumiem!", "hint": "parlare", "answers": ["parla"], "why": "W rozkazie do *tu* czasowniki na *-are* mają końcówkę *-a*, a nie *-i*." },
+    { "id": "medico.e04", "type": "choice", "q": "Która forma pasuje?", "it": "Luca, non ___ troppo caffè!", "pl": "Luca, nie pij za dużo kawy!", "options": ["bere", "bevi", "beva"], "answer": 0, "why": "Zakaz do kolegi tworzysz z *non* i bezokolicznika." },
+    { "id": "medico.e05", "type": "listen", "it": "Prenda una compressa dopo i pasti.", "options": ["Proszę brać jedną tabletkę po posiłkach.", "Proszę brać jedną tabletkę przed posiłkami.", "Proszę kupić tabletki po obiedzie."], "answer": 0, "why": "*Prenda* to uprzejme polecenie od *prendere*, a *dopo* znaczy „po”." },
+    { "id": "medico.e06", "type": "gap", "it": "Signora, ___ con calma.", "pl": "Proszę spokojnie oddychać.", "hint": "respirare", "answers": ["respiri"], "why": "Przy *Lei* czasowniki na *-are* zmieniają końcówkę na *-i*." },
+    { "id": "medico.e07", "type": "gap", "it": "Hai la febbre: ___ a letto!", "pl": "Masz gorączkę: zostań w łóżku!", "hint": "stare", "answers": ["sta'", "stai"], "why": "*Stare* ma w rozkazie do *tu* formę skróconą *sta'*, w mowie częste jest też *stai*." },
+    { "id": "medico.e08", "type": "gap", "it": "Signora, non ___ paura.", "pl": "Proszę się nie bać.", "hint": "avere", "answers": ["abbia"], "why": "*Avere* jest nieregularne: do *Lei* mówisz *abbia*, także po *non*." },
+    { "id": "medico.e09", "type": "order", "pl": "Nie idź do pracy z gorączką!", "words": ["Non", "andare", "al", "lavoro", "con", "la", "febbre"], "answers": ["Non andare al lavoro con la febbre!", "Con la febbre non andare al lavoro!", "Non andare con la febbre al lavoro!"], "why": "Zakaz do *tu* to *non* i bezokolicznik, więc *non andare*." },
+    { "id": "medico.e10", "type": "rewrite", "q": "Powiedz to uprzejmie, do pana (Lei).", "it": "Prendi la medicina e riposati!", "pl": "Proszę wziąć lekarstwo i odpocząć!", "answers": ["Prenda la medicina e si riposi!"], "why": "Przy *Lei* końcówki się odwracają, a zaimek *si* przechodzi przed czasownik." },
+    { "id": "medico.e11", "type": "translate", "pl": "Boli mnie gardło.", "answers": ["Mi fa male la gola.", "Ho mal di gola.", "Ho il mal di gola.", "La gola mi fa male."], "needs": ["medico.gola", "medico.faremale"], "why": "Dosłownie „gardło robi mi źle”: *mi fa male* i to, co boli, z rodzajnikiem." },
+    { "id": "medico.e12", "type": "translate", "pl": "Nie martw się! (preoccuparsi)", "answers": ["Non preoccuparti!", "Non ti preoccupare!"], "why": "W zakazie do *tu* zaimek może stać przed bezokolicznikiem albo na jego końcu." }
+  ],
+  "phrases": [
+    { "id": "medico.f01", "it": ["Mi fa male la testa.", "Ho mal di testa."], "pl": "Boli mnie głowa.", "pron": "mi fa MA-le la TES-ta" },
+    { "id": "medico.f02", "it": ["Ho la febbre e la tosse."], "pl": "Mam gorączkę i kaszel.", "pron": "o la FEB-bre e la TOS-se" },
+    { "id": "medico.f03", "it": ["Dottore, non mi sento bene."], "pl": "Panie doktorze, źle się czuję.", "pron": "dot-TO-re, non mi SEN-to BE-ne" },
+    { "id": "medico.f04", "it": ["Quante volte al giorno devo prenderla?", "Quante volte al giorno la devo prendere?"], "pl": "Ile razy dziennie mam je brać? (lekarstwo)", "pron": "KUAN-te WOL-te al DŻOR-no DE-wo PREN-der-la" },
+    { "id": "medico.f05", "it": ["Mi dica, è grave?"], "pl": "Proszę mi powiedzieć, to coś poważnego?", "pron": "mi DI-ka, e GRA-we" },
+    { "id": "medico.f06", "it": ["Riposati e bevi molta acqua!"], "pl": "Odpocznij i pij dużo wody!", "pron": "ri-PO-za-ti e BE-wi MOL-ta AK-kua" }
+  ],
+  "dialogue": {
+    "id": "medico.d01", "title": "Wizyta u lekarza", "scene": "Jesteś w gabinecie doktor Riva.",
+    "lines": [
+      { "who": "Dottoressa Riva", "it": "Buongiorno, si accomodi. Mi dica, che cos'ha?", "pl": "Dzień dobry, proszę usiąść. Proszę powiedzieć, co panu dolega?" },
+      { "who": "Ty", "ty": true, "it": "Mi fa male la gola e ho la febbre.", "pl": "Boli mnie gardło i mam gorączkę." },
+      { "who": "Dottoressa Riva", "it": "Quando è cominciata la febbre?", "pl": "Kiedy zaczęła się gorączka?" },
+      { "who": "Ty", "ty": true, "it": "Domenica sera. Ieri avevo anche mal di testa.", "pl": "W niedzielę wieczorem. Wczoraj bolała mnie też głowa." },
+      { "who": "Dottoressa Riva", "it": "Apra la bocca, per favore. Sì, la gola è rossa. Prenda queste compresse, due volte al giorno.", "pl": "Proszę otworzyć usta. Tak, gardło jest czerwone. Proszę brać te tabletki, dwa razy dziennie." },
+      { "who": "Ty", "ty": true, "it": "Devo prenderle prima o dopo i pasti?", "pl": "Mam je brać przed posiłkami czy po?" },
+      { "who": "Dottoressa Riva", "it": "Dopo i pasti. Stia a casa, beva molto e non vada al lavoro.", "pl": "Po posiłkach. Proszę zostać w domu, dużo pić i nie iść do pracy." },
+      { "who": "Ty", "ty": true, "it": "Va bene, dottoressa. Grazie e buona giornata!", "pl": "Dobrze, pani doktor. Dziękuję i miłego dnia!" }
+    ]
+  },
+  "reading": {
+    "id": "medico.r01", "title": "Troppi consigli",
+    "parts": [
+      { "it": "Lunedì avevo la tosse e il mal di testa. Ho chiesto aiuto a tutti.", "pl": "W poniedziałek miałem kaszel i bolała mnie głowa. Poprosiłem wszystkich o pomoc." },
+      { "it": "Mia nonna mi ha detto: «Bevi latte caldo e non uscire!» Il mio collega mi ha scritto: «Non stare a letto! Esci, cammina, respira!»", "pl": "Babcia powiedziała mi: „Pij ciepłe mleko i nie wychodź!”. Kolega z pracy napisał do mnie: „Nie leż w łóżku! Wyjdź, spaceruj, oddychaj!”." },
+      { "it": "La vicina aveva una ricetta segreta: «Mangia aglio a colazione, a pranzo e a cena!» Ho fatto tutto.", "pl": "Sąsiadka miała tajny przepis: „Jedz czosnek na śniadanie, obiad i kolację!”. Zrobiłem wszystko." },
+      { "it": "Mercoledì stavo ancora male e sono andato dal medico. «Dottore, mi dica la verità. È grave?»", "pl": "W środę nadal źle się czułem i poszedłem do lekarza. „Panie doktorze, proszę powiedzieć mi prawdę. To coś poważnego?”" },
+      { "it": "Il medico ha aperto subito la finestra e mi ha risposto: «È solo un raffreddore. Si riposi, beva molta acqua e… non mangi più aglio, per favore!»", "pl": "Lekarz od razu otworzył okno i odpowiedział mi: „To tylko przeziębienie. Proszę odpoczywać, pić dużo wody i… nie jeść już czosnku, bardzo proszę!”." }
+    ],
+    "questions": [
+      { "id": "medico.q01", "q": "Co poradził kolega z pracy?", "options": ["Wyjść z domu i spacerować.", "Zostać w łóżku.", "Pić ciepłe mleko."], "answer": 0, "why": "Kolega napisał: *Non stare a letto! Esci, cammina, respira!*" },
+      { "id": "medico.q02", "q": "Co naprawdę dolegało autorowi?", "options": ["Zwykłe przeziębienie.", "Coś poważnego.", "Uczulenie na mleko."], "answer": 0, "why": "Lekarz mówi: *È solo un raffreddore*, „to tylko przeziębienie”." },
+      { "id": "medico.q03", "q": "Dlaczego lekarz od razu otworzył okno?", "options": ["Bo czuł zapach czosnku.", "Bo autor miał gorączkę.", "Bo chciał, żeby autor ćwiczył oddychanie."], "answer": 0, "why": "Autor jadł czosnek trzy razy dziennie, a lekarz prosi go na końcu, żeby już tego nie robił." }
+    ]
+  }
+}

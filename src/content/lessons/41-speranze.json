@@ -1,0 +1,86 @@
+{
+  "id": "speranze", "order": 41, "level": "B2",
+  "title": "Nadzieje i wątpliwości", "titleIt": "Speranze e dubbi",
+  "goal": "Powiesz, na co liczyłeś, czego się obawiałeś i czego chciałbyś od innych.",
+  "words": [
+    { "id": "speranze.magari", "it": ["magari"], "pl": "oby, żeby tak!", "pron": "ma-GA-ri", "ex": { "it": "Hai vinto? — Magari!", "pl": "Wygrałeś? — Chciałbym!" }, "note": "W zwykłym zdaniu *magari* znaczy „może”: *magari ti chiamo domani*." },
+    { "id": "speranze.augurarsi", "it": ["augurarsi"], "pl": "mieć wielką nadzieję, życzyć sobie (czasownik zwrotny)", "pron": "au-gu-RAR-si", "ex": { "it": "Mi auguro che tutto vada bene.", "pl": "Mam wielką nadzieję, że wszystko pójdzie dobrze." } },
+    { "id": "speranze.aspettarsi", "it": ["aspettarsi"], "pl": "spodziewać się", "pron": "as-pet-TAR-si", "ex": { "it": "Non mi aspettavo un regalo.", "pl": "Nie spodziewałem się prezentu." }, "note": "Bez *si* to „czekać”: *aspetto un regalo*." },
+    { "id": "speranze.aspettativa", "it": ["l'aspettativa"], "g": "f", "pl": "oczekiwanie (to, czego się spodziewamy)", "pron": "las-pet-ta-TI-wa", "ex": { "it": "Il film non era all'altezza delle aspettative.", "pl": "Film nie spełnił oczekiwań." } },
+    { "id": "speranze.illusione", "it": ["l'illusione"], "g": "f", "pl": "złudzenie", "pron": "lil-lu-ZJO-ne", "ex": { "it": "Era solo un'illusione.", "pl": "To było tylko złudzenie." } },
+    { "id": "speranze.delusione", "it": ["la delusione"], "g": "f", "pl": "rozczarowanie, zawód", "pron": "la de-lu-ZJO-ne", "ex": { "it": "Che delusione, pensavo che fosse più bello!", "pl": "Co za rozczarowanie, myślałem, że będzie ładniejszy!" } },
+    { "id": "speranze.deludere", "it": ["deludere"], "pl": "zawieść, rozczarować (kogoś)", "pron": "de-LU-de-re", "ex": { "it": "Non vorrei deludere i miei genitori.", "pl": "Nie chciałbym zawieść rodziców." }, "note": "Imiesłów: *deluso*." },
+    { "id": "speranze.rassegnarsi", "it": ["rassegnarsi"], "pl": "pogodzić się z losem, dać za wygraną", "pron": "ras-se-NJAR-si", "ex": { "it": "Non volevo che lui si rassegnasse.", "pl": "Nie chciałem, żeby się poddał." }, "note": "Fałszywy przyjaciel: „zrezygnować z czegoś” to *rinunciare a qualcosa*." },
+    { "id": "speranze.temere", "it": ["temere", "avere paura"], "pl": "obawiać się", "pron": "te-ME-re", "ex": { "it": "Temevo che il treno fosse in ritardo.", "pl": "Obawiałem się, że pociąg jest spóźniony." } },
+    { "id": "speranze.pretendere", "it": ["pretendere", "esigere"], "pl": "wymagać, żądać", "pron": "pre-TEN-de-re", "ex": { "it": "Pretendeva che lavorassimo anche la domenica.", "pl": "Wymagał, żebyśmy pracowali też w niedzielę." }, "note": "Fałszywy przyjaciel: „mieć do kogoś pretensje” to *avercela con qualcuno*." },
+    { "id": "speranze.fiducia", "it": ["la fiducia"], "g": "f", "pl": "zaufanie", "pron": "la fi-DU-cza", "ex": { "it": "Ho piena fiducia in te.", "pl": "Mam do ciebie pełne zaufanie." }, "note": "Po polsku „do kogoś”, po włosku *in qualcuno*." },
+    { "id": "speranze.scoraggiarsi", "it": ["scoraggiarsi", "perdersi d'animo"], "pl": "zniechęcić się", "pron": "sko-rad-DŻAR-si", "ex": { "it": "Si è scoraggiato dopo il primo errore.", "pl": "Zniechęcił się po pierwszym błędzie." } },
+    { "id": "speranze.sogno", "it": ["realizzare un sogno", "coronare un sogno"], "pl": "spełnić marzenie", "pron": "re-a-lid-DZA-re un SO-njo", "ex": { "it": "A sessant'anni ha realizzato un sogno.", "pl": "W wieku sześćdziesięciu lat spełnił marzenie." } },
+    { "id": "speranze.altezza", "it": ["essere all'altezza"], "pl": "stanąć na wysokości zadania, sprostać", "pron": "ES-se-re al-lal-TEC-ca", "ex": { "it": "Avevo paura di non essere all'altezza.", "pl": "Bałem się, że nie sprostam." } },
+    { "id": "speranze.speranza", "it": ["perdere la speranza"], "pl": "stracić nadzieję", "pron": "PER-de-re la spe-RAN-ca", "ex": { "it": "Non abbiamo mai perso la speranza.", "pl": "Nigdy nie straciliśmy nadziei." } },
+    { "id": "speranze.incoraggiare", "it": ["incoraggiare"], "pl": "dodać (komuś) otuchy, zachęcić", "pron": "in-ko-rad-DŻA-re", "ex": { "it": "Mi incoraggiava come se fosse mio fratello.", "pl": "Dodawał mi otuchy, jakby był moim bratem." } }
+  ],
+  "grammar": {
+    "title": "Chciałbym, żebyś przyszedł: congiuntivo imperfetto",
+    "points": [
+      { "text": "Znasz już *penso che sia*. Kiedy pierwszy czasownik przechodzi w przeszłość, drugi zmienia się na *congiuntivo imperfetto*: *pensavo che fosse*. Po polsku drugi czas zostaje bez zmian, po włosku musi się dopasować.", "examples": [{ "it": "Penso che Marco sia a casa.", "pl": "Myślę, że Marco jest w domu." }, { "it": "Pensavo che Marco fosse a casa.", "pl": "Myślałem, że Marco jest w domu." }] },
+      { "text": "Formy poznasz po podwójnym *s*. „Ja” i „ty” są identyczne, dlatego często dodaje się *io* lub *tu*. Uwaga: *voi* nie ma *ss*.", "table": [["che io parlassi, avessi, dormissi", "ja"], ["che tu parlassi, avessi, dormissi", "ty"], ["che lui / lei parlasse, avesse, dormisse", "on, ona"], ["che noi parlassimo, avessimo, dormissimo", "my"], ["che voi parlaste, aveste, dormiste", "wy"], ["che loro parlassero, avessero, dormissero", "oni"]] },
+      { "text": "Nieregularnych form jest niewiele. Końcówki są takie same.", "table": [["essere", "fossi, fossi, fosse, fossimo, foste, fossero"], ["fare", "facessi…"], ["dire", "dicessi…"], ["bere", "bevessi…"], ["dare", "dessi…"], ["stare", "stessi…"]] },
+      { "text": "Po *vorrei che*, *mi piacerebbe che*, *preferirei che* też stoi congiuntivo imperfetto, chociaż mówisz o teraźniejszości lub przyszłości. Zauważ, że po polsku jest podobnie: „chciałbym, żebyś przyszedł” też ma formę przeszłą.", "examples": [{ "it": "Vorrei che tu venissi con me.", "pl": "Chciałbym, żebyś poszedł ze mną." }] },
+      { "text": "Ta sama forma stoi po *come se* („jakby”) i po *magari* w znaczeniu „oby”. A gdy w obu częściach zdania jest ta sama osoba, zostaje bezokolicznik.", "examples": [{ "it": "Mi guardava come se fossi matto.", "pl": "Patrzył na mnie, jakbym był szalony." }, { "it": "Magari fosse vero!", "pl": "Oby to była prawda!" }, { "it": "Speravo di vederti.", "pl": "Miałem nadzieję, że cię zobaczę." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "speranze.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Vorrei che tu ___ con me.", "pl": "Chciałbym, żebyś poszedł ze mną.", "options": ["venissi", "vieni", "verrai"], "answer": 0, "why": "Po *vorrei che* stoi congiuntivo imperfetto, nawet gdy chodzi o przyszłość." },
+    { "id": "speranze.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Credevo che Marco ___ medico.", "pl": "Myślałem, że Marco jest lekarzem.", "options": ["sia", "fossi", "fosse"], "answer": 2, "why": "*Credevo* jest w przeszłości, więc potrzebny jest congiuntivo imperfetto, a dla „on” to *fosse*." },
+    { "id": "speranze.e03", "type": "choice", "q": "Która wersja jest poprawna?", "pl": "Miałem nadzieję, że zdążę na czas.", "options": ["Speravo che arrivo in tempo.", "Speravo di arrivare in tempo.", "Speravo arrivare in tempo."], "answer": 1, "why": "W obu częściach chodzi o tę samą osobę, dlatego zamiast *che* stoi *di* i bezokolicznik." },
+    { "id": "speranze.e04", "type": "gap", "it": "Speravo che voi ___ più tempo.", "pl": "Miałem nadzieję, że macie więcej czasu.", "hint": "avere", "answers": ["aveste"], "why": "Forma *voi* nie ma podwójnego *s*: *aveste*." },
+    { "id": "speranze.e05", "type": "listen", "it": "Non mi aspettavo che ci fosse tanta gente.", "options": ["Nie czekałem, aż przyjdzie tyle ludzi.", "Nie spodziewałem się, że będzie tylu ludzi.", "Nie chciałem, żeby było tylu ludzi."], "answer": 1, "why": "*Aspettarsi* z *si* to „spodziewać się”, a *ci fosse* to *c'è* w congiuntivo imperfetto." },
+    { "id": "speranze.e06", "type": "gap", "it": "Mi parlava come se io ___ un bambino.", "pl": "Mówił do mnie, jakbym był dzieckiem.", "hint": "essere", "answers": ["fossi"], "why": "Po *come se* stoi congiuntivo imperfetto, a *essere* ma temat *foss-*." },
+    { "id": "speranze.e07", "type": "gap", "it": "Preferirei che me lo ___ tu.", "pl": "Wolałbym, żebyś to ty mi to powiedział.", "hint": "dire", "answers": ["dicessi"], "why": "*Dire* zachowuje w tej formie dawny temat *dic-*, tak jak w imperfetto *dicevo*." },
+    { "id": "speranze.e08", "type": "gap", "it": "Dubitavo che loro ___ la verità.", "pl": "Wątpiłem, czy oni znają prawdę.", "hint": "sapere", "answers": ["sapessero"], "why": "Po *dubitare* zawsze stoi congiuntivo, a dla „oni” końcówka to *-ssero*." },
+    { "id": "speranze.e09", "type": "order", "pl": "Chciałbym, żebyś się na mnie nie obrażał.", "words": ["Vorrei", "che", "tu", "non", "te", "la", "prendessi", "con", "me"], "answers": ["Vorrei che tu non te la prendessi con me", "Vorrei che tu con me non te la prendessi"], "why": "Słówka *te la* stoją przed odmienionym czasownikiem, a *non* przed nimi." },
+    { "id": "speranze.e10", "type": "rewrite", "q": "Przenieś całe zdanie w przeszłość. Zacznij od *Temevo*.", "it": "Temo che Anna non capisca.", "pl": "Obawiałem się, że Anna nie rozumie.", "answers": ["Temevo che Anna non capisse."], "why": "Gdy *temo* zmienia się w *temevo*, congiuntivo presente *capisca* zmienia się w imperfetto *capisse*." },
+    { "id": "speranze.e11", "type": "rewrite", "q": "Wyraź to jako życzenie. Zacznij od *Mi piacerebbe che*.", "it": "Voi restate a cena.", "pl": "Chciałbym, żebyście zostali na kolacji.", "answers": ["Mi piacerebbe che voi restaste a cena.", "Mi piacerebbe che restaste a cena."], "why": "Po condizionale stoi congiuntivo imperfetto, a dla *voi* końcówka to *-ste*." },
+    { "id": "speranze.e12", "type": "translate", "pl": "Myślałem, że to jest łatwiejsze (użyj: pensare).", "answers": ["Pensavo che fosse più facile.", "Pensavo che questo fosse più facile.", "Pensavo fosse più facile.", "Pensavo che ciò fosse più facile.", "Io pensavo che fosse più facile.", "Pensavo che fosse più semplice."], "why": "Po polsku zostaje „jest”, ale po włosku *pensavo* wymaga *fosse*. W mowie *che* bywa tu pomijane." }
+  ],
+  "phrases": [
+    { "id": "speranze.f01", "it": ["Magari fosse vero!"], "pl": "Oby to była prawda!", "pron": "ma-GA-ri FOS-se WE-ro" },
+    { "id": "speranze.f02", "it": ["Pensavo che tu lo sapessi."], "pl": "Myślałem, że o tym wiesz.", "pron": "pen-SA-wo ke tu lo sa-PES-si" },
+    { "id": "speranze.f03", "it": ["Vorrei che mi dicessi la verità."], "pl": "Chciałbym, żebyś powiedział mi prawdę.", "pron": "wor-REJ ke mi di-CZES-si la we-ri-TA" },
+    { "id": "speranze.f04", "it": ["Non mi aspettavo che fosse così difficile."], "pl": "Nie spodziewałem się, że to będzie takie trudne.", "pron": "non mi as-pet-TA-wo ke FOS-se ko-ZI dif-FI-czi-le" },
+    { "id": "speranze.f05", "it": ["Secondo me ne vale la pena."], "pl": "Moim zdaniem warto.", "pron": "se-KON-do me ne WA-le la PE-na" },
+    { "id": "speranze.f06", "it": ["Mi fido di te, non mi deludere."], "pl": "Ufam ci, nie zawiedź mnie.", "pron": "mi FI-do di te, non mi de-LU-de-re" }
+  ],
+  "reading": {
+    "id": "speranze.r01", "title": "Il coro degli stonati",
+    "parts": [
+      { "it": "Quando la maestra Bianca ha appeso l'annuncio in biblioteca, tutti hanno pensato che fosse uno scherzo. C'era scritto: «Cerco persone stonate per un coro. Chi canta bene, per favore, resti a casa».", "pl": "Kiedy nauczycielka Bianca wywiesiła ogłoszenie w bibliotece, wszyscy pomyśleli, że to żart. Było tam napisane: „Szukam osób, które fałszują, do chóru. Kto dobrze śpiewa, niech łaskawie zostanie w domu”." },
+      { "it": "Si aspettava che venissero due o tre curiosi. Invece, la prima sera, davanti alla porta c'erano ventisette persone: un postino, due studentesse, un'intera famiglia e un notaio in pensione che non cantava dalla scuola elementare.", "pl": "Spodziewała się, że przyjdzie dwóch czy trzech ciekawskich. Tymczasem pierwszego wieczoru przed drzwiami stało dwadzieścia siedem osób: listonosz, dwie studentki, cała rodzina i emerytowany notariusz, który nie śpiewał od szkoły podstawowej." },
+      { "it": "Molti avevano una storia simile. «Quando ero piccolo, il maestro mi ha chiesto di muovere solo le labbra», ha raccontato il notaio. «Temeva che rovinassi il concerto. Da quel giorno ho perso la fiducia nella mia voce.»", "pl": "Wielu miało podobną historię. „Kiedy byłem mały, nauczyciel poprosił mnie, żebym tylko poruszał ustami”, opowiedział notariusz. „Bał się, że zepsuję koncert. Od tamtego dnia straciłem zaufanie do własnego głosu”." },
+      { "it": "Bianca non prometteva miracoli. Voleva soltanto che ognuno ascoltasse gli altri e che nessuno si vergognasse. Le prime prove sono state terribili: sembrava che ventisette radio suonassero insieme.", "pl": "Bianca nie obiecywała cudów. Chciała tylko, żeby każdy słuchał innych i żeby nikt się nie wstydził. Pierwsze próby były okropne: brzmiało to tak, jakby grało naraz dwadzieścia siedem odbiorników radiowych." },
+      { "it": "A dicembre il coro ha cantato in piazza. Il pubblico sperava di ridere un po', e all'inizio ha riso davvero. Poi, a poco a poco, è sceso il silenzio.", "pl": "W grudniu chór zaśpiewał na placu. Publiczność miała nadzieję trochę się pośmiać i na początku rzeczywiście się śmiała. Potem stopniowo zapadła cisza." },
+      { "it": "Non erano diventati perfetti, ma cantavano come se nessuno li avesse mai fermati. Alla fine una signora si è avvicinata alla maestra e le ha chiesto, sottovoce: «C'è ancora posto?»", "pl": "Nie stali się doskonali, ale śpiewali tak, jakby nikt nigdy im nie przerwał. Na koniec do nauczycielki podeszła pewna pani i zapytała ją półgłosem: „Czy jest jeszcze miejsce?”" }
+    ],
+    "questions": [
+      { "id": "speranze.q01", "q": "Che cosa cercava Bianca?", "options": ["Cantanti con esperienza", "Persone convinte di non saper cantare", "Bambini della scuola elementare"], "answer": 1, "why": "*Persone stonate* to ludzie, którzy fałszują. Dobrych śpiewaków prosiła, żeby zostali w domu." },
+      { "id": "speranze.q02", "q": "Perché il notaio non cantava più da anni?", "options": ["Un maestro gli aveva tolto la fiducia in se stesso.", "Il lavoro non gli lasciava tempo.", "Aveva avuto un problema alla voce."], "answer": 0, "why": "Nauczyciel kazał mu tylko poruszać ustami, a on stracił wiarę w swój głos: *ho perso la fiducia*." },
+      { "id": "speranze.q03", "q": "Che cosa fa capire la domanda finale della signora?", "options": ["Che la piazza era troppo piena.", "Che voleva un biglietto per il concerto.", "Che anche lei desidera cantare, nonostante tutto."], "answer": 2, "why": "Pyta półgłosem, bo się wstydzi, ale chodzi jej o miejsce w chórze." }
+    ]
+  },
+  "dialogue": {
+    "id": "speranze.d01", "title": "Po rozmowie z wydawcą", "scene": "Twoja przyjaciółka Chiara pyta, jak poszło spotkanie w sprawie twojej książki.",
+    "lines": [
+      { "who": "Chiara", "it": "Allora, com'è andata? Speravo che mi chiamassi ieri!", "pl": "No i jak poszło? Miałam nadzieję, że zadzwonisz wczoraj!" },
+      { "who": "Ty", "ty": true, "it": "Scusa. Pensavo che fosse meglio parlarne di persona.", "pl": "Przepraszam. Myślałem, że lepiej porozmawiać o tym osobiście." },
+      { "who": "Chiara", "it": "Oddio, è andata male?", "pl": "O Boże, poszło źle?" },
+      { "who": "Ty", "ty": true, "it": "Non proprio. Vorrebbero che riscrivessi il finale.", "pl": "Niezupełnie. Chcieliby, żebym przepisał zakończenie." },
+      { "who": "Chiara", "it": "Ma allora sono interessati! Tu cosa ti aspettavi?", "pl": "Ale w takim razie są zainteresowani! A czego się spodziewałeś?" },
+      { "who": "Ty", "ty": true, "it": "Magari un contratto subito. Mi ero fatto delle illusioni.", "pl": "Może od razu umowy. Miałem złudzenia." },
+      { "who": "Chiara", "it": "Non perdere la speranza. Secondo me ne vale la pena.", "pl": "Nie trać nadziei. Moim zdaniem warto." },
+      { "who": "Ty", "ty": true, "it": "Ho paura di non essere all'altezza.", "pl": "Boję się, że nie sprostam." },
+      { "who": "Chiara", "it": "Parli come se fosse il tuo primo libro! Fidati di me.", "pl": "Mówisz, jakby to była twoja pierwsza książka! Zaufaj mi." },
+      { "who": "Ty", "ty": true, "it": "Va bene. Però mi piacerebbe che tu leggessi la nuova versione.", "pl": "Dobrze. Ale chciałbym, żebyś przeczytała nową wersję." }
+    ]
+  }
+}

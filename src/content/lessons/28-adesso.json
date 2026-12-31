@@ -1,0 +1,81 @@
+{
+  "id": "adesso", "order": 28, "level": "A2",
+  "title": "Co się teraz dzieje", "titleIt": "Che cosa sta succedendo?",
+  "goal": "Powiesz przez telefon, co właśnie robisz i co zaraz zrobisz.",
+  "words": [
+    { "id": "adesso.momento", "it": ["in questo momento", "al momento"], "pl": "w tej chwili", "pron": "in KUES-to mo-MEN-to", "ex": { "it": "In questo momento sono in ufficio.", "pl": "W tej chwili jestem w biurze." } },
+    { "id": "adesso.telefonata", "it": ["la telefonata", "la chiamata"], "g": "f", "pl": "rozmowa telefoniczna, telefon (połączenie)", "pron": "la te-le-fo-NA-ta", "ex": { "it": "Devo fare una telefonata.", "pl": "Muszę gdzieś zadzwonić." } },
+    { "id": "adesso.scendere", "it": ["scendere"], "pl": "wysiadać, schodzić", "pron": "SZEN-de-re", "ex": { "it": "Scendo alla prossima fermata.", "pl": "Wysiadam na następnym przystanku." }, "note": "Przeciwieństwo to *salire*, wsiadać albo wchodzić na górę." },
+    { "id": "adesso.richiamare", "it": ["richiamare"], "pl": "oddzwonić", "pron": "ri-kja-MA-re", "ex": { "it": "Ti richiamo fra dieci minuti.", "pl": "Oddzwonię do ciebie za dziesięć minut." } },
+    { "id": "adesso.guidare", "it": ["guidare"], "pl": "prowadzić (samochód)", "pron": "gui-DA-re", "ex": { "it": "Non guido mai di notte.", "pl": "Nigdy nie prowadzę w nocy." } },
+    { "id": "adesso.traffico", "it": ["il traffico"], "g": "m", "pl": "ruch uliczny, korki", "pron": "il TRAF-fi-ko", "ex": { "it": "Oggi c'è molto traffico.", "pl": "Dziś są duże korki." } },
+    { "id": "adesso.coda", "it": ["la coda", "la fila"], "g": "f", "pl": "kolejka (do kasy)", "pron": "la KO-da", "ex": { "it": "C'è una coda lunga alla cassa.", "pl": "Do kasy jest długa kolejka." }, "note": "Stać w kolejce to *fare la coda* albo *fare la fila*." },
+    { "id": "adesso.sbrigarsi", "it": ["sbrigarsi", "fare in fretta", "affrettarsi"], "pl": "pospieszyć się", "pron": "zbri-GAR-si", "ex": { "it": "Sbrigati, è tardi!", "pl": "Pospiesz się, jest późno!" } },
+    { "id": "adesso.piatti", "it": ["lavare i piatti", "fare i piatti"], "pl": "zmywać naczynia", "pron": "la-WA-re i PJAT-ti", "ex": { "it": "Stasera lavo io i piatti.", "pl": "Dziś wieczorem ja zmywam naczynia." } },
+    { "id": "adesso.preparare", "it": ["preparare"], "pl": "przygotowywać", "pron": "pre-pa-RA-re", "ex": { "it": "Preparo la cena per tutti.", "pl": "Przygotowuję kolację dla wszystkich." } },
+    { "id": "adesso.campanello", "it": ["il campanello"], "g": "m", "pl": "dzwonek (do drzwi)", "pron": "il kam-pa-NEL-lo", "ex": { "it": "Suona il campanello!", "pl": "Dzwonek do drzwi!" } },
+    { "id": "adesso.ridere", "it": ["ridere"], "pl": "śmiać się", "pron": "RI-de-re", "ex": { "it": "Perché ridi?", "pl": "Dlaczego się śmiejesz?" }, "note": "Po włosku bez „się”. Czas przeszły: *ho riso*." },
+    { "id": "adesso.piangere", "it": ["piangere"], "pl": "płakać", "pron": "PJAN-dże-re", "ex": { "it": "Il bambino piange perché ha fame.", "pl": "Dziecko płacze, bo jest głodne." }, "note": "Czas przeszły: *ho pianto*." },
+    { "id": "adesso.correre", "it": ["correre"], "pl": "biegać, biec", "pron": "KOR-re-re", "ex": { "it": "Corro nel parco ogni domenica.", "pl": "Biegam w parku w każdą niedzielę." } }
+  ],
+  "grammar": {
+    "title": "Właśnie robię, zaraz zrobię",
+    "points": [
+      { "text": "Gdy coś dzieje się dokładnie teraz, użyj *stare* i formy zwanej *gerundio*. Polski nie ma takiej konstrukcji: mówimy „właśnie czytam”.", "table": [["io sto mangiando", "właśnie jem"], ["tu stai mangiando", "właśnie jesz"], ["lui / lei sta mangiando", "właśnie je"], ["noi stiamo mangiando", "właśnie jemy"], ["voi state mangiando", "właśnie jecie"], ["loro stanno mangiando", "właśnie jedzą"]] },
+      { "text": "*Gerundio* tworzysz łatwo: *-are* zmieniasz w *-ando*, a *-ere* i *-ire* w *-endo*. Ta forma nigdy się nie odmienia.", "table": [["parlare: parlando", "mówić"], ["leggere: leggendo", "czytać"], ["dormire: dormendo", "spać"], ["fare: facendo", "robić"], ["bere: bevendo", "pić"], ["dire: dicendo", "powiedzieć"]] },
+      { "text": "Nie używaj tej formy do stałych zwyczajów, do planów na jutro ani do stanów takich jak *avere*, *essere*, *sapere*. Tam zostaje zwykły czas teraźniejszy.", "examples": [{ "it": "Ogni giorno lavoro fino alle cinque.", "pl": "Codziennie pracuję do piątej." }, { "it": "Domani parto per Roma.", "pl": "Jutro wyjeżdżam do Rzymu." }] },
+      { "text": "O tle w przeszłości powiesz to samo z *stavo*.", "examples": [{ "it": "Quando hai telefonato, stavo cucinando.", "pl": "Kiedy zadzwoniłeś, właśnie gotowałem." }] },
+      { "text": "*Stare per* i bezokolicznik znaczy „zaraz coś zrobię” albo „zaraz coś się stanie”.", "examples": [{ "it": "Sto per uscire.", "pl": "Zaraz wychodzę." }, { "it": "Il film sta per cominciare.", "pl": "Film zaraz się zacznie." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "adesso.e01", "type": "choice", "q": "Która forma pasuje?", "it": "In questo momento Marco ___.", "pl": "W tej chwili Marco je.", "options": ["sta mangiando", "è mangiando", "sta mangiare"], "answer": 0, "why": "Czynność w toku to *stare* i gerundio, nigdy *essere*." },
+    { "id": "adesso.e02", "type": "choice", "q": "Które słowo pasuje?", "it": "Sbrigati! Il treno sta ___ partire.", "pl": "Pospiesz się! Pociąg zaraz odjedzie.", "options": ["per", "a", "di"], "answer": 0, "why": "„Zaraz coś się stanie” to zawsze *stare per* i bezokolicznik." },
+    { "id": "adesso.e03", "type": "gap", "it": "Sto ___ un libro molto bello.", "pl": "Czytam właśnie bardzo ładną książkę.", "hint": "leggere", "answers": ["leggendo"], "why": "Czasowniki na *-ere* tworzą gerundio z końcówką *-endo*." },
+    { "id": "adesso.e04", "type": "gap", "it": "Silenzio! I bambini ___ dormendo.", "pl": "Cicho! Dzieci właśnie śpią.", "hint": "stare", "answers": ["stanno"], "why": "Odmienia się tylko *stare*: przy „oni” forma to *stanno*." },
+    { "id": "adesso.e05", "type": "listen", "it": "Sto per uscire, ti richiamo dopo.", "options": ["Zaraz wychodzę, oddzwonię do ciebie później.", "Właśnie wyszedłem, zadzwoń do mnie później.", "Nie wychodzę, oddzwonię do ciebie zaraz."], "answer": 0, "why": "*Sto per uscire* znaczy, że wyjdziesz za chwilę, ale jeszcze nie wyszedłeś." },
+    { "id": "adesso.e06", "type": "choice", "q": "Jak powiesz: „Jutro wyjeżdżam do Rzymu”?", "options": ["Domani parto per Roma.", "Domani sto partendo per Roma.", "Domani sto partire per Roma."], "answer": 0, "why": "*Stare* i gerundio opisują tylko to, co trwa w danej chwili, a nie plany na jutro." },
+    { "id": "adesso.e07", "type": "gap", "it": "Che cosa stai ___?", "pl": "Co robisz (w tej chwili)?", "hint": "fare", "answers": ["facendo"], "why": "*Fare* ma nieregularne gerundio *facendo*, z tym samym rdzeniem co *facevo*." },
+    { "id": "adesso.e08", "type": "gap", "it": "Quando hai telefonato, io ___ cucinando.", "pl": "Kiedy zadzwoniłeś, właśnie gotowałem.", "hint": "stare", "answers": ["stavo"], "why": "Gotowanie było tłem dla telefonu, więc *stare* stoi w imperfetto." },
+    { "id": "adesso.e09", "type": "order", "pl": "Nie mogę rozmawiać, właśnie prowadzę.", "words": ["Non", "posso", "parlare", "sto", "guidando"], "answers": ["Non posso parlare, sto guidando.", "Sto guidando, non posso parlare."], "why": "Po *posso* stoi bezokolicznik, a po *sto* gerundio." },
+    { "id": "adesso.e10", "type": "rewrite", "q": "Powiedz, że to dzieje się właśnie teraz (stare i gerundio).", "it": "Anna beve un caffè.", "pl": "Anna właśnie pije kawę.", "answers": ["Anna sta bevendo un caffè."], "why": "*Bere* ma w gerundio dłuższy rdzeń: *bevendo*." },
+    { "id": "adesso.e11", "type": "translate", "pl": "Właśnie czekam na autobus. (stare i gerundio)", "answers": ["Sto aspettando l'autobus.", "Io sto aspettando l'autobus.", "Adesso sto aspettando l'autobus.", "Ora sto aspettando l'autobus.", "Sto aspettando il bus."], "why": "*Aspettare* nie potrzebuje przyimka, a „właśnie” wyraża już sama konstrukcja ze *stare*." },
+    { "id": "adesso.e12", "type": "translate", "pl": "Zaraz będzie padać. (stare per)", "answers": ["Sta per piovere.", "Sta per cominciare a piovere.", "Sta per iniziare a piovere."], "why": "Pogoda nie ma podmiotu, więc *stare* stoi w formie *sta*, a po *per* jest bezokolicznik." }
+  ],
+  "phrases": [
+    { "id": "adesso.f01", "it": ["Che cosa stai facendo?", "Cosa stai facendo?", "Che stai facendo?"], "pl": "Co robisz?", "pron": "ke KO-za staj fa-CZEN-do" },
+    { "id": "adesso.f02", "it": ["Scusa, sto lavorando. Ti richiamo dopo."], "pl": "Przepraszam, właśnie pracuję. Oddzwonię później.", "pron": "SKU-za, sto la-wo-RAN-do. ti ri-KJA-mo DO-po" },
+    { "id": "adesso.f03", "it": ["Sto arrivando!"], "pl": "Już idę!", "pron": "sto ar-ri-WAN-do" },
+    { "id": "adesso.f04", "it": ["Sto per uscire di casa.", "Sto per uscire."], "pl": "Zaraz wychodzę z domu.", "pron": "sto per u-SZI-re di KA-za" },
+    { "id": "adesso.f05", "it": ["Stavo dormendo, non ho sentito il telefono."], "pl": "Spałem, nie słyszałem telefonu.", "pron": "STA-wo dor-MEN-do, non o sen-TI-to il te-LE-fo-no" },
+    { "id": "adesso.f06", "it": ["Un attimo, sto cercando le chiavi."], "pl": "Chwileczkę, szukam kluczy.", "pron": "un AT-ti-mo, sto czer-KAN-do le KJA-wi" }
+  ],
+  "dialogue": {
+    "id": "adesso.d01", "title": "Gdzie jesteś?", "scene": "Sara dzwoni do ciebie. Za chwilę zaczyna się film w kinie.",
+    "lines": [
+      { "who": "Sara", "it": "Pronto? Dove sei? Ti sto aspettando davanti al cinema.", "pl": "Halo? Gdzie jesteś? Czekam na ciebie przed kinem." },
+      { "who": "Ty", "ty": true, "it": "Sto arrivando! Sono sull'autobus, ma c'è molto traffico.", "pl": "Już jadę! Jestem w autobusie, ale są duże korki." },
+      { "who": "Sara", "it": "Il film sta per cominciare. Quanto ci metti?", "pl": "Film zaraz się zacznie. Ile ci to zajmie?" },
+      { "who": "Ty", "ty": true, "it": "Dieci minuti. Hai già i biglietti?", "pl": "Dziesięć minut. Masz już bilety?" },
+      { "who": "Sara", "it": "No, sto facendo la coda. Ci sono molte persone.", "pl": "Nie, stoję w kolejce. Jest dużo ludzi." },
+      { "who": "Ty", "ty": true, "it": "Perfetto! Compra anche il mio, per favore. Sto per scendere.", "pl": "Świetnie! Kup też mój, proszę. Zaraz wysiadam." },
+      { "who": "Sara", "it": "Va bene, ma sbrigati! E perché stai ridendo?", "pl": "Dobrze, ale się pospiesz! I dlaczego się śmiejesz?" },
+      { "who": "Ty", "ty": true, "it": "Perché ti vedo. Sono dietro di te!", "pl": "Bo cię widzę. Jestem za tobą!" }
+    ]
+  },
+  "reading": {
+    "id": "adesso.r01", "title": "Dal mio balcone",
+    "parts": [
+      { "it": "Sono le sette di sera. Sto bevendo un tè sul balcone e guardo il palazzo di fronte.", "pl": "Jest siódma wieczorem. Piję herbatę na balkonie i patrzę na blok naprzeciwko." },
+      { "it": "Al primo piano la signora Bianchi sta lavando i piatti e canta. La sua radio è sempre molto alta.", "pl": "Na pierwszym piętrze pani Bianchi zmywa naczynia i śpiewa. Jej radio gra zawsze bardzo głośno." },
+      { "it": "Al secondo piano due bambini stanno ridendo: il padre sta cercando gli occhiali, ma li ha sulla testa.", "pl": "Na drugim piętrze śmieje się dwoje dzieci: ich ojciec szuka okularów, a ma je na głowie." },
+      { "it": "In strada un uomo sta correndo con un mazzo di fiori. Arriva alla porta e suona il campanello: niente. Suona ancora: niente. Sta per andare via.", "pl": "Ulicą biegnie mężczyzna z bukietem kwiatów. Podchodzi do drzwi i dzwoni: nic. Dzwoni jeszcze raz: nic. Zaraz sobie pójdzie." },
+      { "it": "In quel momento la musica finisce e la signora Bianchi apre la finestra: «Carlo! Scusa, stavo cantando!»", "pl": "W tym momencie muzyka się kończy i pani Bianchi otwiera okno: „Carlo! Przepraszam, śpiewałam!”" }
+    ],
+    "questions": [
+      { "id": "adesso.q01", "q": "Co robi ojciec na drugim piętrze?", "options": ["Szuka okularów.", "Zmywa naczynia.", "Śpiewa z dziećmi."], "answer": 0, "why": "W tekście: *il padre sta cercando gli occhiali*." },
+      { "id": "adesso.q02", "q": "Co mężczyzna z kwiatami prawie zrobił?", "options": ["Prawie odszedł.", "Prawie zgubił kwiaty.", "Prawie wszedł przez okno."], "answer": 0, "why": "*Sta per andare via* znaczy „zaraz odejdzie”." },
+      { "id": "adesso.q03", "q": "Dlaczego nikt nie otwierał Carlowi drzwi?", "options": ["Bo pani Bianchi przez muzykę nie słyszała dzwonka.", "Bo pani Bianchi nie było w domu.", "Bo dzwonek nie działał."], "answer": 0, "why": "Radio grało głośno, a pani Bianchi śpiewała; otworzyła okno dopiero, gdy muzyka się skończyła." }
+    ]
+  }
+}

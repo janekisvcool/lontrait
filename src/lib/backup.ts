@@ -1,10 +1,13 @@
 import { emptyState, stateSchema, type AppState } from './state'
 
 /** Zwiększ przy każdej zmianie kształtu danych i dopisz krok w `migrations`. */
-export const VERSION = 1
+export const VERSION = 2
 
 /** `migrations[n]` zamienia dane z wersji n na wersję n + 1. */
-const migrations: Record<number, (data: Record<string, unknown>) => Record<string, unknown>> = {}
+const migrations: Record<number, (data: Record<string, unknown>) => Record<string, unknown>> = {
+  // 2: teksty do czytania i wyniki wymowy
+  1: (d) => ({ ...d, texts: {}, sounds: {} }),
+}
 
 export function migrate(version: number, data: unknown): AppState | null {
   if (typeof data !== 'object' || data === null) return null

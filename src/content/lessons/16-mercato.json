@@ -1,0 +1,63 @@
+{
+  "id": "mercato", "order": 16, "level": "A1",
+  "title": "Na targu", "titleIt": "Al mercato",
+  "goal": "Kupisz owoce, ser i warzywa w takiej ilości, jakiej potrzebujesz.",
+  "words": [
+    { "id": "mercato.mercato", "it": ["il mercato"], "g": "m", "pl": "targ, rynek (miejsce zakupów)", "pron": "il mer-KA-to", "ex": { "it": "Il sabato vado al mercato.", "pl": "W soboty chodzę na targ." } },
+    { "id": "mercato.frutta", "it": ["la frutta"], "g": "f", "pl": "owoce", "pron": "la FRUT-ta", "ex": { "it": "La frutta qui è buona.", "pl": "Owoce są tu dobre." }, "note": "Po włosku to liczba pojedyncza." },
+    { "id": "mercato.mela", "it": ["la mela"], "g": "f", "pl": "jabłko", "pron": "la ME-la", "ex": { "it": "Mangio una mela.", "pl": "Jem jabłko." } },
+    { "id": "mercato.pomodoro", "it": ["il pomodoro"], "g": "m", "pl": "pomidor", "pron": "il po-mo-DO-ro", "ex": { "it": "Questi pomodori sono rossi.", "pl": "Te pomidory są czerwone." } },
+    { "id": "mercato.patata", "it": ["la patata"], "g": "f", "pl": "ziemniak", "pron": "la pa-TA-ta", "ex": { "it": "Oggi cucino le patate.", "pl": "Dziś gotuję ziemniaki." } },
+    { "id": "mercato.formaggio", "it": ["il formaggio"], "g": "m", "pl": "ser", "pron": "il for-MAD-dżo", "ex": { "it": "Mi piace il formaggio.", "pl": "Lubię ser." } },
+    { "id": "mercato.prosciutto", "it": ["il prosciutto"], "g": "m", "pl": "szynka", "pron": "il pro-SZUT-to", "ex": { "it": "Vorrei un panino con il prosciutto.", "pl": "Poproszę kanapkę z szynką." }, "note": "*Crudo* to szynka dojrzewająca, a *cotto* gotowana." },
+    { "id": "mercato.uovo", "it": ["l'uovo"], "g": "m", "pl": "jajko", "pron": "LUO-wo", "ex": { "it": "Mangio un uovo.", "pl": "Jem jajko." }, "note": "W liczbie mnogiej zmienia rodzaj na żeński: *le uova*." },
+    { "id": "mercato.chilo", "it": ["il chilo", "il chilogrammo"], "g": "m", "pl": "kilogram, kilo", "pron": "il KI-lo", "ex": { "it": "Un chilo costa due euro.", "pl": "Kilogram kosztuje dwa euro." } },
+    { "id": "mercato.etto", "it": ["l'etto"], "g": "m", "pl": "dziesięć deka (100 gramów)", "pron": "LET-to", "ex": { "it": "Vorrei due etti di formaggio.", "pl": "Poproszę dwadzieścia deka sera." }, "note": "Dwadzieścia deka to *due etti*." },
+    { "id": "mercato.comprare", "it": ["comprare"], "pl": "kupować, kupić", "pron": "kom-PRA-re", "ex": { "it": "Devo comprare il pane.", "pl": "Muszę kupić chleb." } },
+    { "id": "mercato.fresco", "it": ["fresco"], "pl": "świeży", "pron": "FRES-ko", "ex": { "it": "Il pesce è fresco?", "pl": "Czy ryba jest świeża?" }, "note": "Także „chłodny”. Liczba mnoga: *freschi*, *fresche*." }
+  ],
+  "grammar": {
+    "title": "Trochę chleba, kilogram jabłek",
+    "points": [
+      { "text": "Gdy chcesz „trochę” czegoś albo „kilka” sztuk, sklejasz *di* z rodzajnikiem. Po polsku wystarczy sam dopełniacz: „kup chleba”.", "table": [["del pane", "(trochę) chleba"], ["dello zucchero", "(trochę) cukru"], ["della frutta", "(trochę) owoców"], ["dell'acqua", "(trochę) wody"], ["dei pomodori", "(kilka) pomidorów"], ["degli zucchini", "(kilka) cukinii"], ["delle mele", "(kilka) jabłek"]] },
+      { "text": "W przeczeniu to *di* z rodzajnikiem znika.", "examples": [{ "it": "Compro del latte.", "pl": "Kupuję mleko." }, { "it": "Non compro latte.", "pl": "Nie kupuję mleka." }] },
+      { "text": "Po dokładnej ilości stoi samo *di*, bez rodzajnika. Tak samo po *un po'* („trochę”).", "examples": [{ "it": "un chilo di mele", "pl": "kilogram jabłek" }, { "it": "due etti di prosciutto", "pl": "dwadzieścia deka szynki" }, { "it": "un po' di formaggio", "pl": "trochę sera" }] },
+      { "text": "Małe słówko *ne* znaczy „tego, ich”. Zastępuje rzecz, gdy podajesz tylko ilość. Stoi przed czasownikiem i nie można go pominąć, choć po polsku zwykle to robisz.", "examples": [{ "it": "Quante mele vuole? Ne vorrei quattro.", "pl": "Ile jabłek pan chce? Poproszę cztery." }, { "it": "Ne prendo un chilo.", "pl": "Wezmę kilogram." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "mercato.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Vorrei ___ pane.", "pl": "Poproszę trochę chleba.", "options": ["del", "dello", "della"], "answer": 0, "why": "*Pane* ma rodzajnik *il*, więc *di + il* daje *del*." },
+    { "id": "mercato.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Compro ___ mele.", "pl": "Kupuję kilka jabłek.", "options": ["delle", "dei", "della"], "answer": 0, "why": "*Le mele* to liczba mnoga żeńska, stąd *di + le*, czyli *delle*." },
+    { "id": "mercato.e03", "type": "choice", "q": "Która forma pasuje?", "it": "Vorrei due chili ___ patate.", "pl": "Poproszę dwa kilogramy ziemniaków.", "options": ["di", "con", "da"], "answer": 0, "why": "Po dokładnej ilości stoi samo *di*, bez rodzajnika." },
+    { "id": "mercato.e04", "type": "gap", "it": "Prendo ___ pomodori.", "pl": "Wezmę kilka pomidorów.", "hint": "di + i", "answers": ["dei"], "why": "*I pomodori* mają rodzajnik *i*, więc *di + i* daje *dei*." },
+    { "id": "mercato.e05", "type": "listen", "it": "Vorrei due etti di prosciutto.", "options": ["Poproszę dwadzieścia deka szynki.", "Poproszę dwa kilogramy szynki.", "Poproszę dwadzieścia deka sera."], "answer": 0, "why": "*Un etto* to 100 gramów, więc *due etti* to dwadzieścia deka." },
+    { "id": "mercato.e06", "type": "gap", "it": "Compriamo ___ acqua.", "pl": "Kupujemy trochę wody.", "hint": "di + l'", "answers": ["dell'"], "why": "Przed samogłoską *di + l'* daje *dell'* z apostrofem." },
+    { "id": "mercato.e07", "type": "gap", "it": "Vorrei un po' ___ formaggio.", "pl": "Poproszę trochę sera.", "answers": ["di"], "why": "Po *un po'* zawsze stoi samo *di*, tak jak po kilogramie." },
+    { "id": "mercato.e08", "type": "gap", "it": "Queste mele sono belle! ___ prendo un chilo.", "pl": "Ładne te jabłka! Wezmę (ich) kilogram.", "answers": ["Ne"], "why": "Podajesz tylko ilość, więc *ne* przypomina, że chodzi o jabłka." },
+    { "id": "mercato.e09", "type": "choice", "q": "Sprzedawca pyta, ile jajek podać. Chcesz sześć. Co powiesz?", "options": ["Ne vorrei sei.", "Vorrei ne sei.", "Li vorrei di sei."], "answer": 0, "why": "*Ne* stoi tuż przed odmienionym czasownikiem." },
+    { "id": "mercato.e10", "type": "order", "pl": "Poproszę trochę sera i kilka jabłek.", "words": ["Vorrei", "un", "po'", "di", "formaggio", "e", "delle", "mele"], "answers": ["Vorrei un po' di formaggio e delle mele", "Vorrei delle mele e un po' di formaggio"], "why": "Po *un po'* samo *di*, a „kilka jabłek” to *delle mele*." },
+    { "id": "mercato.e11", "type": "translate", "pl": "Poproszę kilogram jabłek.", "answers": ["Vorrei un chilo di mele.", "Vorrei un chilo di mele, per favore.", "Un chilo di mele, per favore.", "Per favore, un chilo di mele.", "Prendo un chilo di mele.", "Per favore, vorrei un chilo di mele.", "Mi dà un chilo di mele, per favore?"], "needs": ["mercato.chilo", "mercato.mela"], "why": "Miara łączy się z rzeczą przez samo *di*: *un chilo di mele*." },
+    { "id": "mercato.e12", "type": "translate", "pl": "Nie kupuję mięsa.", "answers": ["Non compro carne.", "Non compro la carne.", "Io non compro carne.", "Io non compro la carne."], "needs": ["mercato.comprare"], "why": "W przeczeniu nie używasz *della*, wystarczy sam rzeczownik." }
+  ],
+  "phrases": [
+    { "id": "mercato.f01", "it": ["Vorrei un chilo di pomodori."], "pl": "Poproszę kilogram pomidorów.", "pron": "wor-REJ un KI-lo di po-mo-DO-ri" },
+    { "id": "mercato.f02", "it": ["Tre etti di prosciutto, per favore."], "pl": "Poproszę trzydzieści deka szynki.", "pron": "tre ET-ti di pro-SZUT-to, per fa-WO-re" },
+    { "id": "mercato.f03", "it": ["Ne prendo due."], "pl": "Wezmę dwa.", "pron": "ne PREN-do DU-e" },
+    { "id": "mercato.f04", "it": ["Quanto costano le mele?"], "pl": "Ile kosztują jabłka?", "pron": "KUAN-to KO-sta-no le ME-le" },
+    { "id": "mercato.f05", "it": ["È fresco questo pesce?", "Questo pesce è fresco?"], "pl": "Czy ta ryba jest świeża?", "pron": "e FRES-ko KUES-to PE-sze" },
+    { "id": "mercato.f06", "it": ["Basta così, grazie. Quant'è?"], "pl": "To wszystko, dziękuję. Ile płacę?", "pron": "BA-sta ko-ZI, GRA-cje. kuan-TE" }
+  ],
+  "dialogue": {
+    "id": "mercato.d01", "title": "Zakupy na targu", "scene": "Sobota rano, stoisko z owocami, warzywami i serem.",
+    "lines": [
+      { "who": "Venditore", "it": "Buongiorno! Che cosa desidera?", "pl": "Dzień dobry! Co podać?" },
+      { "who": "Ty", "ty": true, "it": "Buongiorno. Vorrei dei pomodori. Sono freschi?", "pl": "Dzień dobry. Poproszę pomidory. Są świeże?" },
+      { "who": "Venditore", "it": "Certo, sono di oggi! Quanti ne vuole?", "pl": "Oczywiście, z dzisiaj! Ile pan chce?" },
+      { "who": "Ty", "ty": true, "it": "Ne prendo un chilo. E tre etti di formaggio.", "pl": "Wezmę kilogram. I trzydzieści deka sera." },
+      { "who": "Venditore", "it": "Ecco a Lei. Vuole anche della frutta?", "pl": "Proszę bardzo. Chce pan też owoce?" },
+      { "who": "Ty", "ty": true, "it": "Sì, due chili di mele. Poi basta così. Quant'è?", "pl": "Tak, dwa kilogramy jabłek. I to wszystko. Ile płacę?" },
+      { "who": "Venditore", "it": "Sono quattordici euro e cinquanta.", "pl": "Czternaście euro pięćdziesiąt." },
+      { "who": "Ty", "ty": true, "it": "Ecco a Lei. Grazie e buona giornata!", "pl": "Proszę. Dziękuję i miłego dnia!" }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "abitudini", "order": 27, "level": "A2",
+  "title": "Przyzwyczajenia", "titleIt": "Le abitudini",
+  "goal": "Opowiesz o swoich nawykach i bez powtórzeń powiesz „chodzę tam”, „piję dwie”, „myślę o tym”.",
+  "words": [
+    { "id": "abitudini.abitudine", "it": ["l'abitudine"], "g": "f", "pl": "przyzwyczajenie, nawyk", "pron": "la-bi-TU-di-ne", "ex": { "it": "È una buona abitudine.", "pl": "To dobry nawyk." } },
+    { "id": "abitudini.solito", "it": ["di solito", "normalmente", "solitamente", "in genere"], "pl": "zwykle, zazwyczaj", "pron": "di SO-li-to", "ex": { "it": "Di solito ceno alle otto.", "pl": "Zwykle jem kolację o ósmej." } },
+    { "id": "abitudini.ognitanto", "it": ["ogni tanto", "di tanto in tanto", "a volte", "qualche volta"], "pl": "od czasu do czasu, czasami", "pron": "O-ni TAN-to", "ex": { "it": "Ogni tanto vado a teatro.", "pl": "Od czasu do czasu chodzę do teatru." } },
+    { "id": "abitudini.quasimai", "it": ["quasi mai"], "pl": "prawie nigdy", "pron": "KUA-zi maj", "ex": { "it": "Non mangio quasi mai carne.", "pl": "Prawie nigdy nie jem mięsa." }, "note": "Przed czasownikiem stoi *non*, jak w polskim „nigdy nie”." },
+    { "id": "abitudini.settimana", "it": ["una volta alla settimana", "una volta a settimana", "una volta la settimana"], "pl": "raz w tygodniu", "pron": "U-na WOL-ta AL-la set-ti-MA-na", "ex": { "it": "Una volta alla settimana chiamo i miei genitori.", "pl": "Raz w tygodniu dzwonię do rodziców." }, "note": "Dwa razy to *due volte*. Raz dziennie to *una volta al giorno*." },
+    { "id": "abitudini.bisogno", "it": ["avere bisogno di", "aver bisogno di"], "pl": "potrzebować", "pron": "a-WE-re bi-ZO-nio di", "ex": { "it": "Ho bisogno di un caffè.", "pl": "Potrzebuję kawy." }, "note": "Dosłownie „mieć potrzebę czegoś”, dlatego zawsze z *di*." },
+    { "id": "abitudini.voglia", "it": ["avere voglia di", "aver voglia di"], "pl": "mieć ochotę na", "pron": "a-WE-re WO-lja di", "ex": { "it": "Non ho voglia di uscire.", "pl": "Nie mam ochoty wychodzić." } },
+    { "id": "abitudini.volerci", "it": ["ci vuole", "ci vogliono"], "pl": "potrzeba, trzeba (np. czasu)", "pron": "czi WUO-le", "ex": { "it": "Ci vuole un'ora.", "pl": "Potrzeba godziny." }, "note": "Przy kilku rzeczach mówisz *ci vogliono*: *ci vogliono due ore*." },
+    { "id": "abitudini.metterci", "it": ["ci metto", "io ci metto"], "pl": "zajmuje mi to (tyle czasu)", "pron": "czi MET-to", "ex": { "it": "Ci metto dieci minuti.", "pl": "Zajmuje mi to dziesięć minut." }, "note": "Osoba się zmienia: *quanto ci metti?*, ile ci to zajmuje?" },
+    { "id": "abitudini.passeggiata", "it": ["fare una passeggiata", "passeggiare", "andare a fare una passeggiata", "andare a passeggio"], "pl": "iść na spacer, spacerować", "pron": "FA-re U-na pas-sed-DŻA-ta", "ex": { "it": "Dopo cena facciamo una passeggiata.", "pl": "Po kolacji idziemy na spacer." } },
+    { "id": "abitudini.palestra", "it": ["la palestra"], "g": "f", "pl": "siłownia", "pron": "la pa-LES-tra", "ex": { "it": "La mia palestra apre alle sei.", "pl": "Moja siłownia otwiera się o szóstej." }, "note": "„Na siłownię” i „na siłowni” to *in palestra*." },
+    { "id": "abitudini.credere", "it": ["credere"], "pl": "wierzyć", "pron": "KRE-de-re", "ex": { "it": "Non credo a questa storia.", "pl": "Nie wierzę w tę historię." } },
+    { "id": "abitudini.abituarsi", "it": ["abituarsi"], "pl": "przyzwyczaić się", "pron": "a-bi-tu-AR-si", "ex": { "it": "Mi sono abituato al caldo.", "pl": "Przyzwyczaiłem się do upału." }, "note": "Dalej stoi *a*: *abituarsi a qualcosa*." },
+    { "id": "abitudini.tazza", "it": ["la tazza"], "g": "f", "pl": "filiżanka, kubek", "pron": "la TAC-ca", "ex": { "it": "Bevo una tazza di tè.", "pl": "Piję filiżankę herbaty." }, "note": "Mała filiżanka do espresso to *la tazzina*." }
+  ],
+  "grammar": {
+    "title": "Dwa małe słowa: ci i ne",
+    "points": [
+      { "text": "*Ci* znaczy „tam” i zastępuje miejsce. Po włosku nie możesz go pominąć tak łatwo jak po polsku.", "examples": [{ "it": "Vai spesso in palestra? Sì, ci vado ogni giorno.", "pl": "Często chodzisz na siłownię? Tak, chodzę (tam) codziennie." }] },
+      { "text": "*Ci* zastępuje też wyrażenia z *a* po czasownikach takich jak *pensare a* i *credere a*, a czasem z *in*.", "table": [["Ci penso.", "Myślę o tym."], ["Non ci credo.", "Nie wierzę w to."]] },
+      { "text": "Dwa ważne zwroty o czasie. *Ci vuole* mówi ogólnie, ile czegoś potrzeba. *Ci metto* mówi, ile czasu to zajmuje konkretnej osobie.", "table": [["Ci vuole un'ora.", "Potrzeba godziny."], ["Ci vogliono due ore.", "Potrzeba dwóch godzin."], ["Io ci metto un'ora.", "Mnie to zajmuje godzinę."]] },
+      { "text": "*Ne* stoi przy liczbie lub ilości i znaczy „z tego, z nich”. Po polsku mówisz po prostu „piję dwie”, po włosku musisz dodać *ne*.", "examples": [{ "it": "Quanti caffè bevi? Ne bevo due.", "pl": "Ile kaw pijesz? Piję dwie." }, { "it": "Ne ho bevuti due.", "pl": "Wypiłem dwie." }] },
+      { "text": "*Ne* zastępuje też wyrażenia z *di*: *parlare di*, *avere bisogno di*, *avere voglia di*. Jak inne zaimki, *ci* i *ne* stoją przed czasownikiem albo doklejają się do bezokolicznika.", "table": [["Ne parliamo domani.", "Porozmawiamy o tym jutro."], ["Non ne ho bisogno.", "Nie potrzebuję tego."], ["Non voglio parlarne.", "Nie chcę o tym rozmawiać."], ["Voglio andarci.", "Chcę tam pójść."]] }
+    ]
+  },
+  "exercises": [
+    { "id": "abitudini.e01", "type": "choice", "q": "Które słowo pasuje?", "it": "Vai in palestra? Sì, ___ vado due volte alla settimana.", "pl": "Chodzisz na siłownię? Tak, chodzę tam dwa razy w tygodniu.", "options": ["ci", "ne", "la"], "answer": 0, "why": "*In palestra* to miejsce, a miejsce zastępuje *ci*." },
+    { "id": "abitudini.e02", "type": "choice", "q": "Które słowo pasuje?", "it": "Quanti caffè bevi? ___ bevo tre al giorno.", "pl": "Ile kaw pijesz? Piję trzy dziennie.", "options": ["Ne", "Li", "Ci"], "answer": 0, "why": "Podajesz liczbę („trzy z nich”), więc potrzebne jest *ne*." },
+    { "id": "abitudini.e03", "type": "gap", "it": "Conosci Siena? Sì, ___ sono stato l'anno scorso.", "pl": "Znasz Sienę? Tak, byłem tam w zeszłym roku.", "answers": ["ci"], "why": "„Tam” przed czasownikiem to *ci*, także w passato prossimo." },
+    { "id": "abitudini.e04", "type": "gap", "it": "Che belle mele! ___ prendo quattro.", "pl": "Jakie ładne jabłka! Biorę cztery.", "answers": ["Ne"], "why": "Gdy na końcu zostaje sama liczba, rzeczownik zastępuje *ne*." },
+    { "id": "abitudini.e05", "type": "listen", "it": "A piedi ci metto venti minuti.", "options": ["Pieszo zajmuje mi to dwadzieścia minut.", "Spaceruję tam przez dwadzieścia minut.", "Czekam tam dwadzieścia minut."], "answer": 0, "why": "*Ci metto* z określeniem czasu znaczy „zajmuje mi to”." },
+    { "id": "abitudini.e06", "type": "choice", "q": "Która forma pasuje?", "it": "Per arrivare a Napoli ___ due ore.", "pl": "Żeby dojechać do Neapolu, potrzeba dwóch godzin.", "options": ["ci vogliono", "ci vuole", "ne vogliono"], "answer": 0, "why": "*Due ore* to liczba mnoga, więc czasownik też stoi w liczbie mnogiej." },
+    { "id": "abitudini.e07", "type": "gap", "it": "Il nuovo lavoro? ___ penso sempre.", "pl": "Nowa praca? Ciągle o niej myślę.", "answers": ["Ci"], "why": "*Pensare* łączy się tu z *a*, a wyrażenie z *a* zastępuje *ci*." },
+    { "id": "abitudini.e08", "type": "gap", "it": "Il computer? Oggi non ___ ho bisogno.", "pl": "Komputer? Dziś go nie potrzebuję.", "answers": ["ne"], "why": "*Avere bisogno* łączy się z *di*, a wyrażenie z *di* zastępuje *ne*." },
+    { "id": "abitudini.e09", "type": "order", "pl": "Dziś wieczorem nie mam na to ochoty.", "words": ["Stasera", "non", "ne", "ho", "voglia"], "answers": ["Stasera non ne ho voglia.", "Non ne ho voglia stasera."], "why": "Ochota jest „na coś” z *di*, więc „na to” to *ne*, między *non* a czasownikiem." },
+    { "id": "abitudini.e10", "type": "rewrite", "q": "Zastąp „al mercato” jednym małym słowem.", "it": "Vado al mercato ogni sabato.", "pl": "Chodzę tam w każdą sobotę.", "answers": ["Ci vado ogni sabato.", "Ogni sabato ci vado.", "Io ci vado ogni sabato."], "why": "*Al mercato* odpowiada na „dokąd?”, więc zastępuje je *ci* przed czasownikiem." },
+    { "id": "abitudini.e11", "type": "translate", "pl": "Ilu masz braci? Mam dwóch.", "answers": ["Quanti fratelli hai? Ne ho due.", "Quanti fratelli hai? Io ne ho due."], "why": "Po polsku wystarczy liczba, po włosku musisz dodać *ne*." },
+    { "id": "abitudini.e12", "type": "translate", "pl": "Nie wierzę w to.", "answers": ["Non ci credo.", "Io non ci credo.", "Non credo a questo."], "needs": ["abitudini.credere"], "why": "*Credere a qualcosa* skraca się do *ci credo*, a *non* stoi na początku." }
+  ],
+  "phrases": [
+    { "id": "abitudini.f01", "it": ["Di solito mi sveglio alle sette."], "pl": "Zwykle budzę się o siódmej.", "pron": "di SO-li-to mi ZWE-ljo AL-le SET-te" },
+    { "id": "abitudini.f02", "it": ["Ci vado una volta alla settimana.", "Ci vado una volta a settimana.", "Ci vado una volta la settimana."], "pl": "Chodzę tam raz w tygodniu.", "pron": "czi WA-do U-na WOL-ta AL-la set-ti-MA-na" },
+    { "id": "abitudini.f03", "it": ["Quanto tempo ci vuole?"], "pl": "Ile czasu na to potrzeba?", "pron": "KUAN-to TEM-po czi WUO-le" },
+    { "id": "abitudini.f04", "it": ["Ci penso e ti faccio sapere."], "pl": "Pomyślę o tym i dam ci znać.", "pron": "czi PEN-so e ti FACZ-czo sa-PE-re" },
+    { "id": "abitudini.f05", "it": ["Non ne ho voglia."], "pl": "Nie mam na to ochoty.", "pron": "non ne o WO-lja" },
+    { "id": "abitudini.f06", "it": ["Ne parliamo domani, va bene?"], "pl": "Porozmawiamy o tym jutro, dobrze?", "pron": "ne par-LJA-mo do-MA-ni, wa BE-ne" }
+  ],
+  "dialogue": {
+    "id": "abitudini.d01", "title": "Jutro na siłownię", "scene": "Rozmawiasz z Lucą w przerwie na kawę.",
+    "lines": [
+      { "who": "Luca", "it": "Un altro caffè? Quanti ne bevi al giorno?", "pl": "Jeszcze jedna kawa? Ile ich pijesz dziennie?" },
+      { "who": "Ty", "ty": true, "it": "Di solito ne bevo tre. Ma oggi ne ho bisogno, ho dormito male.", "pl": "Zwykle piję trzy. Ale dziś jej potrzebuję, źle spałem." },
+      { "who": "Luca", "it": "Fai un po' di sport? Io vado in palestra e dormo benissimo.", "pl": "Uprawiasz trochę sportu? Ja chodzę na siłownię i śpię świetnie." },
+      { "who": "Ty", "ty": true, "it": "Ci andavo l'anno scorso. Adesso non ho tempo.", "pl": "Chodziłem tam w zeszłym roku. Teraz nie mam czasu." },
+      { "who": "Luca", "it": "Non ci credo! La palestra è qui vicino. Ci vogliono cinque minuti!", "pl": "Nie wierzę! Siłownia jest tu niedaleko. Potrzeba na to pięciu minut!" },
+      { "who": "Ty", "ty": true, "it": "Hai ragione. Quante volte ci vai?", "pl": "Masz rację. Ile razy tam chodzisz?" },
+      { "who": "Luca", "it": "Due volte alla settimana. Vieni con me domani?", "pl": "Dwa razy w tygodniu. Pójdziesz ze mną jutro?" },
+      { "who": "Ty", "ty": true, "it": "Ci penso e ti faccio sapere. Prima finisco il caffè!", "pl": "Pomyślę o tym i dam ci znać. Najpierw dopiję kawę!" }
+    ]
+  },
+  "reading": {
+    "id": "abitudini.r01", "title": "La passeggiata di nonno Ettore",
+    "parts": [
+      { "it": "Mio nonno Ettore ha ottantaquattro anni e un'abitudine: ogni mattina alle sette va al porto. Ci va a piedi con Briciola, il suo cane.", "pl": "Mój dziadek Ettore ma osiemdziesiąt cztery lata i jedno przyzwyczajenie: codziennie o siódmej rano idzie do portu. Chodzi tam pieszo z Okruszkiem, swoim psem." },
+      { "it": "Per arrivare ci vogliono dieci minuti, ma lui ci mette un'ora, perché parla con tutti.", "pl": "Żeby tam dojść, potrzeba dziesięciu minut, ale jemu zajmuje to godzinę, bo rozmawia ze wszystkimi." },
+      { "it": "A gennaio pioveva sempre. Gli ho detto: «Nonno, resta a casa!» Lui mi ha risposto: «Il cane ne ha bisogno.»", "pl": "W styczniu ciągle padało. Powiedziałem mu: „Dziadku, zostań w domu!”. A on mi odpowiedział: „Pies tego potrzebuje”." },
+      { "it": "Ieri Briciola era stanco e non aveva voglia di uscire. Dormiva sul divano.", "pl": "Wczoraj Okruszek był zmęczony i nie miał ochoty wychodzić. Spał na kanapie." },
+      { "it": "Alle sette il nonno ha preso l'ombrello ed è uscito lo stesso. È tornato alle nove, bagnato e felice.", "pl": "O siódmej dziadek wziął parasol i mimo to wyszedł. Wrócił o dziewiątej, mokry i szczęśliwy." }
+    ],
+    "questions": [
+      { "id": "abitudini.q01", "q": "Dlaczego droga do portu zajmuje dziadkowi godzinę?", "options": ["Bo po drodze rozmawia z ludźmi.", "Bo mieszka daleko od portu.", "Bo pies chodzi bardzo wolno."], "answer": 0, "why": "W tekście: *ci mette un'ora, perché parla con tutti*." },
+      { "id": "abitudini.q02", "q": "Jak dziadek tłumaczył spacery w deszczu?", "options": ["Mówił, że pies ich potrzebuje.", "Mówił, że lubi deszcz.", "Mówił, że musi kupić chleb."], "answer": 0, "why": "*Il cane ne ha bisogno* znaczy „pies tego potrzebuje”." },
+      { "id": "abitudini.q03", "q": "Komu naprawdę potrzebny był spacer?", "options": ["Dziadkowi.", "Psu.", "Wnukowi."], "answer": 0, "why": "Pies wolał spać, a dziadek i tak wyszedł i wrócił szczęśliwy." }
+    ]
+  }
+}

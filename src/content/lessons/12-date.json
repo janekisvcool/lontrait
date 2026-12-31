@@ -1,0 +1,64 @@
+{
+  "id": "date", "order": 12, "level": "A1",
+  "title": "Daty i ceny", "titleIt": "Date e prezzi",
+  "goal": "Podasz datę, dzień tygodnia i cenę do stu euro.",
+  "words": [
+    { "id": "date.giorno", "it": ["il giorno"], "g": "m", "pl": "dzień", "pron": "il DŻOR-no", "ex": { "it": "Che giorno è oggi?", "pl": "Jaki dziś dzień?" } },
+    { "id": "date.settimana", "it": ["la settimana"], "g": "f", "pl": "tydzień", "pron": "la set-ti-MA-na", "ex": { "it": "Una settimana ha sette giorni.", "pl": "Tydzień ma siedem dni." } },
+    { "id": "date.mese", "it": ["il mese"], "g": "m", "pl": "miesiąc", "pron": "il ME-ze", "ex": { "it": "Aprile è un bel mese.", "pl": "Kwiecień to ładny miesiąc." } },
+    { "id": "date.lunedi", "it": ["lunedì"], "pl": "poniedziałek", "pron": "lu-ne-DI", "ex": { "it": "Oggi è lunedì.", "pl": "Dziś jest poniedziałek." }, "note": "Nazwy dni od poniedziałku do piątku kończą się na akcentowane *-dì*." },
+    { "id": "date.sabato", "it": ["sabato"], "pl": "sobota", "pron": "SA-ba-to", "ex": { "it": "Sabato vado a Roma.", "pl": "W sobotę jadę do Rzymu." } },
+    { "id": "date.domenica", "it": ["domenica"], "pl": "niedziela", "pron": "do-ME-ni-ka", "ex": { "it": "La domenica non lavoro.", "pl": "W niedziele nie pracuję." }, "note": "To jedyny dzień tygodnia rodzaju żeńskiego." },
+    { "id": "date.domani", "it": ["domani"], "pl": "jutro", "pron": "do-MA-ni", "ex": { "it": "Domani è sabato.", "pl": "Jutro jest sobota." } },
+    { "id": "date.compleanno", "it": ["il compleanno"], "g": "m", "pl": "urodziny", "pron": "il kom-ple-AN-no", "ex": { "it": "Buon compleanno!", "pl": "Wszystkiego najlepszego z okazji urodzin!" }, "note": "Po włosku to liczba pojedyncza." },
+    { "id": "date.prezzo", "it": ["il prezzo"], "g": "m", "pl": "cena", "pron": "il PREC-co", "ex": { "it": "Il prezzo è buono.", "pl": "Cena jest dobra." } },
+    { "id": "date.venti", "it": ["venti"], "pl": "dwadzieścia", "pron": "WEN-ti", "ex": { "it": "Il biglietto costa venti euro.", "pl": "Bilet kosztuje dwadzieścia euro." } },
+    { "id": "date.cinquanta", "it": ["cinquanta"], "pl": "pięćdziesiąt", "pron": "czin-KUAN-ta", "ex": { "it": "I pantaloni costano cinquanta euro.", "pl": "Spodnie kosztują pięćdziesiąt euro." }, "note": "Przed *anni* skraca się: *cinquant'anni*, pięćdziesiąt lat." },
+    { "id": "date.cento", "it": ["cento"], "pl": "sto", "pron": "CZEN-to", "ex": { "it": "Le scarpe costano cento euro.", "pl": "Buty kosztują sto euro." } }
+  ],
+  "grammar": {
+    "title": "Liczby do stu i daty",
+    "points": [
+      { "text": "Od 13 do 16 na końcu stoi *-dici*, a od 17 do 19 „dziesięć” przechodzi na początek.", "table": [["tredici, quattordici", "13, 14"], ["quindici, sedici", "15, 16"], ["diciassette, diciotto", "17, 18"], ["diciannove, venti", "19, 20"]] },
+      { "text": "Dalej do dziesiątki po prostu doklejasz jedność i piszesz wszystko razem. Przed *uno* i *otto* dziesiątka gubi ostatnią samogłoskę: *ventuno*, *ventotto*. A *tre* na końcu dostaje akcent: *ventitré*.", "table": [["trenta, quaranta", "30, 40"], ["cinquanta, sessanta", "50, 60"], ["settanta, ottanta", "70, 80"], ["novanta, cento", "90, 100"]] },
+      { "text": "W dacie używasz zwykłej liczby z rodzajnikiem *il*: dosłownie „piętnaście marzec”. Wyjątek to pierwszy dzień miesiąca: *il primo*. Przed *otto* i *undici* stoi *l'*.", "examples": [{ "it": "Oggi è il quindici marzo.", "pl": "Dziś jest piętnasty marca." }, { "it": "La festa è il primo maggio.", "pl": "Święto jest pierwszego maja." }, { "it": "Parto l'otto luglio.", "pl": "Wyjeżdżam ósmego lipca." }] },
+      { "text": "Po polsku mówisz „w poniedziałek”, a po włosku samo *lunedì*, bez przyimka. Z rodzajnikiem znaczy to „w każdy poniedziałek”.", "table": [["lunedì, martedì", "poniedziałek, wtorek"], ["mercoledì, giovedì", "środa, czwartek"], ["venerdì, sabato", "piątek, sobota"], ["domenica", "niedziela"]], "examples": [{ "it": "Sabato lavoro.", "pl": "W sobotę (tę najbliższą) pracuję." }, { "it": "Il sabato lavoro.", "pl": "W soboty (zawsze) pracuję." }] },
+      { "text": "*Euro* się nie odmienia. Centy dodajesz po *e*.", "examples": [{ "it": "Costa due euro e cinquanta.", "pl": "Kosztuje dwa euro pięćdziesiąt." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "date.e01", "type": "choice", "q": "Jak powiesz „17”?", "options": ["diciassette", "settedici", "dieci e sette"], "answer": 0, "why": "Od 17 do 19 „dziesięć” stoi na początku: *dicia-ssette*." },
+    { "id": "date.e02", "type": "choice", "q": "Które słowo pasuje?", "it": "Oggi è il ___ maggio.", "pl": "Dziś jest pierwszy maja.", "options": ["primo", "uno", "un"], "answer": 0, "why": "Tylko pierwszy dzień miesiąca ma formę porządkową: *il primo*." },
+    { "id": "date.e03", "type": "gap", "it": "Oggi è lunedì, domani è ___.", "pl": "Dziś jest poniedziałek, jutro jest wtorek.", "answers": ["martedì"], "why": "Wtorek to *martedì*, z akcentem na końcu, jak wszystkie dni na *-dì*." },
+    { "id": "date.e04", "type": "listen", "it": "Costa quarantotto euro.", "options": ["Kosztuje 48 euro.", "Kosztuje 28 euro.", "Kosztuje 84 euro."], "answer": 0, "why": "*Quaranta* przed *otto* traci końcowe *-a*, stąd *quarantotto*." },
+    { "id": "date.e05", "type": "gap", "it": "Il mio compleanno è ___ tre luglio.", "pl": "Moje urodziny są trzeciego lipca.", "hint": "rodzajnik", "answers": ["il"], "why": "Przed dniem miesiąca stoi *il*, a sama liczba się nie zmienia." },
+    { "id": "date.e06", "type": "gap", "it": "Marzo ha ___ giorni.", "pl": "Marzec ma trzydzieści jeden dni.", "answers": ["trentuno", "trentun"], "why": "*Trenta* przed *uno* gubi *-a*, więc *trentuno*; w mowie usłyszysz też *trentun giorni*." },
+    { "id": "date.e07", "type": "choice", "q": "Mówisz o każdej niedzieli. Co pasuje?", "it": "___ domenica dormo molto.", "pl": "W niedziele długo śpię.", "options": ["La", "Il", "In"], "answer": 0, "why": "Rodzajnik przy dniu znaczy „co tydzień”, a *domenica* jest żeńska." },
+    { "id": "date.e08", "type": "choice", "q": "Jak powiesz „w sobotę wieczorem”?", "options": ["sabato sera", "in sabato sera", "a sabato sera"], "answer": 0, "why": "Przed dniem tygodnia nie ma przyimka, inaczej niż w polskim „w sobotę”." },
+    { "id": "date.e09", "type": "gap", "it": "Il libro costa ___ euro.", "pl": "Książka kosztuje dwadzieścia osiem euro.", "answers": ["ventotto"], "needs": ["date.venti"], "why": "Przed *otto* znika ostatnia litera dziesiątki: *venti*, ale *ventotto*." },
+    { "id": "date.e10", "type": "order", "pl": "Moje urodziny są piętnastego czerwca.", "words": ["Il", "mio", "compleanno", "è", "il", "quindici", "giugno"], "answers": ["Il mio compleanno è il quindici giugno", "Il quindici giugno è il mio compleanno"], "why": "Najpierw *il*, potem dzień i miesiąc, bez żadnego przyimka." },
+    { "id": "date.e11", "type": "translate", "pl": "Jutro jest niedziela.", "answers": ["Domani è domenica."], "needs": ["date.domani", "date.domenica"], "why": "Gdy mówisz, jaki jest dzień, przed nazwą nie stawiasz rodzajnika." },
+    { "id": "date.e12", "type": "translate", "pl": "Kiedy są twoje urodziny?", "answers": ["Quand'è il tuo compleanno?", "Quando è il tuo compleanno?", "Il tuo compleanno quand'è?", "Il tuo compleanno quando è?", "Quando compi gli anni?", "Quando fai gli anni?"], "needs": ["date.compleanno"], "why": "*Compleanno* to liczba pojedyncza, więc *è*, a nie *sono*." }
+  ],
+  "phrases": [
+    { "id": "date.f01", "it": ["Che giorno è oggi?"], "pl": "Jaki dziś dzień?", "pron": "ke DŻOR-no e OD-dżi" },
+    { "id": "date.f02", "it": ["Oggi è il quindici marzo."], "pl": "Dziś jest piętnasty marca.", "pron": "OD-dżi e il KUIN-di-czi MAR-co" },
+    { "id": "date.f03", "it": ["Il mio compleanno è il tre maggio."], "pl": "Moje urodziny są trzeciego maja.", "pron": "il MI-o kom-ple-AN-no e il tre MAD-dżo" },
+    { "id": "date.f04", "it": ["Costa trentacinque euro."], "pl": "Kosztuje trzydzieści pięć euro.", "pron": "KO-sta tren-ta-CZIN-kue E-u-ro" },
+    { "id": "date.f05", "it": ["Il sabato non lavoro."], "pl": "W soboty nie pracuję.", "pron": "il SA-ba-to non la-WO-ro" },
+    { "id": "date.f06", "it": ["Ci vediamo venerdì sera!"], "pl": "Do zobaczenia w piątek wieczorem!", "pron": "czi we-DJA-mo we-ner-DI SE-ra" }
+  ],
+  "dialogue": {
+    "id": "date.d01", "title": "Kiedy masz urodziny?", "scene": "Sara planuje swoje przyjęcie i myli dni tygodnia.",
+    "lines": [
+      { "who": "Sara", "it": "Quand'è il tuo compleanno?", "pl": "Kiedy masz urodziny?" },
+      { "who": "Ty", "ty": true, "it": "Il venti maggio. E il tuo?", "pl": "Dwudziestego maja. A ty?" },
+      { "who": "Sara", "it": "Il mio è domani! Domani è venerdì, vero?", "pl": "Ja mam jutro! Jutro jest piątek, prawda?" },
+      { "who": "Ty", "ty": true, "it": "No, oggi è mercoledì. Domani è giovedì.", "pl": "Nie, dziś jest środa. Jutro jest czwartek." },
+      { "who": "Sara", "it": "Ah, è vero! Allora la festa è sabato sera.", "pl": "A, faktycznie! W takim razie przyjęcie jest w sobotę wieczorem." },
+      { "who": "Ty", "ty": true, "it": "A che ora?", "pl": "O której?" },
+      { "who": "Sara", "it": "Alle otto. Siamo venticinque persone!", "pl": "O ósmej. Będzie nas dwadzieścia pięć osób!" },
+      { "who": "Ty", "ty": true, "it": "Perfetto. A sabato!", "pl": "Świetnie. Do soboty!" }
+    ]
+  }
+}

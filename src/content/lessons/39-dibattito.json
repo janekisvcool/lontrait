@@ -1,0 +1,83 @@
+{
+  "id": "dibattito", "order": 39, "level": "B1",
+  "title": "Argumenty i dyskusja", "titleIt": "Il dibattito",
+  "goal": "Uzasadnisz swoje zdanie, porównasz za i przeciw i spokojnie zaprzeczysz rozmówcy.",
+  "words": [
+    { "id": "dibattito.quindi", "it": ["quindi", "dunque", "perciò", "allora"], "pl": "więc, zatem", "pron": "KUIN-di", "ex": { "it": "Il negozio era chiuso, quindi sono tornato a casa.", "pl": "Sklep był zamknięty, więc wróciłem do domu." }, "note": "W rozmowie samo *Quindi?* znaczy „No i co z tego?” albo „To jak?”." },
+    { "id": "dibattito.tuttavia", "it": ["tuttavia"], "pl": "jednakże (starannie, głównie w piśmie)", "pron": "tut-ta-WI-a", "ex": { "it": "Il progetto è bello; tuttavia costa troppo.", "pl": "Projekt jest ładny, jednakże kosztuje za dużo." } },
+    { "id": "dibattito.invece", "it": ["invece"], "pl": "natomiast, za to", "pron": "in-WE-cze", "ex": { "it": "Io prendo il treno, lui invece va in macchina.", "pl": "Ja jadę pociągiem, a on natomiast samochodem." } },
+    { "id": "dibattito.anzi", "it": ["anzi", "al contrario"], "pl": "a wręcz przeciwnie", "pron": "AN-ci", "ex": { "it": "Non mi disturbi, anzi, mi fa piacere.", "pl": "Nie przeszkadzasz mi, wręcz przeciwnie, miło mi." } },
+    { "id": "dibattito.infatti", "it": ["infatti", "in effetti"], "pl": "rzeczywiście, i faktycznie (potwierdza to, co było przed chwilą)", "pron": "in-FAT-ti", "ex": { "it": "Diceva che era stanco e infatti ha dormito dieci ore.", "pl": "Mówił, że jest zmęczony, i rzeczywiście spał dziesięć godzin." } },
+    { "id": "dibattito.inoltre", "it": ["inoltre", "in più", "per di più"], "pl": "ponadto, w dodatku", "pron": "i-NOL-tre", "ex": { "it": "La casa è vecchia e inoltre è lontana dal centro.", "pl": "Dom jest stary, a w dodatku leży daleko od centrum." } },
+    { "id": "dibattito.argomento", "it": ["l'argomento", "il tema"], "g": "m", "pl": "temat (rozmowy, dyskusji)", "pron": "lar-go-MEN-to", "ex": { "it": "Cambiamo argomento, per favore.", "pl": "Zmieńmy temat, proszę." }, "note": "Znaczy też „argument”, ale w rozmowie najczęściej „temat”." },
+    { "id": "dibattito.compromesso", "it": ["il compromesso"], "g": "m", "pl": "kompromis", "pron": "il kom-pro-MES-so", "ex": { "it": "Alla fine abbiamo trovato un compromesso.", "pl": "W końcu znaleźliśmy kompromis." } },
+    { "id": "dibattito.contraddirsi", "it": ["contraddirsi"], "pl": "zaprzeczać samemu sobie", "pron": "kon-trad-DIR-si", "ex": { "it": "Ti contraddici: prima hai detto il contrario.", "pl": "Zaprzeczasz sam sobie: przedtem powiedziałeś coś odwrotnego." }, "note": "Odmienia się jak *dire*: *mi contraddico, ti contraddici*." },
+    { "id": "dibattito.evidente", "it": ["evidente", "ovvio"], "pl": "oczywisty, widoczny gołym okiem", "pron": "e-wi-DEN-te", "ex": { "it": "È evidente che il problema esiste.", "pl": "To oczywiste, że problem istnieje." } },
+    { "id": "dibattito.sostenere", "it": ["sostenere", "affermare"], "pl": "twierdzić, utrzymywać (że coś jest prawdą)", "pron": "sos-te-NE-re", "ex": { "it": "Marta sostiene che la città è troppo rumorosa.", "pl": "Marta twierdzi, że w mieście jest za głośno." }, "note": "Odmienia się jak *tenere*: *sostengo, sostieni, sostiene*." },
+    { "id": "dibattito.dimostrare", "it": ["dimostrare", "provare"], "pl": "udowodnić", "pron": "di-mos-TRA-re", "ex": { "it": "Puoi dimostrare quello che dici?", "pl": "Możesz udowodnić to, co mówisz?" } },
+    { "id": "dibattito.prova", "it": ["la prova"], "g": "f", "pl": "dowód (że coś jest prawdą)", "pron": "la PRO-wa", "ex": { "it": "Non c'è nessuna prova.", "pl": "Nie ma żadnego dowodu." }, "note": "*La prova* to także „próba”." },
+    { "id": "dibattito.soluzione", "it": ["la soluzione"], "g": "f", "pl": "rozwiązanie (problemu)", "pron": "la so-lu-CJO-ne", "ex": { "it": "Non è la soluzione ideale, però funziona.", "pl": "To nie jest idealne rozwiązanie, ale działa." } }
+  ],
+  "grammar": {
+    "title": "Słowa, które łączą argumenty",
+    "points": [
+      { "text": "Skutek i potwierdzenie. *Quindi* prowadzi od przyczyny do skutku. *Infatti* idzie w drugą stronę: potwierdza to, co właśnie powiedziałeś. Uwaga: *infatti* nigdy nie znaczy „jednak”.", "examples": [{ "it": "È malato, quindi resta a letto.", "pl": "Jest chory, więc leży w łóżku." }, { "it": "È malato, infatti ha la febbre.", "pl": "Jest chory, rzeczywiście ma gorączkę." }] },
+      { "text": "Sprzeciw. *Ma* stoi zawsze na początku swojej części zdania. *Però* jest swobodniejsze: może stać też w środku lub na końcu, jak polskie „jednak”. *Tuttavia* brzmi poważniej i pasuje do tekstów.", "examples": [{ "it": "Mi piace, però costa troppo.", "pl": "Podoba mi się, ale jest za drogie." }, { "it": "Mi piace, costa troppo però.", "pl": "Podoba mi się, za drogie jednak." }] },
+      { "text": "*Invece* porównuje dwie osoby lub rzeczy: „natomiast”. Zwykle stoi zaraz po tym, co porównujesz. *Invece di* i bezokolicznik to „zamiast”.", "examples": [{ "it": "Io sono d'accordo, mio fratello invece no.", "pl": "Ja się zgadzam, mój brat natomiast nie." }, { "it": "Invece di parlare, ascolta.", "pl": "Zamiast mówić, posłuchaj." }] },
+      { "text": "*Anzi* poprawia to, co było przed chwilą. Po przeczeniu znaczy „wręcz przeciwnie”, a bez przeczenia „a nawet” albo „albo nie, lepiej…”.", "examples": [{ "it": "Non è difficile, anzi!", "pl": "To nie jest trudne, wręcz przeciwnie!" }, { "it": "È bravo, anzi, bravissimo.", "pl": "Jest dobry, a nawet bardzo dobry." }, { "it": "Ti chiamo stasera. Anzi, domani.", "pl": "Zadzwonię wieczorem. Albo nie, jutro." }] },
+      { "text": "Gdy wyliczasz argumenty, pomogą ci te zwroty.", "table": [["da un lato… dall'altro…", "z jednej strony… z drugiej…"], ["prima di tutto", "przede wszystkim"], ["inoltre", "ponadto"], ["insomma", "krótko mówiąc"], ["in ogni caso", "w każdym razie"]] }
+    ]
+  },
+  "exercises": [
+    { "id": "dibattito.e01", "type": "choice", "q": "Które słowo pasuje?", "it": "Il museo è chiuso, ___ andiamo al parco.", "pl": "Muzeum jest zamknięte, więc idziemy do parku.", "options": ["infatti", "quindi", "anzi"], "answer": 1, "why": "Druga część to skutek pierwszej, a skutek wprowadza *quindi*." },
+    { "id": "dibattito.e02", "type": "choice", "q": "Które słowo pasuje?", "it": "Marco è molto puntuale: ___ arriva sempre dieci minuti prima.", "pl": "Marco jest bardzo punktualny: rzeczywiście zawsze przychodzi dziesięć minut wcześniej.", "options": ["infatti", "tuttavia", "invece"], "answer": 0, "why": "Druga część potwierdza pierwszą, a nie jej zaprzecza, więc *infatti*." },
+    { "id": "dibattito.e03", "type": "choice", "q": "Co to znaczy?", "it": "Quel ristorante non è caro, anzi!", "options": ["Ta restauracja nie jest droga, ale prawie.", "Ta restauracja nie jest zbyt dobra.", "Ta restauracja nie jest droga, wręcz przeciwnie!"], "answer": 2, "optLang": "pl", "why": "*Anzi* po przeczeniu wskazuje na coś odwrotnego: restauracja jest wręcz tania." },
+    { "id": "dibattito.e04", "type": "gap", "it": "Io lavoro da casa, mia moglie ___ va in ufficio.", "pl": "Ja pracuję z domu, moja żona natomiast chodzi do biura.", "answers": ["invece"], "why": "Porównujesz dwie osoby, więc zaraz po drugiej z nich stoi *invece*." },
+    { "id": "dibattito.e05", "type": "listen", "it": "Non sono arrabbiato, anzi, sono contento per te.", "options": ["Nie jestem zły, wręcz przeciwnie, cieszę się twoim szczęściem.", "Nie jestem zły, ale nie jestem też zadowolony.", "Byłem zły, jednak teraz się cieszę."], "answer": 0, "why": "*Anzi* odwraca to, co było przed chwilą: nie zły, lecz zadowolony." },
+    { "id": "dibattito.e06", "type": "gap", "it": "___ di prendere la macchina, vai in bici!", "pl": "Zamiast brać samochód, jedź rowerem!", "answers": ["Invece"], "why": "„Zamiast” z bezokolicznikiem to *invece di*." },
+    { "id": "dibattito.e07", "type": "gap", "it": "Da un lato è comodo, ___ è molto caro.", "pl": "Z jednej strony jest wygodny, z drugiej bardzo drogi.", "answers": ["dall'altro", "dall'altro lato"], "why": "*Da un lato* ma stałą parę: *dall'altro*, bo „drugi” z dwóch wymaga rodzajnika." },
+    { "id": "dibattito.e08", "type": "gap", "it": "Il lavoro non è un problema, ___, mi piace molto.", "pl": "Praca to nie problem, wręcz przeciwnie, bardzo ją lubię.", "answers": ["anzi", "al contrario"], "why": "Po zdaniu przeczącym „wręcz przeciwnie” to *anzi*." },
+    { "id": "dibattito.e09", "type": "order", "pl": "Zamiast się kłócić, szukamy rozwiązania.", "words": ["Invece", "di", "litigare", "cerchiamo", "una", "soluzione"], "answers": ["Invece di litigare cerchiamo una soluzione", "Cerchiamo una soluzione invece di litigare"], "why": "Po *invece di* stoi bezokolicznik, a dopiero potem zdanie z odmienionym czasownikiem." },
+    { "id": "dibattito.e10", "type": "rewrite", "q": "Połącz oba zdania słowem *quindi*.", "it": "Sono stanco. Resto a casa.", "pl": "Jestem zmęczony, więc zostaję w domu.", "answers": ["Sono stanco, quindi resto a casa.", "Sono stanco e quindi resto a casa."], "why": "*Quindi* stoi przed skutkiem, nie przed przyczyną." },
+    { "id": "dibattito.e11", "type": "translate", "pl": "Nie miałem racji, więc zmieniłem zdanie.", "answers": ["Avevo torto, quindi ho cambiato idea.", "Avevo torto, perciò ho cambiato idea.", "Avevo torto, dunque ho cambiato idea.", "Non avevo ragione, quindi ho cambiato idea.", "Non avevo ragione, perciò ho cambiato idea.", "Avevo torto e quindi ho cambiato idea.", "Io avevo torto, quindi ho cambiato idea.", "Avevo torto e perciò ho cambiato idea.", "Non avevo ragione, dunque ho cambiato idea.", "Non avevo ragione e quindi ho cambiato idea."], "needs": ["dibattito.quindi"], "why": "Stan w tle stoi w imperfetto (*avevo torto*), a zmiana zdania to jednorazowe zdarzenie: *ho cambiato*." },
+    { "id": "dibattito.e12", "type": "translate", "pl": "Ona jest przekonana, ja natomiast nie. (użyj: invece)", "answers": ["Lei è convinta, io invece no.", "Lei è convinta, invece io no.", "Lei è convinta, io invece non lo sono."], "needs": ["dibattito.invece"], "why": "Przy porównaniu osób zaimki *lei* i *io* są konieczne, a samo „nie” na końcu to *no*." }
+  ],
+  "phrases": [
+    { "id": "dibattito.f01", "it": ["Secondo me hai torto, e ti spiego perché."], "pl": "Moim zdaniem nie masz racji i już wyjaśniam dlaczego.", "pron": "se-KON-do me aj TOR-to, e ti SPJE-go per-KE" },
+    { "id": "dibattito.f02", "it": ["Da un lato hai ragione, dall'altro no."], "pl": "Z jednej strony masz rację, z drugiej nie.", "pron": "da un LA-to aj ra-DŻO-ne, dal-LAL-tro no" },
+    { "id": "dibattito.f03", "it": ["Non mi disturbi, anzi!"], "pl": "Nie przeszkadzasz mi, wręcz przeciwnie!", "pron": "non mi dis-TUR-bi, AN-ci" },
+    { "id": "dibattito.f04", "it": ["Io invece la penso diversamente."], "pl": "Ja natomiast myślę inaczej.", "pron": "I-o in-WE-cze la PEN-so di-wer-sa-MEN-te" },
+    { "id": "dibattito.f05", "it": ["Mi hai convinto: ho cambiato idea."], "pl": "Przekonałeś mnie: zmieniłem zdanie.", "pron": "mi aj kon-WIN-to, o kam-BJA-to i-DE-a" },
+    { "id": "dibattito.f06", "it": ["Insomma, i vantaggi sono più degli svantaggi."], "pl": "Krótko mówiąc, zalet jest więcej niż wad.", "pron": "in-SOM-ma, i wan-TAD-dżi SO-no pju DE-lji zwan-TAD-dżi" }
+  ],
+  "reading": {
+    "id": "dibattito.r01", "title": "Un gatto per il condominio",
+    "parts": [
+      { "it": "In un condominio di Bologna da qualche settimana vive un gatto grigio. Nessuno sa di chi sia, ma ogni notte dorme davanti all'ascensore.", "pl": "W pewnej kamienicy w Bolonii od kilku tygodni mieszka szary kot. Nikt nie wie, czyj jest, ale co noc śpi przed windą." },
+      { "it": "Carla, che abita al terzo piano, è contraria. «Gli animali sporcano le scale», sostiene. «Inoltre mio nipote è allergico. Quindi il gatto deve andare via.»", "pl": "Carla, która mieszka na trzecim piętrze, jest przeciwna. „Zwierzęta brudzą schody”, twierdzi. „Poza tym mój wnuk ma alergię. Więc kot musi stąd zniknąć”." },
+      { "it": "Davide, invece, abita al primo piano e la pensa diversamente. «Da quando c'è lui, in cantina non ci sono più topi. Infatti nessuno si è più lamentato.»", "pl": "Davide natomiast mieszka na pierwszym piętrze i myśli inaczej. „Odkąd tu jest, w piwnicy nie ma już myszy. Rzeczywiście, nikt więcej się nie skarżył”." },
+      { "it": "Alla riunione hanno discusso per due ore. Alla fine hanno trovato un compromesso: il gatto può restare per un mese, però solo in cortile.", "pl": "Na zebraniu dyskutowali przez dwie godziny. W końcu znaleźli kompromis: kot może zostać na miesiąc, ale tylko na podwórku." },
+      { "it": "E Carla? Non ha ammesso di avere torto, anzi, continua a protestare. Tuttavia ieri sera Davide l'ha vista scendere in cortile con una vecchia coperta. «È solo perché fa freddo», ha detto lei.", "pl": "A Carla? Nie przyznała, że nie miała racji, wręcz przeciwnie, dalej protestuje. Jednakże wczoraj wieczorem Davide zobaczył, jak schodzi na podwórko ze starym kocem. „To tylko dlatego, że jest zimno”, powiedziała." }
+    ],
+    "questions": [
+      { "id": "dibattito.q01", "q": "Dlaczego Carla nie chce kota w kamienicy?", "options": ["Bo brudzi schody, a jej wnuk ma alergię.", "Bo hałasuje w nocy przed windą.", "Bo sama ma w domu dwa psy."], "answer": 0, "why": "Podaje dwa argumenty i łączy je słowem *inoltre* („poza tym”), a wniosek zaczyna od *quindi*." },
+      { "id": "dibattito.q02", "q": "Co postanowiono na zebraniu?", "options": ["Kot zamieszka u Davidego.", "Kot może zostać miesiąc, ale na podwórku.", "Trzeba znaleźć właściciela kota."], "answer": 1, "why": "*Un compromesso* to „kompromis”: *può restare per un mese, però solo in cortile*." },
+      { "id": "dibattito.q03", "q": "Co naprawdę czuje teraz Carla?", "options": ["Jest jeszcze bardziej zła na sąsiadów.", "Chce się wyprowadzić.", "Polubiła kota, choć się do tego nie przyznaje."], "answer": 2, "why": "Głośno protestuje, ale po cichu zniosła kotu koc, żeby nie marzł." }
+    ]
+  },
+  "dialogue": {
+    "id": "dibattito.d01", "title": "Samochód czy nie?", "scene": "Mieszkasz w Turynie z Luką. On chce kupić wspólny samochód, a ty nie jesteś przekonany.",
+    "lines": [
+      { "who": "Luca", "it": "Secondo me dovremmo comprare una macchina insieme.", "pl": "Moim zdaniem powinniśmy kupić razem samochód." },
+      { "who": "Ty", "ty": true, "it": "Non sono convinto. Abitiamo in centro e c'è la metro.", "pl": "Nie jestem przekonany. Mieszkamy w centrum i jest metro." },
+      { "who": "Luca", "it": "Sì, però nel fine settimana potremmo andare in montagna.", "pl": "Tak, ale w weekend moglibyśmy jeździć w góry." },
+      { "who": "Ty", "ty": true, "it": "Da un lato hai ragione, dall'altro costa troppo.", "pl": "Z jednej strony masz rację, z drugiej to za dużo kosztuje." },
+      { "who": "Luca", "it": "Non è vero, anzi! In due si risparmia.", "pl": "Nieprawda, wręcz przeciwnie! We dwóch się oszczędza." },
+      { "who": "Ty", "ty": true, "it": "E il parcheggio? Inoltre c'è l'assicurazione.", "pl": "A parking? Do tego dochodzi ubezpieczenie." },
+      { "who": "Luca", "it": "Va bene, qualche svantaggio c'è. Quindi cosa proponi?", "pl": "Dobrze, jakieś wady są. Więc co proponujesz?" },
+      { "who": "Ty", "ty": true, "it": "Invece di comprarla, possiamo noleggiarla quando serve.", "pl": "Zamiast kupować, możemy wypożyczać, kiedy trzeba." },
+      { "who": "Luca", "it": "Mmm, in effetti così paghiamo molto meno.", "pl": "Hmm, rzeczywiście tak zapłacimy dużo mniej." },
+      { "who": "Ty", "ty": true, "it": "Allora ti ho convinto! Sabato andiamo in montagna.", "pl": "Czyli cię przekonałem! W sobotę jedziemy w góry." }
+    ]
+  }
+}

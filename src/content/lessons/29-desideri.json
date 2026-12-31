@@ -1,0 +1,86 @@
+{
+  "id": "desideri", "order": 29, "level": "B1",
+  "title": "Marzenia i prośby", "titleIt": "Sogni e desideri",
+  "goal": "Powiesz, co byś chętnie zrobił, i uprzejmie o coś poprosisz.",
+  "words": [
+    { "id": "desideri.sogno", "it": ["il sogno"], "g": "m", "pl": "marzenie (też: sen, który się śni)", "pron": "il SO-nio", "ex": { "it": "Il mio sogno è una casa al mare.", "pl": "Moim marzeniem jest dom nad morzem." }, "note": "Nie pomyl z *il sonno*, czyli snem jako odpoczynkiem: *ho sonno* to „chce mi się spać”." },
+    { "id": "desideri.desiderio", "it": ["il desiderio"], "g": "m", "pl": "życzenie, pragnienie", "pron": "il de-zi-DE-rjo", "ex": { "it": "Chiudi gli occhi ed esprimi un desiderio!", "pl": "Zamknij oczy i pomyśl życzenie!" }, "note": "„Pomyśleć życzenie” to *esprimere un desiderio*." },
+    { "id": "desideri.realizzare", "it": ["realizzare"], "pl": "zrealizować, spełnić (plan, marzenie)", "pron": "re-a-lid-DZA-re", "ex": { "it": "Vorrei realizzare un vecchio progetto.", "pl": "Chciałbym zrealizować stary plan." } },
+    { "id": "desideri.avverarsi", "it": ["avverarsi"], "pl": "spełnić się (o marzeniu)", "pron": "aw-we-RAR-si", "ex": { "it": "A volte i sogni si avverano.", "pl": "Czasem marzenia się spełniają." }},
+    { "id": "desideri.liberta", "it": ["la libertà"], "g": "f", "pl": "wolność", "pron": "la li-ber-TA", "ex": { "it": "Per me la libertà è avere tempo.", "pl": "Dla mnie wolność to mieć czas." }, "note": "Słowa zakończone na *-tà* nie zmieniają się w liczbie mnogiej: *le libertà*." },
+    { "id": "desideri.risparmi", "it": ["i risparmi"], "g": "m", "plural": true, "pl": "oszczędności", "pron": "i ris-PAR-mi", "ex": { "it": "Ho speso tutti i miei risparmi.", "pl": "Wydałem wszystkie swoje oszczędności." }},
+    { "id": "desideri.mutuo", "it": ["il mutuo"], "g": "m", "pl": "kredyt hipoteczny (na mieszkanie)", "pron": "il MU-tu-o", "ex": { "it": "Paghiamo il mutuo ogni mese.", "pl": "Co miesiąc spłacamy kredyt hipoteczny." } },
+    { "id": "desideri.pensione", "it": ["la pensione"], "g": "f", "pl": "emerytura", "pron": "la pen-SJO-ne", "ex": { "it": "Mio padre è in pensione da poco.", "pl": "Mój ojciec od niedawna jest na emeryturze." }, "note": "*Andare in pensione* to „przejść na emeryturę”." },
+    { "id": "desideri.coraggio", "it": ["il coraggio"], "g": "m", "pl": "odwaga", "pron": "il ko-RAD-dżo", "ex": { "it": "Non ho il coraggio di dire la verità.", "pl": "Nie mam odwagi powiedzieć prawdy." }, "note": "Samo *Coraggio!* znaczy „Głowa do góry!”." },
+    { "id": "desideri.permettersi", "it": ["permettersi"], "pl": "pozwolić sobie na coś (finansowo)", "pron": "per-MET-ter-si", "ex": { "it": "Non possiamo permetterci una casa in centro.", "pl": "Nie stać nas na dom w centrum." }, "note": "Bez przyimka: *permettersi qualcosa*. To też najprostszy sposób na „stać mnie”: *posso permettermi*." },
+    { "id": "desideri.accontentarsi", "it": ["accontentarsi"], "pl": "zadowalać się (tym, co jest)", "pron": "ak-kon-ten-TAR-si", "ex": { "it": "Mi accontenterei di una settimana al mare.", "pl": "Zadowoliłbym się tygodniem nad morzem." }, "note": "Polskie „zadowolić się czymś” to *accontentarsi di qualcosa*." },
+    { "id": "desideri.godersi", "it": ["godersi"], "pl": "cieszyć się czymś, korzystać (np. z życia)", "pron": "go-DER-si", "ex": { "it": "In pensione mi godrei la vita.", "pl": "Na emeryturze cieszyłbym się życiem." }, "note": "Bez przyimka: *godersi la vita*, *godersi le vacanze*." },
+    { "id": "desideri.abbassare", "it": ["abbassare"], "pl": "ściszyć, obniżyć", "pron": "ab-bas-SA-re", "ex": { "it": "Potresti abbassare la musica?", "pl": "Mógłbyś ściszyć muzykę?" }, "note": "Odwrotnie: *alzare*, na przykład *alzare il volume*." },
+    { "id": "desideri.occhiata", "it": ["dare un'occhiata", "dare uno sguardo"], "pl": "rzucić okiem (na coś)", "pron": "DA-re un ok-KJA-ta", "ex": { "it": "Daresti un'occhiata alla mia lettera?", "pl": "Rzuciłbyś okiem na mój list?" }, "note": "Polskie „na” to tutaj *a*: *dare un'occhiata a qualcosa*." }
+  ],
+  "grammar": {
+    "title": "Zrobiłbym: tryb condizionale",
+    "points": [
+      { "text": "*Condizionale* to odpowiednik polskiego „-bym, -byś, -by”: *mangerei* to „zjadłbym”. Po włosku nie zmienia się przez rodzaj: *mangerei* powie i mężczyzna, i kobieta. Czasowniki na *-are* i *-ere* mają te same końcówki.", "table": [["io parlerei", "mówiłbym"], ["tu parleresti", "mówiłbyś"], ["lui / lei parlerebbe", "mówiłby, mówiłaby"], ["noi parleremmo", "mówilibyśmy"], ["voi parlereste", "mówilibyście"], ["loro parlerebbero", "mówiliby"]] },
+      { "text": "Czasowniki na *-ire* zachowują *i*: *dormirei*, *capirei*, *mi trasferirei*. Temat jest zawsze taki sam jak w czasie przyszłym. Znasz *sarò*, więc znasz też *sarei*.", "table": [["essere: sarei", "byłbym"], ["avere: avrei", "miałbym"], ["andare: andrei", "poszedłbym"], ["vivere: vivrei", "żyłbym, mieszkałbym"], ["fare: farei", "zrobiłbym"], ["dare: darei", "dałbym"], ["venire: verrei", "przyszedłbym"]] },
+      { "text": "Trzy czasowniki przydają się najczęściej. Zaczynasz nimi grzeczną prośbę, radę albo życzenie, a potem dodajesz bezokolicznik.", "table": [["vorrei", "chciałbym"], ["potresti? / potrebbe?", "czy mógłbyś? / czy mógłby pan?"], ["dovresti", "powinieneś"]], "examples": [{ "it": "Potrebbe aspettare un momento?", "pl": "Czy mógłby pan chwilę zaczekać?" }, { "it": "Al posto tuo dormirei di più.", "pl": "Na twoim miejscu więcej bym spał." }] },
+      { "text": "Uwaga na jedną literę. *Parleremo* z jednym *m* to przyszłość: „będziemy rozmawiać”. *Parleremmo* z dwoma *m* to „rozmawialibyśmy”. Wymawiaj podwójne *m* wyraźnie dłużej.", "examples": [{ "it": "Domani partiremo presto.", "pl": "Jutro wyjedziemy wcześnie." }, { "it": "Noi partiremmo anche oggi.", "pl": "My wyjechalibyśmy nawet dzisiaj." }] },
+      { "text": "„Podobałoby mi się” to *mi piacerebbe*. Po nim stoi bezokolicznik, tak jak po *mi piace*.", "examples": [{ "it": "Mi piacerebbe vivere all'estero.", "pl": "Chciałbym mieszkać za granicą." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "desideri.e01", "type": "choice", "q": "Która forma pasuje?", "it": "___ un'informazione, per favore.", "pl": "Chciałbym prosić o informację.", "options": ["Vorrei", "Volerei", "Vorresti"], "answer": 0, "why": "*Volere* ma skrócony temat *vorr-*, a forma „ja” kończy się na *-ei*. *Volerei* znaczy „poleciałbym”." },
+    { "id": "desideri.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Mi ___ una mano?", "pl": "Pomógłbyś mi?", "options": ["daresti", "deresti", "darei"], "answer": 0, "why": "*Dare*, *stare* i *fare* zachowują *a*: *daresti*, *staresti*, *faresti*." },
+    { "id": "desideri.e03", "type": "gap", "it": "Scusi, ___ aprire la finestra?", "pl": "Przepraszam, czy mógłby pan otworzyć okno?", "hint": "potere", "answers": ["potrebbe"], "why": "Do osoby, z którą jesteś na pan lub pani, mówisz w trzeciej osobie: końcówka *-ebbe*." },
+    { "id": "desideri.e04", "type": "listen", "it": "Al posto tuo smetterei di fumare.", "options": ["Na twoim miejscu rzuciłbym palenie.", "Rzuciłem palenie dzięki tobie.", "Na twoim miejscu zapaliłbym."], "answer": 0, "why": "*Al posto tuo* z *condizionale* to rada: „na twoim miejscu zrobiłbym…”." },
+    { "id": "desideri.e05", "type": "gap", "it": "Io ___ volentieri in campagna.", "pl": "Chętnie mieszkałbym na wsi.", "hint": "vivere", "answers": ["vivrei"], "why": "W *vivere* znika drugie *e*, tak jak w czasie przyszłym: *vivrò*, *vivrei*." },
+    { "id": "desideri.e06", "type": "choice", "q": "Która forma pasuje?", "it": "Con più tempo ___ di più.", "pl": "Mając więcej czasu, rozmawialibyśmy więcej.", "options": ["parleremmo", "parleremo", "parlaremmo"], "answer": 0, "why": "„Rozmawialibyśmy” ma dwa *m*, a samogłoska przed *r* to *e*, nie *a*." },
+    { "id": "desideri.e07", "type": "gap", "it": "Sei stanco, ___ riposare un po'.", "pl": "Jesteś zmęczony, powinieneś trochę odpocząć.", "hint": "dovere", "answers": ["dovresti"], "why": "Łagodną radę dajesz z *dovresti*. Samo *devi* brzmi jak polecenie." },
+    { "id": "desideri.e08", "type": "order", "pl": "Podobałoby ci się życie za granicą?", "words": ["Ti", "piacerebbe", "vivere", "all'estero"], "answers": ["Ti piacerebbe vivere all'estero", "Vivere all'estero ti piacerebbe"], "why": "Po *ti piacerebbe* stoi bezokolicznik, a „za granicą” to *all'estero*." },
+    { "id": "desideri.e09", "type": "gap", "it": "I miei figli ___ la pizza ogni giorno.", "pl": "Moje dzieci jadłyby pizzę codziennie.", "hint": "mangiare", "answers": ["mangerebbero"], "why": "Przy *loro* końcówka to *-erebbero*. Po *g* znika *i*, bo przed *e* głoska i tak jest miękka." },
+    { "id": "desideri.e10", "type": "rewrite", "q": "Zamień polecenie na uprzejmą prośbę z czasownikiem *potere*.", "it": "Chiudi la porta!", "pl": "Zamknij drzwi! → Czy mógłbyś zamknąć drzwi?", "answers": ["Potresti chiudere la porta?", "Potresti chiudere la porta, per favore?", "Per favore, potresti chiudere la porta?", "Potresti, per favore, chiudere la porta?", "Tu potresti chiudere la porta?"], "why": "*Chiudi* jest w formie „ty”, więc prośba też: *potresti* i bezokolicznik." },
+    { "id": "desideri.e11", "type": "translate", "pl": "Chętnie pojechałbym za granicę.", "answers": ["Andrei volentieri all'estero.", "Io andrei volentieri all'estero.", "Andrei all'estero volentieri.", "Volentieri andrei all'estero.", "Partirei volentieri per l'estero.", "Andrei con piacere all'estero.", "Io andrei all'estero volentieri."], "why": "*Andare* ma temat *andr-*, a *volentieri* stoi zwykle zaraz po czasowniku." },
+    { "id": "desideri.e12", "type": "translate", "pl": "Na twoim miejscu oszczędzałbym więcej.", "answers": ["Al posto tuo risparmierei di più.", "Al tuo posto risparmierei di più.", "Io al posto tuo risparmierei di più.", "Io al tuo posto risparmierei di più.", "Risparmierei di più al posto tuo.", "Risparmierei di più al tuo posto.", "Al posto tuo io risparmierei di più.", "Al tuo posto io risparmierei di più.", "Al posto tuo metterei da parte di più.", "Al tuo posto metterei da parte di più.", "Se fossi in te risparmierei di più."], "why": "„Więcej” po czasowniku to *di più*, a *-are* przechodzi w *-erei*." }
+  ],
+  "phrases": [
+    { "id": "desideri.f01", "it": ["Mi piacerebbe vivere in Italia."], "pl": "Chciałbym mieszkać we Włoszech.", "pron": "mi pja-cze-REB-be WI-we-re in i-TA-lja" },
+    { "id": "desideri.f02", "it": ["Potresti darmi una mano?"], "pl": "Mógłbyś mi pomóc?", "pron": "po-TRES-ti DAR-mi U-na MA-no" },
+    { "id": "desideri.f03", "it": ["Potrebbe parlare più piano, per favore?"], "pl": "Czy mógłby pan mówić wolniej?", "pron": "po-TREB-be par-LA-re pju PJA-no, per fa-WO-re" },
+    { "id": "desideri.f04", "it": ["Potrebbe abbassare la musica, per favore?"], "pl": "Czy mógłby pan ściszyć muzykę?", "pron": "po-TREB-be ab-bas-SA-re la MU-zi-ka, per fa-WO-re" },
+    { "id": "desideri.f05", "it": ["Che cosa faresti al posto mio?"], "pl": "Co byś zrobił na moim miejscu?", "pron": "ke KO-za fa-RES-ti al POS-to MI-o" },
+    { "id": "desideri.f06", "it": ["Verrei volentieri, ma non posso."], "pl": "Chętnie bym przyszedł, ale nie mogę.", "pron": "wer-REJ wo-len-TJE-ri, ma non POS-so" }
+  ],
+  "reading": {
+    "id": "desideri.r01", "title": "La scatola dei sogni",
+    "parts": [
+      { "it": "Nella biblioteca di un piccolo paese, vicino all'entrata, c'è una scatola di legno. Sopra c'è una domanda: «Che cosa faresti con un anno libero?»", "pl": "W bibliotece w małym miasteczku, przy wejściu, stoi drewniane pudełko. Na nim jest pytanie: „Co byś zrobił, mając wolny rok?”" },
+      { "it": "Ogni venerdì Teresa, la bibliotecaria, legge i biglietti a voce alta. Sui biglietti non c'è mai un nome.", "pl": "W każdy piątek bibliotekarka Teresa czyta karteczki na głos. Nigdy nie ma na nich nazwisk." },
+      { "it": "Qualcuno andrebbe in Islanda a fotografare le balene. Qualcuno imparerebbe finalmente a nuotare. Altri si accontenterebbero di poco: «Dormirei fino alle dieci e sarei felice».", "pl": "Ktoś pojechałby na Islandię fotografować wieloryby. Ktoś nauczyłby się wreszcie pływać. Inni zadowoliliby się czymś małym: „Spałbym do dziesiątej i byłbym szczęśliwy”." },
+      { "it": "Un giorno Teresa ha trovato un biglietto diverso: «Aprirei una piccola libreria, ma non ho il coraggio. Qualcuno potrebbe darmi una mano?»", "pl": "Pewnego dnia Teresa znalazła inną karteczkę: „Otworzyłbym małą księgarnię, ale nie mam odwagi. Czy ktoś mógłby mi pomóc?”" },
+      { "it": "Teresa conosceva bene quella scrittura. Era di Franco, il postino, ormai vicino alla pensione.", "pl": "Teresa dobrze znała to pismo. Należało do Franca, listonosza, któremu niewiele już brakowało do emerytury." },
+      { "it": "Non ha detto niente a nessuno, ma ha messo nella scatola una risposta: «Io porterei i primi cento libri».", "pl": "Nikomu nic nie powiedziała, ale włożyła do pudełka odpowiedź: „Ja przyniosłabym pierwsze sto książek”." },
+      { "it": "Dopo un mese le risposte erano dodici. «Io farei gli scaffali.» «Noi prepareremmo il caffè.»", "pl": "Po miesiącu odpowiedzi było dwanaście. „Ja zrobiłbym półki”. „My parzylibyśmy kawę”." },
+      { "it": "Adesso Franco sta cercando un locale in affitto. E nella scatola c'è una domanda nuova: «Quando apriamo?»", "pl": "Teraz Franco szuka lokalu do wynajęcia. A w pudełku jest nowe pytanie: „Kiedy otwieramy?”" }
+    ],
+    "questions": [
+      { "id": "desideri.q01", "q": "Skąd Teresa wiedziała, kto marzy o księgarni?", "options": ["Rozpoznała pismo na karteczce.", "Na karteczce było nazwisko.", "Franco sam jej o tym powiedział."], "answer": 0, "why": "*Teresa conosceva bene quella scrittura*, czyli znała to pismo. Nazwisk na karteczkach nie ma." },
+      { "id": "desideri.q02", "q": "Co Teresa zaproponowała w swojej odpowiedzi?", "options": ["Że przyniesie sto książek.", "Że zrobi półki.", "Że będzie parzyć kawę."], "answer": 0, "why": "*Io porterei i primi cento libri* to jej zdanie. Półki i kawę zaproponowali inni." },
+      { "id": "desideri.q03", "q": "Co mówi o mieszkańcach ostatnie pytanie „Kiedy otwieramy?”", "options": ["Księgarnia stała się ich wspólną sprawą.", "Nie wierzą, że księgarnia powstanie.", "Chcą, żeby biblioteka była dłużej otwarta."], "answer": 0, "why": "Forma *apriamo* („otwieramy”) pokazuje, że wszyscy czują się częścią tego planu." }
+    ]
+  },
+  "dialogue": {
+    "id": "desideri.d01", "title": "Rok wolnego", "scene": "Siedzicie z Giulią na balkonie po pracy i rozmawiacie o marzeniach.",
+    "lines": [
+      { "who": "Giulia", "it": "Che giornata! Smetterei di lavorare anche domani.", "pl": "Co za dzień! Przestałabym pracować choćby jutro." },
+      { "who": "Ty", "ty": true, "it": "E che cosa faresti tutto il giorno?", "pl": "I co byś robiła całymi dniami?" },
+      { "who": "Giulia", "it": "Mi trasferirei in Sardegna e aprirei un piccolo albergo. E tu?", "pl": "Przeprowadziłabym się na Sardynię i otworzyła mały hotel. A ty?" },
+      { "who": "Ty", "ty": true, "it": "Io mi accontenterei di sei mesi all'estero.", "pl": "Ja zadowoliłbym się sześcioma miesiącami za granicą." },
+      { "who": "Giulia", "it": "E perché non parti?", "pl": "To dlaczego nie wyjedziesz?" },
+      { "who": "Ty", "ty": true, "it": "Ho il mutuo da pagare. E poi mi manca il coraggio.", "pl": "Mam kredyt do spłacenia. A poza tym brakuje mi odwagi." },
+      { "who": "Giulia", "it": "Potresti affittare il tuo appartamento per qualche mese.", "pl": "Mógłbyś na kilka miesięcy wynająć swoje mieszkanie." },
+      { "who": "Ty", "ty": true, "it": "Non è una cattiva idea. Scrivo l'annuncio stasera: ci daresti un'occhiata?", "pl": "To niezły pomysł. Napiszę ogłoszenie dziś wieczorem: rzuciłabyś na nie okiem?" },
+      { "who": "Giulia", "it": "Volentieri! Però dovresti lasciarmi le chiavi.", "pl": "Chętnie! Ale powinieneś zostawić mi klucze." },
+      { "who": "Ty", "ty": true, "it": "Certo. E tu potresti venire a trovarmi.", "pl": "Jasne. A ty mogłabyś mnie odwiedzić." }
+    ]
+  }
+}

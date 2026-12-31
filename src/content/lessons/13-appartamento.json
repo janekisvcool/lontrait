@@ -1,0 +1,63 @@
+{
+  "id": "appartamento", "order": 13, "level": "A1",
+  "title": "Mieszkanie", "titleIt": "L'appartamento",
+  "goal": "Opiszesz swoje mieszkanie i powiesz, gdzie co leży.",
+  "words": [
+    { "id": "appartamento.appartamento", "it": ["l'appartamento"], "g": "m", "pl": "mieszkanie (w bloku)", "pron": "lap-par-ta-MEN-to", "ex": { "it": "L'appartamento è piccolo ma bello.", "pl": "Mieszkanie jest małe, ale ładne." } },
+    { "id": "appartamento.cucina", "it": ["la cucina"], "g": "f", "pl": "kuchnia", "pron": "la ku-CZI-na", "ex": { "it": "Mangio in cucina.", "pl": "Jem w kuchni." } },
+    { "id": "appartamento.soggiorno", "it": ["il soggiorno", "il salotto", "il salone"], "g": "m", "pl": "salon, pokój dzienny", "pron": "il sod-DŻOR-no", "ex": { "it": "Il soggiorno è grande.", "pl": "Salon jest duży." } },
+    { "id": "appartamento.camera", "it": ["la camera", "la stanza"], "g": "f", "pl": "pokój", "pron": "la KA-me-ra", "ex": { "it": "La mia camera ha una finestra.", "pl": "Mój pokój ma jedno okno." }, "note": "Sypialnia to *la camera da letto*, ale w domu mówi się zwykle samo *camera*." },
+    { "id": "appartamento.letto", "it": ["il letto"], "g": "m", "pl": "łóżko", "pron": "il LET-to", "ex": { "it": "Il letto è vicino alla finestra.", "pl": "Łóżko stoi blisko okna." } },
+    { "id": "appartamento.divano", "it": ["il divano", "il sofà"], "g": "m", "pl": "kanapa", "pron": "il di-WA-no", "ex": { "it": "La sera leggo sul divano.", "pl": "Wieczorem czytam na kanapie." } },
+    { "id": "appartamento.armadio", "it": ["l'armadio"], "g": "m", "pl": "szafa", "pron": "lar-MA-djo", "ex": { "it": "I pantaloni sono nell'armadio.", "pl": "Spodnie są w szafie." } },
+    { "id": "appartamento.frigo", "it": ["il frigo", "il frigorifero"], "g": "m", "pl": "lodówka", "pron": "il FRI-go", "ex": { "it": "Il latte è nel frigo.", "pl": "Mleko jest w lodówce." } },
+    { "id": "appartamento.finestra", "it": ["la finestra"], "g": "f", "pl": "okno", "pron": "la fi-NES-tra", "ex": { "it": "Dalla finestra vedo il mare.", "pl": "Z okna widzę morze." } },
+    { "id": "appartamento.chiave", "it": ["la chiave"], "g": "f", "pl": "klucz", "pron": "la KJA-we", "ex": { "it": "Dov'è la chiave?", "pl": "Gdzie jest klucz?" } },
+    { "id": "appartamento.sotto", "it": ["sotto"], "pl": "pod", "pron": "SOT-to", "ex": { "it": "Il gatto è sotto il tavolo.", "pl": "Kot jest pod stołem." } },
+    { "id": "appartamento.piano", "it": ["il piano"], "g": "m", "pl": "piętro", "pron": "il PJA-no", "ex": { "it": "Abito al terzo piano.", "pl": "Mieszkam na trzecim piętrze." } }
+  ],
+  "grammar": {
+    "title": "W, na, z: nel, sul, dal, al",
+    "points": [
+      { "text": "Przyimki *in* („w”), *su* („na”), *da* („z, od”) i *a* („do, na, przy”) sklejają się z rodzajnikiem w jedno słowo. Druga część wygląda jak rodzajnik, więc wystarczy znać rodzaj rzeczownika.", "table": [["nel, sul, dal, al", "z rodzajnikiem il"], ["nello, sullo, dallo, allo", "z rodzajnikiem lo"], ["nella, sulla, dalla, alla", "z rodzajnikiem la"], ["nell', sull', dall', all'", "z rodzajnikiem l'"], ["nei, sui, dai, ai", "z rodzajnikiem i"], ["negli, sugli, dagli, agli", "z rodzajnikiem gli"], ["nelle, sulle, dalle, alle", "z rodzajnikiem le"]] },
+      { "text": "Po polsku zmienia się końcówka rzeczownika („w szafie”), a po włosku rzeczownik zostaje bez zmian i zmienia się tylko przyimek.", "examples": [{ "it": "nell'armadio", "pl": "w szafie (in + l')" }, { "it": "sul letto", "pl": "na łóżku (su + il)" }, { "it": "dalla finestra", "pl": "z okna (da + la)" }, { "it": "al secondo piano", "pl": "na drugim piętrze (a + il)" }] },
+      { "text": "O pomieszczeniach w domu mówisz samo *in*, bez rodzajnika. Rodzajnik wraca, gdy dodajesz, czyj albo jaki to pokój.", "examples": [{ "it": "Sono in cucina.", "pl": "Jestem w kuchni." }, { "it": "Sono nella cucina di Marta.", "pl": "Jestem w kuchni Marty." }] },
+      { "text": "*Sotto* („pod”), *per* („dla”) i *con* („z kimś”) piszesz osobno, a po nich stoi zwykły rodzajnik.", "examples": [{ "it": "sotto il letto", "pl": "pod łóżkiem" }] }
+    ]
+  },
+  "exercises": [
+    { "id": "appartamento.e01", "type": "choice", "q": "Która forma pasuje?", "it": "L'acqua è ___ frigo.", "pl": "Woda jest w lodówce.", "options": ["nel", "nello", "nella"], "answer": 0, "why": "*Il frigo* jest męski z rodzajnikiem *il*, więc *in + il* daje *nel*." },
+    { "id": "appartamento.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Le chiavi sono ___ tavolo.", "pl": "Klucze są na stole.", "options": ["sul", "nel", "sulla"], "answer": 0, "why": "„Na” to *su*, a z rodzajnikiem *il* powstaje *sul*." },
+    { "id": "appartamento.e03", "type": "choice", "q": "Która forma pasuje?", "it": "Marta è ___ cucina.", "pl": "Marta jest w kuchni.", "options": ["in", "a", "nel"], "answer": 0, "why": "Przy pomieszczeniach w domu wystarcza samo *in*, bez rodzajnika." },
+    { "id": "appartamento.e04", "type": "listen", "it": "La chiave è sotto il divano.", "options": ["Klucz jest pod kanapą.", "Klucz jest na kanapie.", "Klucz jest pod łóżkiem."], "answer": 0, "why": "*Sotto* znaczy „pod”, a *il divano* to kanapa." },
+    { "id": "appartamento.e05", "type": "gap", "it": "La maglietta è ___ armadio.", "pl": "Koszulka jest w szafie.", "hint": "in + l'", "answers": ["nell'"], "why": "Przed samogłoską *in + l'* daje *nell'* z apostrofem." },
+    { "id": "appartamento.e06", "type": "gap", "it": "C'è un gatto ___ letto!", "pl": "Na łóżku jest kot!", "hint": "su + il", "answers": ["sul"], "why": "*Letto* ma rodzajnik *il*, więc *su + il* daje *sul*." },
+    { "id": "appartamento.e07", "type": "gap", "it": "Abito ___ secondo piano.", "pl": "Mieszkam na drugim piętrze.", "hint": "a + il", "answers": ["al"], "why": "Przy piętrach polskie „na” to po włosku *a*, a z rodzajnikiem *al*." },
+    { "id": "appartamento.e08", "type": "gap", "it": "Torno ___ stazione alle sei.", "pl": "Wracam z dworca o szóstej.", "hint": "da + la", "answers": ["dalla"], "why": "Miejsce, z którego wracasz, wprowadza *da*, a *stazione* jest żeńska." },
+    { "id": "appartamento.e09", "type": "choice", "q": "Jak powiesz „w moim pokoju”?", "options": ["nella mia camera", "in la mia camera", "nel mia camera"], "answer": 0, "why": "Gdy mówisz, czyj to pokój, rodzajnik wraca i skleja się z przyimkiem: *in + la* to *nella*." },
+    { "id": "appartamento.e10", "type": "order", "pl": "Pod oknem stoi stół.", "words": ["Sotto", "la", "finestra", "c'è", "un", "tavolo"], "answers": ["Sotto la finestra c'è un tavolo", "C'è un tavolo sotto la finestra"], "why": "*Sotto* nie skleja się z rodzajnikiem: *sotto la finestra*." },
+    { "id": "appartamento.e11", "type": "translate", "pl": "Idę do kuchni.", "answers": ["Vado in cucina."], "needs": ["appartamento.cucina"], "why": "*In* przy pomieszczeniach znaczy i „w”, i „do”." },
+    { "id": "appartamento.e12", "type": "translate", "pl": "Klucz jest na stole.", "answers": ["La chiave è sul tavolo.", "La chiave è sopra il tavolo.", "La chiave sta sul tavolo."], "needs": ["appartamento.chiave"], "why": "*Tavolo* ma rodzajnik *il*, więc *su + il* daje *sul*." }
+  ],
+  "phrases": [
+    { "id": "appartamento.f01", "it": ["Abito al terzo piano.", "Vivo al terzo piano."], "pl": "Mieszkam na trzecim piętrze.", "pron": "A-bi-to al TER-co PJA-no" },
+    { "id": "appartamento.f02", "it": ["Dove sono le chiavi?"], "pl": "Gdzie są klucze?", "pron": "DO-we SO-no le KJA-wi" },
+    { "id": "appartamento.f03", "it": ["Il latte è nel frigo.", "Il latte è in frigo."], "pl": "Mleko jest w lodówce.", "pron": "il LAT-te e nel FRI-go" },
+    { "id": "appartamento.f04", "it": ["Nella mia camera c'è un letto grande."], "pl": "W moim pokoju jest duże łóżko.", "pron": "NEL-la MI-a KA-me-ra cze un LET-to GRAN-de" },
+    { "id": "appartamento.f05", "it": ["L'appartamento ha due camere e un bagno."], "pl": "Mieszkanie ma dwa pokoje i łazienkę.", "pron": "lap-par-ta-MEN-to a DU-e KA-me-re e un BA-nio" },
+    { "id": "appartamento.f06", "it": ["Dalla finestra vedo la piazza."], "pl": "Z okna widzę plac.", "pron": "DAL-la fi-NES-tra WE-do la PJAC-ca" }
+  ],
+  "dialogue": {
+    "id": "appartamento.d01", "title": "Gdzie są klucze?", "scene": "Wychodzicie z domu, ale Giulia nie może znaleźć kluczy.",
+    "lines": [
+      { "who": "Giulia", "it": "Dove sono le chiavi? Sul tavolo non ci sono!", "pl": "Gdzie są klucze? Na stole ich nie ma!" },
+      { "who": "Ty", "ty": true, "it": "Forse sono nella tua borsa.", "pl": "Może są w twojej torebce." },
+      { "who": "Giulia", "it": "No, nella borsa c'è solo il telefono.", "pl": "Nie, w torebce jest tylko telefon." },
+      { "who": "Ty", "ty": true, "it": "E in camera, sotto il letto?", "pl": "A w sypialni, pod łóżkiem?" },
+      { "who": "Giulia", "it": "No. E sul divano c'è solo il gatto.", "pl": "Nie. A na kanapie jest tylko kot." },
+      { "who": "Ty", "ty": true, "it": "Un momento, vado in cucina.", "pl": "Chwileczkę, idę do kuchni." },
+      { "who": "Giulia", "it": "Allora?", "pl": "No i co?" },
+      { "who": "Ty", "ty": true, "it": "Le chiavi sono nel frigo, vicino al latte!", "pl": "Klucze są w lodówce, obok mleka!" }
+    ]
+  }
+}

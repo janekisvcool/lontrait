@@ -22,15 +22,17 @@ Późniejsze zmiany publikują się same po kliknięciu **Push origin** w GitHub
 
 Na Chromebooku: otwórz adres w Chrome i kliknij ikonę instalacji w pasku adresu.
 
-## 3. Włoski głos
-Jeśli aplikacja pokaże „Brak włoskiego głosu”: **Ustawienia → Dostępność → Treść mówiona** (lub „Czytaj i mów”) **→ Głosy → Włoski**. Pobierz głos, najlepiej w wersji ulepszonej, i otwórz aplikację ponownie.
+## 3. Lektor i wymowa
+- Lektorzy są częścią aplikacji, niczego nie trzeba pobierać w ustawieniach telefonu. Nagrania bieżącej i następnej lekcji zapisują się same, gdy ekran „Dziś” jest otwarty z internetem.
+- **Nagraj się i sprawdź wymowę** pokazuje wynik, zaznacza niewyraźne miejsca i podpowiada, co poprawić. Przy pierwszym użyciu aplikacja pobiera ok. 11 MB.
+- Ocena powstaje w telefonie; nagranie nie jest nigdzie wysyłane. To wskazówka, a nie wyrok: najlepiej ocenia pojedyncze głoski, a nie ocenia melodii zdania ani akcentu w słowie.
 
 ## 4. Kopia zapasowa
 **Postępy → Zapisz kopię**, mniej więcej raz w tygodniu, np. do aplikacji Pliki. Na innym urządzeniu: **Postępy → Wczytaj kopię**. Import zastępuje postępy na tym urządzeniu. Ta wersja powstała od nowa, więc nie wczytuje kopii z wcześniejszej Lontry.
 
 ## 5. Co sprawdzić na iPadzie i iPhonie
-- Czy słychać włoski głos, w tempie normalnym i wolnym.
-- Mówienie → Powtórz → Nagraj się → Odsłuchaj siebie (zezwól na mikrofon).
+- Czy słychać lektora, w tempie normalnym i wolniejszym.
+- Mówienie → Powtórz → Nagraj się i sprawdź wymowę (zezwól na mikrofon). Potem „Ty” i „Lektor”.
 - Tryb samolotowy: czy aplikacja otwiera się i działa.
 - Cała sesja: czy trwa mniej więcej 15 minut.
 - Zapisz kopię i wczytaj ją ponownie.

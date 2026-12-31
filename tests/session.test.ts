@@ -11,8 +11,8 @@ import type { Verdict } from '../src/lib/check'
 const T0 = new Date(2026, 2, 20, 18, 0).getTime() // obejmuje zmianę czasu 29 marca
 const evening = (day: number) => startOfDay(T0, day) + 18 * 3600_000
 
-function play(st: AppState, now: number, answer: (i: number) => Verdict, voice = true) {
-  let s: AppState = { ...st, session: newSession(st, lessons, now, voice) }
+function play(st: AppState, now: number, answer: (i: number) => Verdict) {
+  let s: AppState = { ...st, session: newSession(st, lessons, now) }
   const planned = s.session!.steps
   let i = 0
   while (s.session!.index < s.session!.steps.length) { s = advance(s, answer(i), now); if (++i > 300) throw new Error('sesja bez końca') }
@@ -21,7 +21,7 @@ function play(st: AppState, now: number, answer: (i: number) => Verdict, voice =
 
 describe('sesja', () => {
   it('pierwszego dnia ma trzy równe filary', () => {
-    const steps = buildSession(emptyState(), lessons, T0, true)
+    const steps = buildSession(emptyState(), lessons, T0)
     for (const p of ['v', 'g', 's'] as const) {
       const sec = secondsOf(steps.filter((s) => pillarOf(s) === p))
       expect(sec, p).toBeGreaterThanOrEqual(240)
@@ -29,19 +29,21 @@ describe('sesja', () => {
     }
   })
 
-  it.each([['z głosem', true], ['bez głosu', false]])('%s: cały kurs da się przejść, a sesje trwają około 15 minut', (_, voice) => {
+  it('cały kurs da się przejść, a sesje trwają około 15 minut', () => {
     let st = emptyState(), day = 0
     while (currentLesson(st, lessons)) {
-      const r = play(st, evening(day), () => 'ok', voice as boolean)
+      const r = play(st, evening(day), () => 'ok')
       const min = secondsOf(r.planned) / 60
       expect(min, `dzień ${day}`).toBeGreaterThan(11)
       expect(min, `dzień ${day}`).toBeLessThan(18)
       st = r.state
-      if (++day > 80) throw new Error('kurs się nie kończy')
+      if (++day > 400) throw new Error('kurs się nie kończy')
     }
-    expect(day).toBeGreaterThan(20)
+    expect(day).toBeGreaterThan(120)
+    expect(lessons.every((l) => !l.reading || st.texts[l.id])).toBe(true)
+    console.log('dni nauki do końca kursu:', day)
     // Po kursie zostają powtórki.
-    expect(buildSession(st, lessons, evening(day + 5), true).length).toBeGreaterThan(5)
+    expect(buildSession(st, lessons, evening(day + 5)).length).toBeGreaterThan(5)
   })
 
   it('przy co czwartym błędzie i dniach przerwy też działa', () => {
@@ -61,7 +63,7 @@ describe('sesja', () => {
   })
 
   it('nie wprowadza zdań ze słowami, których jeszcze nie było', () => {
-    const steps = buildSession(emptyState(), lessons, T0, true)
+    const steps = buildSession(emptyState(), lessons, T0)
     const fresh = new Set(steps.filter((s) => s.kind === 'newWord').map((s) => s.id))
     for (const s of steps) if (s.kind === 'exercise') {
       const e = lessons[0]!.exercises.find((x) => x.id === s.id)!

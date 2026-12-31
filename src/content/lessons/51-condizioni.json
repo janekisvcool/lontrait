@@ -1,0 +1,90 @@
+{
+  "id": "condizioni", "order": 51, "level": "B2",
+  "title": "Warunki i zastrzeżenia", "titleIt": "Sì, purché…",
+  "goal": "Zgodzisz się na coś pod warunkiem, zgłosisz zastrzeżenie i dogadasz się w sprawie wynajmu.",
+  "words": [
+    { "id": "condizioni.purche", "it": ["purché", "a patto che", "a condizione che", "sempre che"], "pl": "pod warunkiem że, o ile", "pron": "pur-KE", "ex": { "it": "Vengo, purché ci sia anche tu.", "pl": "Przyjdę, pod warunkiem że ty też będziesz." }, "note": "Zawsze z congiuntivo." },
+    { "id": "condizioni.benche", "it": ["benché", "sebbene", "nonostante", "malgrado"], "pl": "chociaż, mimo że (z congiuntivo)", "pron": "ben-KE", "ex": { "it": "Benché costi molto, lo prendo.", "pl": "Chociaż dużo kosztuje, biorę to." }, "note": "*Anche se* znaczy to samo, ale łączy się ze zwykłym trybem: *anche se costa molto*." },
+    { "id": "condizioni.amenoche", "it": ["a meno che non", "a meno che", "salvo che"], "pl": "chyba że", "pron": "a ME-no ke non", "ex": { "it": "Partiamo domani, a meno che non nevichi.", "pl": "Jedziemy jutro, chyba że będzie padał śnieg." }, "note": "To *non* niczego tu nie zaprzecza." },
+    { "id": "condizioni.primache", "it": ["prima che"], "pl": "zanim (ktoś inny coś zrobi)", "pron": "PRI-ma ke", "ex": { "it": "Torniamo a casa prima che faccia buio.", "pl": "Wracajmy do domu, zanim zrobi się ciemno." }, "note": "Gdy osoba jest ta sama: *prima di* + bezokolicznik." },
+    { "id": "condizioni.affinche", "it": ["affinché"], "pl": "po to, żeby; ażeby (spójnik oficjalny)", "pron": "af-fin-KE", "ex": { "it": "Lo ripeto affinché sia chiaro a tutti.", "pl": "Powtarzam to, żeby było jasne dla wszystkich." }, "note": "W mowie częściej *perché* + congiuntivo." },
+    { "id": "condizioni.senzache", "it": ["senza che"], "pl": "bez tego, żeby (ktoś inny coś zrobił)", "pron": "SEN-ca ke", "ex": { "it": "Ha pagato lui, senza che glielo chiedessi.", "pl": "To on zapłacił, choć go o to nie prosiłem." } },
+    { "id": "condizioni.clausola", "it": ["la clausola"], "g": "f", "pl": "klauzula, punkt umowy", "pron": "la KLAU-zo-la", "ex": { "it": "C'è una clausola che non mi convince.", "pl": "Jest pewna klauzula, która mnie nie przekonuje." } },
+    { "id": "condizioni.bolletta", "it": ["la bolletta"], "g": "f", "pl": "rachunek (za prąd, gaz, wodę)", "pron": "la bol-LET-ta", "ex": { "it": "La bolletta del gas è arrivata ieri.", "pl": "Rachunek za gaz przyszedł wczoraj." }, "note": "Rachunek w restauracji to *il conto*." },
+    { "id": "condizioni.disdire", "it": ["disdire"], "pl": "odwołać (rezerwację); wypowiedzieć (umowę)", "pron": "diz-DI-re", "ex": { "it": "Può disdire gratis fino a venerdì.", "pl": "Może pan odwołać rezerwację bezpłatnie do piątku." }, "note": "Odmienia się jak *dire*: *disdico*, *disdetto*." },
+    { "id": "condizioni.firmare", "it": ["firmare"], "pl": "podpisać", "pron": "fir-MA-re", "ex": { "it": "Leggi tutto prima di firmare.", "pl": "Przeczytaj wszystko, zanim podpiszesz." }, "note": "Podpis to *la firma*. Firma (przedsiębiorstwo) to *l'azienda* albo *la ditta*." },
+    { "id": "condizioni.cauzione", "it": ["la cauzione", "il deposito cauzionale"], "g": "f", "pl": "kaucja", "pron": "la kau-CJO-ne", "ex": { "it": "La cauzione è di due mesi d'affitto.", "pl": "Kaucja wynosi dwumiesięczny czynsz." } },
+    { "id": "condizioni.inquilino", "it": ["l'inquilino", "l'affittuario", "il locatario"], "g": "m", "pl": "najemca, lokator", "pron": "lin-kui-LI-no", "ex": { "it": "L'inquilino precedente aveva un cane.", "pl": "Poprzedni lokator miał psa." } },
+    { "id": "condizioni.proprietario", "it": ["il proprietario", "il padrone di casa"], "g": "m", "pl": "właściciel (mieszkania)", "pron": "il pro-prje-TA-rjo", "ex": { "it": "Il proprietario abita al piano di sopra.", "pl": "Właściciel mieszka piętro wyżej." } },
+    { "id": "condizioni.scadere", "it": ["scadere"], "pl": "tracić ważność, wygasać", "pron": "ska-DE-re", "ex": { "it": "Il contratto scade a giugno.", "pl": "Umowa wygasa w czerwcu." }, "note": "*Il latte è scaduto*: mleko jest przeterminowane." },
+    { "id": "condizioni.inanticipo", "it": ["in anticipo"], "pl": "z wyprzedzeniem, przed czasem", "pron": "in an-TI-czi-po", "ex": { "it": "Bisogna pagare l'affitto in anticipo.", "pl": "Czynsz trzeba płacić z góry." }, "note": "*Arrivare in anticipo* to przyjść przed czasem. Przeciwieństwo: *in ritardo*." },
+    { "id": "condizioni.tenereconto", "it": ["tenere conto di", "tenere conto", "tener conto di", "prendere in considerazione"], "pl": "brać (coś) pod uwagę", "pron": "te-NE-re KON-to di", "ex": { "it": "Bisogna tenere conto delle spese.", "pl": "Trzeba wziąć pod uwagę koszty." } }
+  ],
+  "grammar": {
+    "title": "Spójniki, po których stoi congiuntivo",
+    "points": [
+      { "text": "Niektóre spójniki zawsze wymagają congiuntivo. Nie musisz się zastanawiać, czy coś jest pewne, czy nie: decyduje samo słowo.", "table": [["purché, a patto che", "pod warunkiem że"], ["benché, sebbene, nonostante", "chociaż"], ["a meno che (non)", "chyba że"], ["prima che", "zanim"], ["affinché, perché", "żeby"], ["senza che", "bez tego, żeby"]] },
+      { "text": "Czas zależy od głównego czasownika. Gdy jest w teraźniejszym lub przyszłym, użyj congiuntivo presente. Gdy jest w przeszłym, użyj imperfetto.", "examples": [{ "it": "Esco prima che torni Lia.", "pl": "Wychodzę, zanim wróci Lia." }, { "it": "Sono uscito prima che tornasse Lia.", "pl": "Wyszedłem, zanim wróciła Lia." }] },
+      { "text": "*Anche se* to wyjątek w tej grupie: o faktach mówi zwykłym trybem oznajmującym. Porównaj oba zdania, znaczą to samo.", "examples": [{ "it": "Anche se è tardi, lavoro ancora.", "pl": "Chociaż jest późno, jeszcze pracuję." }, { "it": "Benché sia tardi, lavoro ancora.", "pl": "Chociaż jest późno, jeszcze pracuję." }] },
+      { "text": "Gdy w obu częściach zdania jest ta sama osoba, *che* znika i zostaje bezokolicznik. Po polsku nie ma tej różnicy, więc łatwo o błąd.", "table": [["Mangio prima di uscire.", "Jem, zanim wyjdę. (ja i ja)"], ["Mangio prima che tu esca.", "Jem, zanim wyjdziesz. (ja i ty)"], ["Esco senza salutare.", "Wychodzę bez pożegnania."], ["Esco senza che mi vedano.", "Wychodzę tak, że mnie nie widzą."]] },
+      { "text": "*Perché* ma dwa znaczenia. Z trybem oznajmującym to „bo”, a z congiuntivo to „żeby”.", "examples": [{ "it": "Te lo dico perché è vero.", "pl": "Mówię ci to, bo to prawda." }, { "it": "Te lo dico perché tu stia attento.", "pl": "Mówię ci to, żebyś uważał." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "condizioni.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Ti presto la macchina, purché tu ___ attento.", "pl": "Pożyczę ci samochód, pod warunkiem że będziesz uważał.", "options": ["stia", "stai", "starai"], "answer": 0, "why": "Po *purché* zawsze stoi congiuntivo, nawet gdy po polsku jest czas przyszły." },
+    { "id": "condizioni.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Anche se ___ tardi, ti accompagno a casa.", "pl": "Chociaż jest późno, odprowadzę cię do domu.", "options": ["sia", "è", "sarebbe"], "answer": 1, "why": "*Anche se* przy faktach łączy się z trybem oznajmującym, inaczej niż *benché*." },
+    { "id": "condizioni.e03", "type": "gap", "it": "Torniamo a casa prima che ___ a piovere.", "pl": "Wracajmy do domu, zanim zacznie padać.", "hint": "cominciare", "answers": ["cominci"], "why": "*Prima che* wymaga congiuntivo, a czasowniki na *-are* mają w nim końcówkę *-i*." },
+    { "id": "condizioni.e04", "type": "gap", "it": "Te lo spiego di nuovo affinché tu ___ tutto.", "pl": "Wyjaśnię ci to jeszcze raz, żebyś wszystko zrozumiał.", "hint": "capire", "answers": ["capisca"], "why": "Spójnik celu *affinché* wymaga congiuntivo, a *capire* zachowuje w nim wstawkę *-isc-*." },
+    { "id": "condizioni.e05", "type": "listen", "it": "Vengo anch'io, a meno che non debba lavorare.", "options": ["Też przyjdę, mimo że muszę pracować.", "Nie przyjdę, bo muszę pracować.", "Też przyjdę, chyba że będę musiał pracować."], "answer": 2, "why": "*A meno che non* znaczy „chyba że”, a *non* niczego tu nie zaprzecza." },
+    { "id": "condizioni.e06", "type": "gap", "it": "Benché ___ molto stanco, ha finito il lavoro.", "pl": "Chociaż był bardzo zmęczony, skończył pracę.", "hint": "essere", "answers": ["fosse"], "why": "Główny czasownik jest w czasie przeszłym, więc po *benché* stoi congiuntivo imperfetto." },
+    { "id": "condizioni.e07", "type": "choice", "q": "Które zdanie znaczy: „Zanim wyszedłem, zamknąłem okna”?", "options": ["Prima che sono uscito, ho chiuso le finestre.", "Prima che uscirei, ho chiuso le finestre.", "Prima di uscire, ho chiuso le finestre."], "answer": 2, "why": "Obie czynności wykonuję ja, a przy tej samej osobie używa się *prima di* + bezokolicznik." },
+    { "id": "condizioni.e08", "type": "gap", "it": "Il proprietario era d'accordo, ___ pagassimo subito la cauzione.", "pl": "Właściciel się zgadzał, pod warunkiem że od razu zapłacimy kaucję.", "answers": ["purché", "a patto che", "a condizione che", "sempre che"], "needs": ["condizioni.purche"], "why": "Forma *pagassimo* to congiuntivo, więc potrzebny jest spójnik warunku, który go wymaga, a nie *se*." },
+    { "id": "condizioni.e09", "type": "order", "pl": "Wyszedł tak, że nikt tego nie zauważył.", "words": ["È", "uscito", "senza", "che", "nessuno", "se", "ne", "accorgesse"], "answers": ["È uscito senza che nessuno se ne accorgesse", "Senza che nessuno se ne accorgesse è uscito"], "why": "Po *senza che* stoi congiuntivo, a *nessuno* nie potrzebuje tu dodatkowego *non*." },
+    { "id": "condizioni.e10", "type": "rewrite", "q": "Powiedz to samo, używając *benché*.", "it": "Anche se piove, esco.", "pl": "Chociaż pada, wychodzę.", "answers": ["Benché piova, esco.", "Esco, benché piova."], "why": "Zmiana spójnika pociąga za sobą zmianę trybu: *piove* staje się *piova*." },
+    { "id": "condizioni.e11", "type": "rewrite", "q": "Połącz zdania w jedno, używając *purché*.", "it": "Puoi restare, ma devi fare silenzio.", "pl": "Możesz zostać, ale musisz być cicho.", "answers": ["Puoi restare, purché tu faccia silenzio.", "Puoi restare, purché faccia silenzio.", "Purché tu faccia silenzio, puoi restare."], "needs": ["condizioni.purche"], "why": "*Purché* samo wyraża wymaganie, więc *devi* znika. Zaimek *tu* warto dodać, bo *faccia* pasuje też do *io*, *lui* i *lei*." },
+    { "id": "condizioni.e12", "type": "translate", "pl": "Zadzwoń do mnie, zanim podpiszesz.", "answers": ["Chiamami prima di firmare.", "Telefonami prima di firmare.", "Prima di firmare chiamami.", "Prima di firmare telefonami."], "needs": ["condizioni.firmare"], "why": "Dzwoni i podpisuje ta sama osoba, więc zamiast *prima che* używasz *prima di* z bezokolicznikiem." }
+  ],
+  "phrases": [
+    { "id": "condizioni.f01", "it": ["Va bene, purché sia chiaro per tutti."], "pl": "Dobrze, pod warunkiem że to jest jasne dla wszystkich.", "pron": "wa BE-ne, pur-KE SI-a KJA-ro per TUT-ti" },
+    { "id": "condizioni.f02", "it": ["Ci vediamo alle otto, a meno che tu non sia stanco."], "pl": "Widzimy się o ósmej, chyba że będziesz zmęczony.", "pron": "czi we-DJA-mo AL-le OT-to, a ME-no ke tu non SI-a STAN-ko" },
+    { "id": "condizioni.f03", "it": ["Prima che me ne dimentichi, ecco le chiavi."], "pl": "Zanim zapomnę, oto klucze.", "pron": "PRI-ma ke me ne di-MEN-ti-ki, EK-ko le KJA-wi" },
+    { "id": "condizioni.f04", "it": ["Vorrei leggere bene il contratto prima di firmare."], "pl": "Chciałbym dokładnie przeczytać umowę, zanim podpiszę.", "pron": "wor-REJ LED-dże-re BE-ne il kon-TRAT-to PRI-ma di fir-MA-re" },
+    { "id": "condizioni.f05", "it": ["Le spese sono comprese nel prezzo?"], "pl": "Czy opłaty są wliczone w cenę?", "pron": "le SPE-ze SO-no kom-PRE-ze nel PREC-co" },
+    { "id": "condizioni.f06", "it": ["Se disdico, posso avere un rimborso?"], "pl": "Jeśli odwołam rezerwację, mogę dostać zwrot pieniędzy?", "pron": "se diz-DI-ko, POS-so a-WE-re un rim-BOR-so" }
+  ],
+  "reading": {
+    "id": "condizioni.r01", "title": "Affittasi stanza, a certe condizioni",
+    "parts": [
+      { "it": "Quando cercavo casa a Trieste, ho risposto a un annuncio scritto a mano: «Affitto stanza luminosa a persona seria, a condizione che ami i gatti».", "pl": "Kiedy szukałem mieszkania w Trieście, odpowiedziałem na odręczne ogłoszenie: „Wynajmę jasny pokój poważnej osobie, pod warunkiem że kocha koty”." },
+      { "it": "La proprietaria, la signora Nives, mi ha fatto accomodare in cucina e, prima che potessi aprire bocca, mi ha dato un foglio con dodici clausole.", "pl": "Właścicielka, pani Nives, posadziła mnie w kuchni i zanim zdążyłem otworzyć usta, dała mi kartkę z dwunastoma punktami." },
+      { "it": "Potevo suonare la chitarra, purché non fosse domenica. Potevo invitare amici, a patto che si togliessero le scarpe.", "pl": "Mogłem grać na gitarze, byle nie w niedzielę. Mogłem zapraszać znajomych, pod warunkiem że zdejmą buty." },
+      { "it": "Il riscaldamento si accendeva il primo novembre, a meno che non nevicasse prima.", "pl": "Ogrzewanie włączało się pierwszego listopada, chyba że wcześniej spadłby śnieg." },
+      { "it": "L'ultima clausola diceva: «L'inquilino può disdire in qualsiasi momento, purché lo dica guardandomi negli occhi».", "pl": "Ostatni punkt brzmiał: „Najemca może wypowiedzieć umowę w dowolnej chwili, pod warunkiem że powie mi to, patrząc mi w oczy”." },
+      { "it": "Benché mi sembrasse tutto un po' strano, ho firmato. La stanza era davvero luminosa e la cauzione era bassa.", "pl": "Chociaż wszystko to wydawało mi się trochę dziwne, podpisałem. Pokój naprawdę był jasny, a kaucja niska." },
+      { "it": "Dovevo restare sei mesi. Sono rimasto quattro anni.", "pl": "Miałem zostać sześć miesięcy. Zostałem cztery lata." },
+      { "it": "Ogni volta che trovavo un appartamento tutto per me, rimandavo la decisione: c'era il gatto malato, poi il Natale, poi il compleanno della signora.", "pl": "Za każdym razem, gdy znajdowałem mieszkanie tylko dla siebie, odkładałem decyzję: a to kot chorował, a to Boże Narodzenie, a to urodziny pani Nives." },
+      { "it": "Alla fine ho dovuto trasferirmi per lavoro. Mi sono seduto in cucina e ho rispettato la dodicesima clausola.", "pl": "W końcu musiałem się przeprowadzić z powodu pracy. Usiadłem w kuchni i dotrzymałem dwunastego punktu." },
+      { "it": "Solo allora ho capito perché l'aveva scritta.", "pl": "Dopiero wtedy zrozumiałem, dlaczego go napisała." }
+    ],
+    "questions": [
+      { "id": "condizioni.q01", "q": "Quando era permesso suonare la chitarra?", "options": ["Solo la domenica.", "Tutti i giorni tranne la domenica.", "Solo quando c'erano ospiti."], "answer": 1, "why": "*Purché non fosse domenica*: wolno było zawsze, byle nie w niedzielę." },
+      { "id": "condizioni.q02", "q": "Perché il narratore ha accettato la stanza?", "options": ["Perché era luminosa e la cauzione non era alta.", "Perché conosceva già la signora.", "Perché poteva restare solo sei mesi."], "answer": 0, "why": "Zasady wydały mu się dziwne, ale *la stanza era davvero luminosa e la cauzione era bassa*." },
+      { "id": "condizioni.q03", "q": "Che cosa capisce il narratore alla fine?", "options": ["Che la signora voleva controllare i pagamenti.", "Che la clausola non era valida.", "Che è difficile dire addio a qualcuno a cui si vuole bene."], "answer": 2, "why": "Przez cztery lata odkładał decyzję. Patrząc pani Nives w oczy, zrozumiał, że trudno odejść od kogoś bliskiego." }
+    ]
+  },
+  "dialogue": {
+    "id": "condizioni.d01", "title": "Wynajem mieszkania", "scene": "Oglądasz mieszkanie. Pan Moretti, właściciel, ma kilka warunków.",
+    "lines": [
+      { "who": "Sig. Moretti", "it": "Allora, che ne pensa? L'appartamento Le piace?", "pl": "No i co pan myśli? Podoba się panu mieszkanie?" },
+      { "who": "Ty", "ty": true, "it": "Molto, benché sia un po' più caro di quanto pensassi.", "pl": "Bardzo, chociaż jest trochę droższe, niż myślałem." },
+      { "who": "Sig. Moretti", "it": "Le spese però sono comprese, a meno che non consumi troppo gas.", "pl": "Ale opłaty są wliczone, chyba że będzie pan zużywał za dużo gazu." },
+      { "who": "Ty", "ty": true, "it": "Capisco. E gli animali? Ho un cane piccolo e tranquillo.", "pl": "Rozumiem. A zwierzęta? Mam małego, spokojnego psa." },
+      { "who": "Sig. Moretti", "it": "Va bene, purché non abbai di notte. I vicini sono anziani.", "pl": "Zgoda, byle nie szczekał w nocy. Sąsiedzi są starsi." },
+      { "who": "Ty", "ty": true, "it": "Non abbaia mai. Con quanto anticipo devo avvisare se voglio andarmene?", "pl": "Nigdy nie szczeka. Z jakim wyprzedzeniem mam uprzedzić, jeśli będę chciał się wyprowadzić?" },
+      { "who": "Sig. Moretti", "it": "Sei mesi. È scritto qui, nella terza clausola.", "pl": "Sześć miesięcy. Jest to napisane tutaj, w trzecim punkcie." },
+      { "who": "Ty", "ty": true, "it": "Posso portare il contratto a casa prima di firmare?", "pl": "Czy mogę zabrać umowę do domu, zanim podpiszę?" },
+      { "who": "Sig. Moretti", "it": "Certo, a patto che mi risponda entro venerdì. C'è un'altra persona interessata.", "pl": "Oczywiście, pod warunkiem że odpowie mi pan do piątku. Jest jeszcze jedna zainteresowana osoba." },
+      { "who": "Ty", "ty": true, "it": "D'accordo. Le telefono giovedì, prima che chiuda l'ufficio.", "pl": "Dobrze. Zadzwonię w czwartek, zanim zamknie pan biuro." }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "tecnologia", "order": 48, "level": "B2",
+  "title": "Technologia", "titleIt": "Sempre connessi",
+  "goal": "Opowiesz o tym, jak korzystasz z technologii, i połączysz dwie czynności w jedno zgrabne zdanie.",
+  "words": [
+    { "id": "tecnologia.dispositivo", "it": ["il dispositivo", "l'apparecchio"], "g": "m", "pl": "urządzenie (elektroniczne, np. telefon)", "pron": "il di-spo-zi-TI-wo", "ex": { "it": "Il dispositivo non è collegato a Internet.", "pl": "Urządzenie nie jest połączone z internetem." } },
+    { "id": "tecnologia.schermo", "it": ["lo schermo"], "g": "m", "pl": "ekran", "pron": "lo SKER-mo", "ex": { "it": "Lo schermo del telefono si è rotto.", "pl": "Ekran telefonu się stłukł." } },
+    { "id": "tecnologia.aggiornamento", "it": ["l'aggiornamento"], "g": "m", "pl": "aktualizacja", "pron": "lad-dżor-na-MEN-to", "ex": { "it": "L'aggiornamento dura dieci minuti.", "pl": "Aktualizacja trwa dziesięć minut." } },
+    { "id": "tecnologia.scaricare", "it": ["scaricare"], "pl": "pobrać, ściągnąć (plik, aplikację)", "pron": "ska-ri-KA-re", "ex": { "it": "Ho scaricato l'app ieri sera.", "pl": "Ściągnąłem aplikację wczoraj wieczorem." }, "note": "*Il telefono è scarico* znaczy „telefon jest rozładowany”." },
+    { "id": "tecnologia.portatile", "it": ["il portatile", "il computer portatile", "il laptop"], "g": "m", "pl": "laptop", "pron": "il por-TA-ti-le", "ex": { "it": "Lavoro sul portatile anche in treno.", "pl": "Pracuję na laptopie nawet w pociągu." } },
+    { "id": "tecnologia.notifica", "it": ["la notifica"], "g": "f", "pl": "powiadomienie (w telefonie)", "pron": "la no-TI-fi-ka", "ex": { "it": "Ho disattivato tutte le notifiche.", "pl": "Wyłączyłem wszystkie powiadomienia." } },
+    { "id": "tecnologia.salvare", "it": ["salvare"], "pl": "zapisać (plik, żeby nie zniknął)", "pron": "sal-WA-re", "ex": { "it": "Ricordati di salvare il file.", "pl": "Pamiętaj, żeby zapisać plik." }, "note": "Dosłownie „ocalić, uratować”. *Scrivere* to „napisać”." },
+    { "id": "tecnologia.allegare", "it": ["allegare"], "pl": "załączyć (do maila)", "pron": "al-le-GA-re", "ex": { "it": "Ho dimenticato di allegare la foto.", "pl": "Zapomniałem załączyć zdjęcie." } },
+    { "id": "tecnologia.datipersonali", "it": ["i dati personali"], "g": "m", "plural": true, "pl": "dane osobowe", "pron": "i DA-ti per-so-NA-li", "ex": { "it": "Non dare a nessuno i tuoi dati personali.", "pl": "Nikomu nie podawaj swoich danych osobowych." } },
+    { "id": "tecnologia.connettersi", "it": ["connettersi", "collegarsi"], "pl": "połączyć się (z siecią)", "pron": "kon-NET-ter-si", "ex": { "it": "Non riesco a connettermi al wi-fi.", "pl": "Nie mogę się połączyć z wi-fi." }, "note": "Imiesłów: *connesso*." },
+    { "id": "tecnologia.ia", "it": ["l'intelligenza artificiale"], "g": "f", "pl": "sztuczna inteligencja", "pron": "lin-tel-li-DŻEN-ca ar-ti-fi-CZA-le", "ex": { "it": "L'intelligenza artificiale cambia il nostro modo di lavorare.", "pl": "Sztuczna inteligencja zmienia nasz sposób pracy." } },
+    { "id": "tecnologia.caricabatterie", "it": ["il caricabatterie", "il caricabatteria", "il caricatore"], "g": "m", "pl": "ładowarka", "pron": "il ka-ri-ka-bat-te-RI-e", "ex": { "it": "Mi presti il caricabatterie?", "pl": "Pożyczysz mi ładowarkę?" }, "note": "W liczbie mnogiej bez zmian: *i caricabatterie*." },
+    { "id": "tecnologia.temporeale", "it": ["in tempo reale"], "pl": "w czasie rzeczywistym, na żywo", "pron": "in TEM-po re-A-le", "ex": { "it": "L'app mostra gli autobus in tempo reale.", "pl": "Aplikacja pokazuje autobusy w czasie rzeczywistym." } },
+    { "id": "tecnologia.fareameno", "it": ["fare a meno di", "fare a meno"], "pl": "obejść się bez (czegoś)", "pron": "FA-re a ME-no di", "ex": { "it": "Non posso più fare a meno del navigatore.", "pl": "Nie potrafię się już obejść bez nawigacji." } },
+    { "id": "tecnologia.dipendente", "it": ["essere dipendente da", "essere dipendente"], "pl": "być uzależnionym (od czegoś)", "pron": "ES-se-re di-pen-DEN-te da", "ex": { "it": "Mio cugino è dipendente dai videogiochi.", "pl": "Mój kuzyn jest uzależniony od gier wideo." } },
+    { "id": "tecnologia.eliminare", "it": ["eliminare", "cancellare"], "pl": "skasować, usunąć (plik, wiadomość)", "pron": "e-li-mi-NA-re", "ex": { "it": "Ho eliminato il messaggio per sbaglio.", "pl": "Skasowałem wiadomość przez pomyłkę." } }
+  ],
+  "grammar": {
+    "title": "Robiąc, zrobiwszy, choć robi: gerundio",
+    "points": [
+      { "text": "Znasz już *sto leggendo*. Samo *leggendo* działa jak polskie „czytając”: zastępuje całe zdanie. Tworzysz je tak samo.", "table": [["guardare: guardando", "oglądając"], ["leggere: leggendo", "czytając"], ["uscire: uscendo", "wychodząc"], ["fare: facendo", "robiąc"], ["dire: dicendo", "mówiąc"], ["bere: bevendo", "pijąc"]] },
+      { "text": "Włoskie gerundio ma szersze zastosowanie niż polskie „-ąc”. Znaczenie wynika z kontekstu.", "table": [["Tornando a casa, ho visto Lia.", "Wracając do domu… (kiedy?)"], ["Ho imparato guardando video.", "…oglądając filmiki (jak?)"], ["Essendo stanco, resto a casa.", "Ponieważ jestem zmęczony… (dlaczego?)"], ["Cercando bene, lo trovi.", "Jeśli dobrze poszukasz… (pod jakim warunkiem?)"]] },
+      { "text": "Czynność wcześniejszą wyraża *avendo* albo *essendo* + imiesłów. Często tłumaczysz to przez „ponieważ” albo „skoro już”.", "examples": [{ "it": "Avendo dimenticato la password, non posso entrare.", "pl": "Ponieważ zapomniałem hasła, nie mogę wejść." }, { "it": "Essendo arrivata tardi, Anna non ha trovato posto.", "pl": "Ponieważ Anna przyszła późno, nie znalazła miejsca." }] },
+      { "text": "*Pur* + gerundio znaczy „chociaż”. To wygodny sposób na zdanie, które inaczej zaczynałoby się od *anche se*.", "examples": [{ "it": "Pur sapendo la verità, non ha detto niente.", "pl": "Chociaż znał prawdę, nic nie powiedział." }] },
+      { "text": "Dwie zasady. Po pierwsze, obie czynności wykonuje ta sama osoba, jak w polskim. Gdy osoby są różne, użyj *che*. Po drugie, zaimki doczepiasz na końcu: *vedendolo*, *alzandomi*.", "examples": [{ "it": "Ho visto Marta uscendo dal bar.", "pl": "Wychodząc z baru, zobaczyłem Martę. (to ja wychodziłem)" }, { "it": "Ho visto Marta che usciva dal bar.", "pl": "Widziałem, jak Marta wychodziła z baru." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "tecnologia.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Ho imparato a usare il programma ___ un video.", "pl": "Nauczyłem się obsługi programu, oglądając film.", "options": ["guardare", "guardato", "guardando"], "answer": 2, "why": "Sposób („jak?”) wyraża samo gerundio, bez żadnego przyimka." },
+    { "id": "tecnologia.e02", "type": "choice", "q": "Co znaczy to zdanie?", "it": "Pur avendo un telefono nuovo, usa quello vecchio.", "optLang": "pl", "options": ["Chociaż ma nowy telefon, używa starego.", "Ponieważ ma nowy telefon, nie używa starego.", "Gdyby miał nowy telefon, nie używałby starego."], "answer": 0, "why": "*Pur* przed gerundio zawsze oznacza przeciwstawienie: „chociaż”." },
+    { "id": "tecnologia.e03", "type": "gap", "it": "Passa le serate ___ serie televisive.", "pl": "Spędza wieczory, oglądając seriale.", "hint": "guardare", "answers": ["guardando", "a guardare"], "why": "Czasowniki na *-are* mają gerundio na *-ando*. Po *passare* o czasie możliwe jest też *a* + bezokolicznik." },
+    { "id": "tecnologia.e04", "type": "gap", "it": "___ ogni giorno, tra un anno parlerai benissimo.", "pl": "Ćwicząc codziennie, za rok będziesz mówić świetnie.", "hint": "esercitarsi", "answers": ["Esercitandoti"], "why": "Zaimek zwrotny doczepiasz na końcu gerundio i dopasowujesz do osoby: przy *tu* to *-ti*." },
+    { "id": "tecnologia.e05", "type": "listen", "it": "Non avendo il caricabatterie, ho dovuto spegnere il telefono.", "options": ["Nie wyłączyłem telefonu, chociaż miałem ładowarkę.", "Musiałem wyłączyć telefon, bo nie miałem ładowarki.", "Gdybym miał ładowarkę, nie wyłączyłbym telefonu."], "answer": 1, "why": "*Non avendo* podaje tu przyczynę: „ponieważ nie miałem”." },
+    { "id": "tecnologia.e06", "type": "gap", "it": "Pur ___ che è tardi, continua a scrivere messaggi.", "pl": "Chociaż wie, że jest późno, dalej pisze wiadomości.", "hint": "sapere", "answers": ["sapendo"], "why": "Po *pur* stoi gerundio, a czasowniki na *-ere* mają końcówkę *-endo*." },
+    { "id": "tecnologia.e07", "type": "choice", "q": "Które zdanie znaczy: „Widziałem, jak Marta wychodziła z biura”?", "options": ["Ho visto Marta uscendo dall'ufficio.", "Ho visto Marta che usciva dall'ufficio.", "Uscendo dall'ufficio, ho visto Marta."], "answer": 1, "why": "Gerundio odnosi się do osoby, która wykonuje główną czynność, czyli do mnie; gdy wychodzi ktoś inny, potrzebne jest *che*." },
+    { "id": "tecnologia.e08", "type": "gap", "it": "___ il file per sbaglio, ho dovuto riscrivere tutto.", "pl": "Ponieważ skasowałem plik przez pomyłkę, musiałem napisać wszystko od nowa.", "hint": "cancellare (czynność wcześniejsza)", "answers": ["Avendo cancellato"], "why": "Najpierw plik zniknął, potem pisałem od nowa, więc wcześniejszą czynność wyraża *avendo* + imiesłów." },
+    { "id": "tecnologia.e09", "type": "order", "pl": "Ściągając tę aplikację, możesz płacić telefonem.", "words": ["Scaricando", "questa", "app", "puoi", "pagare", "con", "il", "telefono"], "answers": ["Scaricando questa app puoi pagare con il telefono", "Puoi pagare con il telefono scaricando questa app"], "why": "Gerundio zastępuje tu warunek: „jeśli ściągniesz”." },
+    { "id": "tecnologia.e10", "type": "rewrite", "q": "Skróć pierwszą część zdania za pomocą gerundio.", "it": "Siccome non avevo tempo, ho risposto con un messaggio.", "pl": "Ponieważ nie miałem czasu, odpowiedziałem wiadomością.", "answers": ["Non avendo tempo, ho risposto con un messaggio.", "Ho risposto con un messaggio, non avendo tempo."], "why": "Gerundio samo wyraża przyczynę, więc *siccome* znika, a *non* zostaje przed czasownikiem." },
+    { "id": "tecnologia.e11", "type": "rewrite", "q": "Powiedz to samo, używając *pur*.", "it": "Anche se è dipendente dal telefono, non lo ammette.", "pl": "Chociaż jest uzależniony od telefonu, nie przyznaje się do tego.", "answers": ["Pur essendo dipendente dal telefono, non lo ammette.", "Non lo ammette, pur essendo dipendente dal telefono."], "why": "*Anche se* + czasownik zamieniasz na *pur* + gerundio, a gerundio od *essere* to *essendo*." },
+    { "id": "tecnologia.e12", "type": "translate", "pl": "Czytając wiadomość (messaggio), zrozumiałem błąd (errore).", "answers": ["Leggendo il messaggio, ho capito l'errore.", "Ho capito l'errore leggendo il messaggio.", "Leggendo il messaggio, ho compreso l'errore."], "why": "Obie czynności wykonuje ta sama osoba, więc *leggendo* wystarcza za całe „kiedy czytałem”." }
+  ],
+  "phrases": [
+    { "id": "tecnologia.f01", "it": ["Scusa, ho il telefono scarico."], "pl": "Przepraszam, mam rozładowany telefon.", "pron": "SKU-za, o il te-LE-fo-no SKA-ri-ko" },
+    { "id": "tecnologia.f02", "it": ["Non riesco a connettermi al wi-fi.", "Non riesco a collegarmi al wi-fi."], "pl": "Nie mogę się połączyć z wi-fi.", "pron": "non RJE-sko a kon-NET-ter-mi al waj-FAJ" },
+    { "id": "tecnologia.f03", "it": ["Te lo mando subito in allegato."], "pl": "Zaraz ci to wyślę w załączniku.", "pron": "te lo MAN-do SU-bi-to in al-le-GA-to" },
+    { "id": "tecnologia.f04", "it": ["Si impara sbagliando."], "pl": "Człowiek uczy się na błędach.", "pron": "si im-PA-ra zba-LJAN-do" },
+    { "id": "tecnologia.f05", "it": ["Potrei fare a meno della televisione, ma non del telefono."], "pl": "Mógłbym się obejść bez telewizji, ale nie bez telefonu.", "pron": "po-TREJ FA-re a ME-no DEL-la te-le-wi-ZJO-ne, ma non del te-LE-fo-no" },
+    { "id": "tecnologia.f06", "it": ["Parlando con te, ho cambiato idea."], "pl": "Rozmawiając z tobą, zmieniłem zdanie.", "pron": "par-LAN-do kon te, o kam-BJA-to i-DE-a" }
+  ],
+  "reading": {
+    "id": "tecnologia.r01", "title": "Sette giorni senza schermo",
+    "parts": [
+      { "it": "Lunedì mattina ho chiuso il telefono in un cassetto e ho dato la chiave alla mia vicina.", "pl": "W poniedziałek rano zamknąłem telefon w szufladzie i oddałem klucz sąsiadce." },
+      { "it": "Leggendo un articolo sulle nuove dipendenze, avevo scoperto che guardavo lo schermo più di cento volte al giorno.", "pl": "Czytając artykuł o nowych uzależnieniach, odkryłem, że patrzę na ekran ponad sto razy dziennie." },
+      { "it": "Pur considerandomi una persona equilibrata, ho avuto paura.", "pl": "Chociaż uważam się za osobę zrównoważoną, przestraszyłem się." },
+      { "it": "Il primo giorno è stato ridicolo: aspettando l'autobus, continuavo a mettere la mano in tasca per controllare notifiche che non c'erano.", "pl": "Pierwszy dzień był komiczny: czekając na autobus, wciąż wkładałem rękę do kieszeni, żeby sprawdzić powiadomienia, których nie było." },
+      { "it": "Il secondo giorno, non avendo il navigatore, mi sono perso a due chilometri da casa.", "pl": "Drugiego dnia, nie mając nawigacji, zgubiłem się dwa kilometry od domu." },
+      { "it": "Chiedendo indicazioni, però, ho conosciuto un signore che ripara vecchie radio e che mi ha offerto un caffè.", "pl": "Pytając o drogę, poznałem jednak pewnego pana, który naprawia stare radia i który poczęstował mnie kawą." },
+      { "it": "Verso metà settimana ho cominciato a dormire meglio. A cena ascoltavo davvero mia moglie, invece di annuire guardando un video.", "pl": "Mniej więcej w połowie tygodnia zacząłem lepiej spać. Przy kolacji naprawdę słuchałem żony, zamiast kiwać głową, oglądając filmik." },
+      { "it": "Non voglio esagerare: senza telefono è difficile perfino pagare un parcheggio o prenotare una visita medica.", "pl": "Nie chcę przesadzać: bez telefonu trudno nawet zapłacić za parking albo umówić się do lekarza." },
+      { "it": "Domenica sera sono andato a riprendere la chiave. La vicina mi ha aperto la porta sorridendo.", "pl": "W niedzielę wieczorem poszedłem odebrać klucz. Sąsiadka otworzyła mi drzwi z uśmiechem." },
+      { "it": "«Peccato», ha detto, «mi ero abituata a sentirti bussare per chiedermi l'ora».", "pl": "„Szkoda”, powiedziała, „przyzwyczaiłam się, że pukasz, żeby zapytać mnie o godzinę”." },
+      { "it": "Ho riacceso il telefono: trecentododici messaggi. Neanche uno era urgente.", "pl": "Włączyłem telefon: trzysta dwanaście wiadomości. Ani jedna nie była pilna." }
+    ],
+    "questions": [
+      { "id": "tecnologia.q01", "q": "Perché il narratore ha chiuso il telefono in un cassetto?", "options": ["Perché il telefono era rotto.", "Perché si è reso conto di usarlo troppo.", "Perché gliel'ha chiesto sua moglie."], "answer": 1, "why": "Z artykułu dowiedział się, że patrzy na ekran *più di cento volte al giorno*, i przestraszył się." },
+      { "id": "tecnologia.q02", "q": "Che cosa è successo il secondo giorno?", "options": ["Si è perso e ha conosciuto una persona nuova.", "Ha riparato una vecchia radio.", "Ha perso la chiave del cassetto."], "answer": 0, "why": "Bez nawigacji się zgubił, a *chiedendo indicazioni* poznał pana od starych radioodbiorników." },
+      { "id": "tecnologia.q03", "q": "Che cosa fa capire l'ultima frase?", "options": ["Che i suoi amici si erano dimenticati di lui.", "Che avrebbe dovuto rispondere prima.", "Che essere sempre raggiungibili è meno necessario di quanto pensiamo."], "answer": 2, "why": "Wiadomości było ponad trzysta, ale żadna nie była pilna, więc tydzień ciszy nikomu nie zaszkodził." }
+    ]
+  },
+  "dialogue": {
+    "id": "tecnologia.d01", "title": "Zniknęła prezentacja", "scene": "W biurze. Za dziesięć minut zaczyna się zebranie, a koleżanka Giulia wpada w panikę.",
+    "lines": [
+      { "who": "Giulia", "it": "Non ci credo! Facendo l'aggiornamento ho perso la presentazione.", "pl": "Nie wierzę! Podczas aktualizacji straciłam prezentację." },
+      { "who": "Ty", "ty": true, "it": "Calma. L'avevi salvata da qualche altra parte?", "pl": "Spokojnie. Zapisałaś ją gdzieś jeszcze?" },
+      { "who": "Giulia", "it": "No. Pur sapendo che il portatile è vecchio, non faccio mai una copia.", "pl": "Nie. Chociaż wiem, że laptop jest stary, nigdy nie robię kopii." },
+      { "who": "Ty", "ty": true, "it": "Ieri però me l'hai mandata per e-mail, no?", "pl": "Ale wczoraj wysłałaś mi ją mailem, prawda?" },
+      { "who": "Giulia", "it": "È vero! Ma essendo di fretta, forse ho dimenticato di allegare il file.", "pl": "Racja! Ale spieszyłam się, więc może zapomniałam załączyć plik." },
+      { "who": "Ty", "ty": true, "it": "Aspetta, controllo. No, eccolo qui. Lo sto scaricando.", "pl": "Czekaj, sprawdzę. Nie, jest tutaj. Właśnie go ściągam." },
+      { "who": "Giulia", "it": "Mi hai salvato la vita. Come posso ringraziarti?", "pl": "Uratowałeś mi życie. Jak ci się odwdzięczę?" },
+      { "who": "Ty", "ty": true, "it": "Offrendomi il pranzo. E comprando un computer nuovo.", "pl": "Stawiając mi obiad. I kupując nowy komputer." },
+      { "who": "Giulia", "it": "Per il pranzo va bene, per il computer dovrai parlare con il capo.", "pl": "Obiad może być, a w sprawie komputera musisz pogadać z szefem." },
+      { "who": "Ty", "ty": true, "it": "Allora comincia tu la riunione, io arrivo tra un minuto.", "pl": "To zacznij zebranie, a ja będę za minutę." }
+    ]
+  }
+}

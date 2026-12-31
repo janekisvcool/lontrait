@@ -1,0 +1,89 @@
+{
+  "id": "ambiente", "order": 50, "level": "B2",
+  "title": "Środowisko", "titleIt": "Il pianeta dipende da noi",
+  "goal": "Porozmawiasz o środowisku i dobierzesz właściwy przyimek po czasowniku.",
+  "words": [
+    { "id": "ambiente.inquinamento", "it": ["l'inquinamento"], "g": "m", "pl": "zanieczyszczenie (środowiska)", "pron": "lin-kui-na-MEN-to", "ex": { "it": "L'inquinamento dell'aria è un problema serio.", "pl": "Zanieczyszczenie powietrza to poważny problem." }, "note": "Czasownik: *inquinare*, zanieczyszczać." },
+    { "id": "ambiente.rifiuti", "it": ["i rifiuti", "la spazzatura", "l'immondizia"], "g": "m", "plural": true, "pl": "odpady, śmieci", "pron": "i ri-FJU-ti", "ex": { "it": "Ogni famiglia produce troppi rifiuti.", "pl": "Każda rodzina produkuje zbyt dużo śmieci." }, "note": "*Un rifiuto* to także „odmowa”." },
+    { "id": "ambiente.differenziata", "it": ["la raccolta differenziata", "la differenziata"], "g": "f", "pl": "segregacja śmieci", "pron": "la rak-KOL-ta dif-fe-ren-CJA-ta", "ex": { "it": "Da noi la raccolta differenziata è obbligatoria.", "pl": "U nas segregacja śmieci jest obowiązkowa." } },
+    { "id": "ambiente.sprecare", "it": ["sprecare"], "pl": "marnować", "pron": "spre-KA-re", "ex": { "it": "Chiudi il rubinetto, non sprecare l'acqua!", "pl": "Zakręć kran, nie marnuj wody!" }, "note": "Marnotrawstwo to *lo spreco*." },
+    { "id": "ambiente.riscaldamento", "it": ["il riscaldamento globale", "il surriscaldamento globale"], "g": "m", "pl": "globalne ocieplenie", "pron": "il ri-skal-da-MEN-to glo-BA-le", "ex": { "it": "Il riscaldamento globale fa sciogliere i ghiacciai.", "pl": "Globalne ocieplenie topi lodowce." }, "note": "Samo *il riscaldamento* to ogrzewanie w domu." },
+    { "id": "ambiente.siccita", "it": ["la siccità"], "g": "f", "pl": "susza", "pron": "la sik-czi-TA", "ex": { "it": "Quest'estate la siccità ha rovinato il raccolto.", "pl": "Tego lata susza zniszczyła zbiory." } },
+    { "id": "ambiente.alluvione", "it": ["l'alluvione", "l'inondazione"], "g": "f", "pl": "powódź", "pron": "lal-lu-WJO-ne", "ex": { "it": "Dopo l'alluvione molte strade sono rimaste chiuse.", "pl": "Po powodzi wiele dróg pozostało zamkniętych." } },
+    { "id": "ambiente.ridurre", "it": ["ridurre", "diminuire", "limitare"], "pl": "zmniejszyć, ograniczyć", "pron": "ri-DUR-re", "ex": { "it": "Vogliamo ridurre il consumo di plastica.", "pl": "Chcemy ograniczyć zużycie plastiku." }, "note": "Odmienia się jak *tradurre*: *riduco, riduci*, imiesłów *ridotto*." },
+    { "id": "ambiente.contribuire", "it": ["contribuire a", "contribuire"], "pl": "przyczyniać się (do czegoś)", "pron": "kon-tri-bu-I-re a", "ex": { "it": "Tutti possiamo contribuire a cambiare le cose.", "pl": "Wszyscy możemy się przyczynić do zmiany na lepsze." } },
+    { "id": "ambiente.adattarsi", "it": ["adattarsi a", "adattarsi", "adeguarsi a"], "pl": "dostosować się (do czegoś)", "pron": "a-dat-TAR-si a", "ex": { "it": "Le piante si adattano al nuovo clima.", "pl": "Rośliny dostosowują się do nowego klimatu." } },
+    { "id": "ambiente.influire", "it": ["influire su", "influire", "incidere su"], "pl": "mieć wpływ (na coś)", "pron": "in-flu-I-re su", "ex": { "it": "Il clima influisce sul nostro umore.", "pl": "Klimat ma wpływ na nasz nastrój." }, "note": "Ale *influenzare* łączy się bez przyimka: *influenza il nostro umore*." },
+    { "id": "ambiente.puntare", "it": ["puntare su", "puntare"], "pl": "stawiać (na coś)", "pron": "pun-TA-re su", "ex": { "it": "La regione punta sull'energia solare.", "pl": "Region stawia na energię słoneczną." } },
+    { "id": "ambiente.sostenibile", "it": ["sostenibile"], "pl": "zrównoważony (przyjazny środowisku)", "pron": "so-ste-NI-bi-le", "ex": { "it": "Cerchiamo un modo più sostenibile di viaggiare.", "pl": "Szukamy bardziej zrównoważonego sposobu podróżowania." } },
+    { "id": "ambiente.risorse", "it": ["le risorse"], "g": "f", "plural": true, "pl": "zasoby", "pron": "le ri-SOR-se", "ex": { "it": "Le risorse del pianeta non sono infinite.", "pl": "Zasoby planety nie są nieskończone." } },
+    { "id": "ambiente.rinnovabili", "it": ["le energie rinnovabili", "le rinnovabili", "le fonti rinnovabili"], "g": "f", "plural": true, "pl": "odnawialne źródła energii", "pron": "le e-ner-DŻI-e rin-no-WA-bi-li", "ex": { "it": "Il Paese investe nelle energie rinnovabili.", "pl": "Kraj inwestuje w odnawialne źródła energii." } },
+    { "id": "ambiente.tutelare", "it": ["tutelare", "proteggere", "salvaguardare"], "pl": "chronić (przyrodę, prawa)", "pron": "tu-te-LA-re", "ex": { "it": "Questa legge tutela le foreste.", "pl": "Ta ustawa chroni lasy." } }
+  ],
+  "grammar": {
+    "title": "Zależeć od, przyczyniać się do: czasowniki z przyimkiem",
+    "points": [
+      { "text": "Po polsku mówisz „zależeć od”, „wpływać na”. Włoski czasownik też ma swój stały przyimek i najlepiej uczyć się ich razem. Przyimek łączy się z rodzajnikiem: *dipende dal tempo*.", "table": [["contribuire a", "przyczyniać się do"], ["rinunciare a", "rezygnować z"], ["abituarsi a", "przyzwyczajać się do"], ["tenere a", "przywiązywać wagę do, dbać o"], ["occuparsi di", "zajmować się"], ["rendersi conto di", "zdawać sobie sprawę z"], ["dipendere da", "zależeć od"]] },
+      { "text": "Polskie „na” to często *su*, a „w” to *in*.", "table": [["influire su", "wpływać na"], ["puntare su", "stawiać na"], ["contare su", "liczyć na"], ["riflettere su", "zastanawiać się nad"], ["credere in", "wierzyć w"], ["consistere in", "polegać na (składać się z)"]] },
+      { "text": "Przed bezokolicznikiem przyimek zostaje. Często jest to *a* (początek, cel) albo *di* (koniec, zamiar, decyzja), ale to tylko wskazówka: „próbować” to *provare a*, lecz *cercare di*.", "table": [["cominciare a, riuscire a, provare a", "zacząć, zdołać, próbować"], ["smettere di, finire di", "przestać, skończyć"], ["cercare di, decidere di", "starać się, postanowić"]], "examples": [{ "it": "Ho smesso di comprare acqua in bottiglia.", "pl": "Przestałem kupować wodę w butelkach." }] },
+      { "text": "Rzeczownik zamiast zdania brzmi poważniej, jak w gazecie. Rzeczowniki na *-zione* są żeńskie, a na *-mento* męskie.", "table": [["ridurre: la riduzione", "zmniejszenie"], ["distruggere: la distruzione", "zniszczenie"], ["produrre: la produzione", "produkcja"], ["inquinare: l'inquinamento", "zanieczyszczenie"], ["cambiare: il cambiamento", "zmiana"], ["chiudere: la chiusura", "zamknięcie"]], "examples": [{ "it": "Hanno ridotto il traffico. La riduzione del traffico piace a tutti.", "pl": "Ograniczono ruch. Ograniczenie ruchu podoba się wszystkim." }] },
+      { "text": "Gdy mowa o rzeczach i sprawach, dopełnienie z *a*, *su* albo *in* zastępuje *ci*, a z *di* zastępuje *ne*.", "examples": [{ "it": "All'auto? Ci ho rinunciato.", "pl": "Samochód? Zrezygnowałem z niego." }, { "it": "Me ne occupo io.", "pl": "Ja się tym zajmę." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "ambiente.e01", "type": "choice", "q": "Który przyimek pasuje?", "it": "Il futuro del pianeta dipende ___ noi.", "pl": "Przyszłość planety zależy od nas.", "options": ["da", "di", "su"], "answer": 0, "why": "*Dipendere* zawsze łączy się z *da*, tak jak polskie „zależeć” z „od”." },
+    { "id": "ambiente.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Il traffico influisce ___ qualità dell'aria.", "pl": "Ruch uliczny wpływa na jakość powietrza.", "options": ["alla", "della", "sulla"], "answer": 2, "why": "*Influire* wymaga *su*, a *su* + *la* daje *sulla*." },
+    { "id": "ambiente.e03", "type": "gap", "it": "Dobbiamo smettere ___ sprecare l'acqua.", "pl": "Musimy przestać marnować wodę.", "answers": ["di"], "why": "Czasowniki oznaczające koniec czynności, jak *smettere* i *finire*, łączą się z *di*." },
+    { "id": "ambiente.e04", "type": "gap", "it": "Vorrei contribuire ___ progetto.", "pl": "Chciałbym wnieść wkład w projekt.", "hint": "przyimek z rodzajnikiem", "answers": ["al"], "why": "*Contribuire* wymaga *a*, a *a* + *il* łączy się w *al*." },
+    { "id": "ambiente.e05", "type": "listen", "it": "La siccità ha ridotto la produzione di riso.", "options": ["Powódź zniszczyła zapasy ryżu.", "Susza zmniejszyła produkcję ryżu.", "Z powodu suszy wzrosła produkcja ryżu."], "answer": 1, "why": "*Ridotto* to imiesłów od *ridurre*, „zmniejszyć”, a *siccità* to susza." },
+    { "id": "ambiente.e06", "type": "gap", "it": "Il Comune punta ___ trasporti pubblici.", "pl": "Miasto stawia na transport publiczny.", "hint": "przyimek z rodzajnikiem", "answers": ["sui"], "why": "*Puntare* w znaczeniu „stawiać na coś” wymaga *su*, a *su* + *i* daje *sui*." },
+    { "id": "ambiente.e07", "type": "choice", "q": "Jaki rzeczownik pochodzi od czasownika *inquinare*?", "options": ["l'inquinazione", "l'inquinamento", "l'inquinatura"], "answer": 1, "why": "Końcówek nie wybierasz dowolnie: od *inquinare* powstał tylko rzeczownik na *-mento*." },
+    { "id": "ambiente.e08", "type": "order", "pl": "Przyzwyczaiłem się do segregowania śmieci.", "words": ["Mi", "sono", "abituato", "a", "fare", "la", "raccolta", "differenziata"], "answers": ["Mi sono abituato a fare la raccolta differenziata"], "why": "*Abituarsi* wymaga *a*, także przed bezokolicznikiem." },
+    { "id": "ambiente.e09", "type": "gap", "it": "La ___ dei rifiuti è il nostro obiettivo principale.", "pl": "Zmniejszenie ilości odpadów to nasz główny cel.", "hint": "rzeczownik od: ridurre", "answers": ["riduzione"], "why": "Czasowniki na *-durre* tworzą rzeczowniki żeńskie na *-duzione*, tak jak *produrre: produzione*." },
+    { "id": "ambiente.e10", "type": "rewrite", "q": "Zastąp *dei rifiuti* zaimkiem.", "it": "Mi occupo io dei rifiuti.", "pl": "Śmieciami zajmę się ja.", "answers": ["Me ne occupo io.", "Io me ne occupo."], "why": "Dopełnienie z *di* zastępuje *ne*, a przed nim *mi* zmienia się w *me*." },
+    { "id": "ambiente.e11", "type": "rewrite", "q": "Zrób z tego jedno zdanie. Zacznij od *La chiusura*.", "it": "Hanno chiuso il parco e questo ha sorpreso tutti.", "pl": "Zamknięto park i to wszystkich zaskoczyło.", "answers": ["La chiusura del parco ha sorpreso tutti."], "why": "Rzeczownik zastępuje całe zdanie, a to, co było dopełnieniem, łączy się z nim przez *di*." },
+    { "id": "ambiente.e12", "type": "translate", "pl": "Przyszłość zależy od naszych decyzji.", "answers": ["Il futuro dipende dalle nostre decisioni.", "Il futuro dipende dalle nostre scelte.", "L'avvenire dipende dalle nostre decisioni.", "L'avvenire dipende dalle nostre scelte."], "why": "*Dipendere* wymaga *da*, a przed *nostre decisioni* stoi rodzajnik, więc *da* + *le* daje *dalle*." }
+  ],
+  "phrases": [
+    { "id": "ambiente.f01", "it": ["Dipende da tante cose."], "pl": "To zależy od wielu rzeczy.", "pron": "di-PEN-de da TAN-te KO-ze" },
+    { "id": "ambiente.f02", "it": ["Dove si butta la plastica?"], "pl": "Gdzie się wyrzuca plastik?", "pron": "DO-we si BUT-ta la PLA-sti-ka" },
+    { "id": "ambiente.f03", "it": ["Ci tengo molto."], "pl": "Bardzo mi na tym zależy.", "pron": "czi TEN-go MOL-to" },
+    { "id": "ambiente.f04", "it": ["Ognuno può fare la sua parte."], "pl": "Każdy może dołożyć swoją cegiełkę.", "pron": "o-NIU-no puo FA-re la SU-a PAR-te" },
+    { "id": "ambiente.f05", "it": ["Sto cercando di usare meno la macchina.", "Sto cercando di usare di meno la macchina."], "pl": "Staram się mniej jeździć samochodem.", "pron": "sto czer-KAN-do di u-ZA-re ME-no la MAK-ki-na" },
+    { "id": "ambiente.f06", "it": ["Non ci avevo mai riflettuto."], "pl": "Nigdy się nad tym nie zastanawiałem.", "pron": "non czi a-WE-wo maj ri-flet-TU-to" }
+  ],
+  "reading": {
+    "id": "ambiente.r01", "title": "Il paese che contava i sacchetti",
+    "parts": [
+      { "it": "Cinque anni fa il nostro paese, milleduecento abitanti in cima a una collina, aveva un record poco invidiabile: più rifiuti a persona di qualsiasi altro comune della valle.", "pl": "Pięć lat temu nasza miejscowość, tysiąc dwustu mieszkańców na szczycie wzgórza, miała mało zaszczytny rekord: więcej śmieci na osobę niż jakakolwiek inna gmina w dolinie." },
+      { "it": "Il sindaco aveva puntato sui manifesti e sulle multe, ma la situazione non migliorava.", "pl": "Burmistrz postawił na plakaty i mandaty, ale sytuacja się nie poprawiała." },
+      { "it": "Poi la maestra Ornella ha proposto un gioco. Ogni venerdì gli alunni pesavano i sacchetti della loro via e scrivevano il risultato sulla lavagna in piazza.", "pl": "Wtedy nauczycielka Ornella zaproponowała zabawę. W każdy piątek uczniowie ważyli worki ze swojej ulicy i zapisywali wynik na tablicy na placu." },
+      { "it": "Nessun premio e nessuna punizione: solo i numeri, davanti agli occhi di tutti.", "pl": "Żadnych nagród i żadnych kar: tylko liczby, na oczach wszystkich." },
+      { "it": "All'inizio la gente rideva. Dopo un mese, però, via Garibaldi si è resa conto di essere ultima e non l'ha presa bene.", "pl": "Na początku ludzie się śmiali. Po miesiącu jednak ulica Garibaldiego zdała sobie sprawę, że jest ostatnia, i źle to zniosła." },
+      { "it": "I vicini hanno cominciato a scambiarsi consigli. Qualcuno ha rinunciato alle bottiglie di plastica, qualcun altro ha smesso di buttare il pane vecchio e ne ha fatto polpette.", "pl": "Sąsiedzi zaczęli wymieniać się radami. Ktoś zrezygnował z plastikowych butelek, ktoś inny przestał wyrzucać czerstwy chleb i robił z niego kotleciki." },
+      { "it": "La riduzione è stata sorprendente: in due anni i rifiuti si sono dimezzati.", "pl": "Spadek był zaskakujący: w dwa lata ilość śmieci zmniejszyła się o połowę." },
+      { "it": "Certo, il destino del pianeta non dipende da un paese di collina. Ma le abitudini influiscono sulle persone, e le persone sulle abitudini degli altri.", "pl": "Oczywiście losy planety nie zależą od miejscowości na wzgórzu. Ale nawyki wpływają na ludzi, a ludzie na nawyki innych." },
+      { "it": "La lavagna è ancora in piazza. Da qualche mese la guardano con interesse anche gli abitanti del paese vicino.", "pl": "Tablica wciąż stoi na placu. Od kilku miesięcy z zainteresowaniem przyglądają się jej także mieszkańcy sąsiedniej miejscowości." }
+    ],
+    "questions": [
+      { "id": "ambiente.q01", "q": "In che cosa consisteva il gioco della maestra?", "options": ["Nel pesare i rifiuti e mostrare i risultati a tutti.", "Nel dare un premio alla via più pulita.", "Nel raccogliere i rifiuti nei boschi."], "answer": 0, "why": "Uczniowie ważyli worki i zapisywali wynik na tablicy, *nessun premio e nessuna punizione*." },
+      { "id": "ambiente.q02", "q": "Che cosa è successo in due anni?", "options": ["Le multe sono raddoppiate.", "I rifiuti sono diventati la metà.", "La lavagna è stata tolta."], "answer": 1, "why": "*I rifiuti si sono dimezzati*: zmniejszyły się o połowę." },
+      { "id": "ambiente.q03", "q": "Perché il gioco ha funzionato meglio delle multe?", "options": ["Perché costava di più.", "Perché lo aveva ordinato il sindaco.", "Perché nessuno voleva fare brutta figura davanti ai vicini."], "answer": 2, "why": "Tekst nie mówi tego wprost, ale ulica Garibaldiego zmieniła nawyki, gdy wszyscy zobaczyli, że jest ostatnia." }
+    ]
+  },
+  "dialogue": {
+    "id": "ambiente.d01", "title": "Samochodem czy pociągiem?", "scene": "Planujesz z Beatrice weekend nad jeziorem.",
+    "lines": [
+      { "who": "Beatrice", "it": "Allora, sabato andiamo al lago con la mia macchina?", "pl": "To co, w sobotę jedziemy nad jezioro moim samochodem?" },
+      { "who": "Ty", "ty": true, "it": "E se prendessimo il treno? Sto cercando di ridurre i viaggi in auto.", "pl": "A gdybyśmy pojechali pociągiem? Staram się ograniczyć jazdę samochodem." },
+      { "who": "Beatrice", "it": "Ma dai, non saremo noi due a salvare il pianeta!", "pl": "No co ty, przecież nie my dwoje uratujemy planetę!" },
+      { "who": "Ty", "ty": true, "it": "Da soli no. Però ognuno può contribuire.", "pl": "Sami nie. Ale każdy może się przyczynić." },
+      { "who": "Beatrice", "it": "Il problema sono le grandi aziende, non il mio fine settimana.", "pl": "Problemem są wielkie firmy, a nie mój weekend." },
+      { "who": "Ty", "ty": true, "it": "In parte hai ragione. Ma le aziende producono quello che compriamo noi.", "pl": "Częściowo masz rację. Ale firmy produkują to, co my kupujemy." },
+      { "who": "Beatrice", "it": "Dipende. E poi con il treno non possiamo portare le biciclette.", "pl": "To zależy. A poza tym pociągiem nie zabierzemy rowerów." },
+      { "who": "Ty", "ty": true, "it": "In realtà si può. Mi sono già informato: basta un biglietto in più.", "pl": "Właściwie można. Już się dowiedziałem: wystarczy dodatkowy bilet." },
+      { "who": "Beatrice", "it": "Sei incredibile. Va bene, ma ai panini ci pensi tu.", "pl": "Jesteś niesamowity. Dobra, ale kanapki to twoja działka." },
+      { "who": "Ty", "ty": true, "it": "Affare fatto. E niente plastica!", "pl": "Umowa stoi. I żadnego plastiku!" }
+    ]
+  }
+}

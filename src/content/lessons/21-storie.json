@@ -1,0 +1,82 @@
+{
+  "id": "storie", "order": 21, "level": "A2",
+  "title": "Opowiadanie historii", "titleIt": "Raccontare una storia",
+  "goal": "Opowiesz, co się wydarzyło, i opiszesz, co się wtedy działo w tle.",
+  "words": [
+    { "id": "storie.raccontare", "it": ["raccontare"], "pl": "opowiadać", "pron": "rak-kon-TA-re", "ex": { "it": "Mio nonno raccontava sempre la stessa storia.", "pl": "Mój dziadek zawsze opowiadał tę samą historię." } },
+    { "id": "storie.storia", "it": ["la storia", "il racconto"], "g": "f", "pl": "historia, opowieść", "pron": "la STO-rja", "ex": { "it": "È una storia vera.", "pl": "To prawdziwa historia." } },
+    { "id": "storie.succedere", "it": ["succedere", "accadere", "capitare"], "pl": "zdarzać się, dziać się", "pron": "sucz-CZE-de-re", "ex": { "it": "Che cosa è successo?", "pl": "Co się stało?" }, "note": "Czas przeszły tworzysz z *essere*: *è successo*, „stało się”." },
+    { "id": "storie.mentre", "it": ["mentre"], "pl": "podczas gdy, kiedy (coś trwało)", "pron": "MEN-tre", "ex": { "it": "Mentre mangiavo, è arrivato Paolo.", "pl": "Kiedy jadłem, przyszedł Paolo." } },
+    { "id": "storie.improvviso", "it": ["all'improvviso", "improvvisamente", "di colpo", "d'un tratto"], "pl": "nagle", "pron": "al-lim-prow-WI-zo", "ex": { "it": "All'improvviso è andata via la luce.", "pl": "Nagle zgasło światło." } },
+    { "id": "storie.inizio", "it": ["all'inizio", "inizialmente"], "pl": "na początku", "pron": "al-li-NI-cjo", "ex": { "it": "All'inizio non capivo niente.", "pl": "Na początku nic nie rozumiałem." } },
+    { "id": "storie.fine", "it": ["alla fine", "infine"], "pl": "na końcu, w końcu", "pron": "al-la FI-ne", "ex": { "it": "Alla fine abbiamo trovato l'albergo.", "pl": "W końcu znaleźliśmy hotel." } },
+    { "id": "storie.fortuna", "it": ["per fortuna", "fortunatamente"], "pl": "na szczęście", "pron": "per for-TU-na", "ex": { "it": "Per fortuna il treno era in ritardo.", "pl": "Na szczęście pociąg był spóźniony." } },
+    { "id": "storie.purtroppo", "it": ["purtroppo", "sfortunatamente"], "pl": "niestety", "pron": "pur-TROP-po", "ex": { "it": "Purtroppo il museo era chiuso.", "pl": "Niestety muzeum było zamknięte." } },
+    { "id": "storie.rumore", "it": ["il rumore"], "g": "m", "pl": "hałas, odgłos", "pron": "il ru-MO-re", "ex": { "it": "Ho sentito un rumore strano.", "pl": "Usłyszałem dziwny dźwięk." } },
+    { "id": "storie.buio", "it": ["il buio"], "g": "m", "pl": "ciemność, mrok (rodzaj męski)", "pron": "il BU-jo", "ex": { "it": "Camminavamo nel buio.", "pl": "Szliśmy w ciemności." }, "note": "Jako przymiotnik *buio* znaczy „ciemny”: *era buio*, było ciemno." },
+    { "id": "storie.perdersi", "it": ["perdersi", "smarrirsi"], "pl": "zgubić się, zabłądzić", "pron": "PER-der-si", "ex": { "it": "Ci siamo persi in centro.", "pl": "Zgubiliśmy się w centrum." }, "note": "Bez *si* oznacza „zgubić coś” albo „przegrać”: *ho perso le chiavi*, zgubiłem klucze." },
+    { "id": "storie.scappare", "it": ["scappare", "fuggire"], "pl": "uciekać", "pron": "skap-PA-re", "ex": { "it": "Il gatto è scappato dalla finestra.", "pl": "Kot uciekł przez okno." } },
+    { "id": "storie.spaventarsi", "it": ["spaventarsi"], "pl": "przestraszyć się", "pron": "spa-wen-TAR-si", "ex": { "it": "Mi sono spaventato molto.", "pl": "Bardzo się przestraszyłem." } }
+  ],
+  "grammar": {
+    "title": "Co się stało, a co trwało: passato prossimo i imperfetto",
+    "points": [
+      { "text": "W opowiadaniu używasz obu czasów. *Passato prossimo* mówi, co się wydarzyło, *imperfetto* opisuje tło. Zwykle działa to jak polski czas dokonany i niedokonany.", "table": [["Pioveva. Ero stanco.", "Padało. Byłem zmęczony. (tło)"], ["Ho preso un taxi.", "Wziąłem taksówkę. (wydarzenie)"]] },
+      { "text": "Gdy coś trwało i nagle coś innego to przerwało, to, co trwało, stoi w *imperfetto*, a nowe zdarzenie w *passato prossimo*. Po *mentre* w takich zdaniach zawsze jest *imperfetto*.", "examples": [{ "it": "Mentre dormivo, è suonato il telefono.", "pl": "Kiedy spałem, zadzwonił telefon." }, { "it": "Quando sono arrivato, loro mangiavano.", "pl": "Kiedy przyszedłem, oni jedli." }] },
+      { "text": "Dwie rzeczy trwały równocześnie? Obie w *imperfetto*.", "examples": [{ "it": "Mentre io cucinavo, lui leggeva.", "pl": "Kiedy ja gotowałem, on czytał." }] },
+      { "text": "Uwaga na różnicę z polskim. Gdy podajesz zamknięty czas trwania („trzy godziny”, „cały dzień”), po włosku jest *passato prossimo*, choć po polsku masz czas niedokonany.", "examples": [{ "it": "Ho lavorato per tre ore.", "pl": "Pracowałem trzy godziny." }, { "it": "Ho vissuto due anni a Napoli.", "pl": "Mieszkałem dwa lata w Neapolu." }] },
+      { "text": "Dwa czasowniki zmieniają znaczenie razem z czasem.", "table": [["conoscevo Marta", "znałem Martę"], ["ho conosciuto Marta", "poznałem Martę"], ["sapevo", "wiedziałem"], ["ho saputo", "dowiedziałem się"]] }
+    ]
+  },
+  "exercises": [
+    { "id": "storie.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Mentre ___, è suonato il telefono.", "pl": "Kiedy spałem, zadzwonił telefon.", "options": ["dormivo", "ho dormito", "dormo"], "answer": 0, "why": "Sen był tłem, które przerwał telefon, dlatego po *mentre* stoi imperfetto." },
+    { "id": "storie.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Ieri ___ per tre ore.", "pl": "Wczoraj pracowałem trzy godziny.", "options": ["ho lavorato", "lavoravo", "lavoro"], "answer": 0, "why": "Przy zamkniętym czasie trwania (*per tre ore*) używasz passato prossimo, mimo polskiego „pracowałem”." },
+    { "id": "storie.e03", "type": "gap", "it": "Non sono uscito perché ___ stanco.", "pl": "Nie wyszedłem, bo byłem zmęczony.", "hint": "essere", "answers": ["ero"], "why": "Zmęczenie to stan w tle, który wyjaśnia wydarzenie, więc pasuje imperfetto." },
+    { "id": "storie.e04", "type": "gap", "it": "Mentre camminavamo, ___ un rumore strano.", "pl": "Kiedy szliśmy, usłyszeliśmy dziwny dźwięk.", "hint": "sentire", "answers": ["abbiamo sentito"], "why": "„Usłyszeliśmy” to nowe zdarzenie na tle spaceru, więc stoi w passato prossimo." },
+    { "id": "storie.e05", "type": "choice", "q": "Która forma pasuje?", "it": "Quando ___ Marta?", "pl": "Kiedy poznałeś Martę?", "options": ["hai conosciuto", "conoscevi", "conosci"], "answer": 0, "why": "„Poznać” to *conoscere* w passato prossimo, a *conoscevi* znaczy „znałeś”." },
+    { "id": "storie.e06", "type": "listen", "it": "Faceva freddo e siamo tornati a casa.", "options": ["Było zimno i wróciliśmy do domu.", "Było zimno, kiedy wracaliśmy do domu.", "Było zimno i zostaliśmy w domu."], "answer": 0, "why": "*Faceva freddo* to tło, a *siamo tornati* to zakończone wydarzenie: „wróciliśmy”." },
+    { "id": "storie.e07", "type": "gap", "it": "Quando sono arrivato, i bambini ___ ancora.", "pl": "Kiedy przyszedłem, dzieci jeszcze spały.", "hint": "dormire", "answers": ["dormivano"], "why": "Sen dzieci trwał już wcześniej, więc jest tłem i stoi w imperfetto." },
+    { "id": "storie.e08", "type": "gap", "it": "All'improvviso il cane ___.", "pl": "Nagle pies uciekł.", "hint": "scappare", "answers": ["è scappato"], "why": "*All'improvviso* zapowiada nagłe zdarzenie, a *scappare* łączy się z *essere*." },
+    { "id": "storie.e09", "type": "order", "pl": "Kiedy gotowałem, przyszła Anna.", "words": ["Mentre", "cucinavo", "è", "arrivata", "Anna"], "answers": ["Mentre cucinavo è arrivata Anna.", "Mentre cucinavo Anna è arrivata.", "È arrivata Anna mentre cucinavo.", "Anna è arrivata mentre cucinavo."], "why": "To, co trwało, stoi w imperfetto po *mentre*, a przyjście Anny w passato prossimo." },
+    { "id": "storie.e10", "type": "rewrite", "q": "Opowiedz to w przeszłości: tło w imperfetto, wydarzenie w passato prossimo.", "it": "Piove, non ho l'ombrello e prendo un taxi.", "pl": "Padało, nie miałem parasola i wziąłem taksówkę.", "answers": ["Pioveva, non avevo l'ombrello e ho preso un taxi."], "why": "Deszcz i brak parasola to tło, a wzięcie taksówki to pojedyncze wydarzenie." },
+    { "id": "storie.e11", "type": "translate", "pl": "Na szczęście nie padało.", "answers": ["Per fortuna non pioveva.", "Per fortuna non ha piovuto.", "Per fortuna non è piovuto.", "Fortunatamente non pioveva.", "Fortunatamente non ha piovuto.", "Fortunatamente non è piovuto."], "needs": ["storie.fortuna"], "why": "*Non pioveva* opisuje tło, a *non ha piovuto* podsumowuje cały dzień; oba są tu dobre." },
+    { "id": "storie.e12", "type": "translate", "pl": "Kiedy byłem w Rzymie, zgubiłem klucze.", "answers": ["Quando ero a Roma, ho perso le chiavi.", "Quando ero a Roma, ho perso le mie chiavi.", "Mentre ero a Roma, ho perso le chiavi.", "Quando sono stato a Roma, ho perso le chiavi.", "Ho perso le chiavi quando ero a Roma.", "Ho perso le chiavi mentre ero a Roma.", "Ho perso le chiavi a Roma."], "why": "Pobyt w Rzymie to tło, a zgubienie kluczy to jedno wydarzenie: *ho perso*." }
+  ],
+  "phrases": [
+    { "id": "storie.f01", "it": ["Che cosa è successo?", "Cosa è successo?", "Che è successo?"], "pl": "Co się stało?", "pron": "ke KO-za e sucz-CZES-so" },
+    { "id": "storie.f02", "it": ["Mentre dormivo, è suonato il telefono."], "pl": "Kiedy spałem, zadzwonił telefon.", "pron": "MEN-tre dor-MI-wo, e suo-NA-to il te-LE-fo-no" },
+    { "id": "storie.f03", "it": ["All'improvviso ho sentito un rumore."], "pl": "Nagle usłyszałem hałas.", "pron": "al-lim-prow-WI-zo o sen-TI-to un ru-MO-re" },
+    { "id": "storie.f04", "it": ["Mi sono perso in centro."], "pl": "Zgubiłem się w centrum.", "pron": "mi SO-no PER-so in CZEN-tro" },
+    { "id": "storie.f05", "it": ["Per fortuna alla fine è andato tutto bene."], "pl": "Na szczęście w końcu wszystko dobrze poszło.", "pron": "per for-TU-na AL-la FI-ne e an-DA-to TUT-to BE-ne" },
+    { "id": "storie.f06", "it": ["Non lo sapevo!"], "pl": "Nie wiedziałem!", "pron": "non lo sa-PE-wo" }
+  ],
+  "dialogue": {
+    "id": "storie.d01", "title": "Zgubiony w Wenecji", "scene": "Opowiadasz Sarze o weekendzie w Wenecji.",
+    "lines": [
+      { "who": "Sara", "it": "Allora, com'è andata a Venezia?", "pl": "No i jak było w Wenecji?" },
+      { "who": "Ty", "ty": true, "it": "Alla fine bene, ma la prima sera mi sono perso!", "pl": "W końcu dobrze, ale pierwszego wieczoru się zgubiłem!" },
+      { "who": "Sara", "it": "Davvero? Che cosa è successo?", "pl": "Naprawdę? Co się stało?" },
+      { "who": "Ty", "ty": true, "it": "Era buio e cercavo l'albergo. All'improvviso il telefono è morto.", "pl": "Było ciemno i szukałem hotelu. Nagle padł mi telefon." },
+      { "who": "Sara", "it": "Oh no! E non c'era nessuno in giro?", "pl": "O nie! I nikogo nie było w pobliżu?" },
+      { "who": "Ty", "ty": true, "it": "Per fortuna sì. Mentre camminavo, ho incontrato una signora con un cane.", "pl": "Na szczęście był. Kiedy szedłem, spotkałem panią z psem." },
+      { "who": "Sara", "it": "E conosceva il tuo albergo?", "pl": "I znała twój hotel?" },
+      { "who": "Ty", "ty": true, "it": "Certo, era proprio lì, dietro di me!", "pl": "Jasne, był dokładnie tam, za mną!" }
+    ]
+  },
+  "reading": {
+    "id": "storie.r01", "title": "Un rumore in cucina",
+    "parts": [
+      { "it": "Era una sera d'inverno. Fuori pioveva e io leggevo sul divano.", "pl": "Był zimowy wieczór. Na dworze padało, a ja czytałem na kanapie." },
+      { "it": "All'improvviso ho sentito un rumore in cucina. Mi sono spaventato, perché vivevo da solo.", "pl": "Nagle usłyszałem hałas w kuchni. Przestraszyłem się, bo mieszkałem sam." },
+      { "it": "Ho preso una scarpa e sono andato a vedere. La finestra era aperta e sul tavolo un gatto nero mangiava il mio pesce!", "pl": "Wziąłem but i poszedłem zobaczyć. Okno było otwarte, a na stole czarny kot jadł moją rybę!" },
+      { "it": "Quando il gatto ha visto la scarpa, è scappato.", "pl": "Kiedy kot zobaczył but, uciekł." },
+      { "it": "La sera dopo ho lasciato la finestra aperta e un po' di pesce sul tavolo. All'inizio non è successo niente. Alla fine, verso mezzanotte, il gatto è tornato.", "pl": "Następnego wieczoru zostawiłem otwarte okno i trochę ryby na stole. Na początku nic się nie działo. W końcu, około północy, kot wrócił." },
+      { "it": "Oggi si chiama Rumore e dorme sul mio letto.", "pl": "Dziś nazywa się Hałas i śpi na moim łóżku." }
+    ],
+    "questions": [
+      { "id": "storie.q01", "q": "Co robił autor, kiedy usłyszał hałas?", "options": ["Czytał na kanapie.", "Jadł rybę w kuchni.", "Spał."], "answer": 0, "why": "Tło opowieści to *leggevo sul divano*, czyli „czytałem na kanapie”." },
+      { "id": "storie.q02", "q": "Dlaczego się przestraszył?", "options": ["Bo mieszkał sam.", "Bo zgasło światło.", "Bo bał się kotów."], "answer": 0, "why": "W tekście: *perché vivevo da solo*, „bo mieszkałem sam”." },
+      { "id": "storie.q03", "q": "Po co następnego wieczoru zostawił rybę na stole?", "options": ["Chciał, żeby kot wrócił.", "Zapomniał ją zjeść.", "Czekał na gości."], "answer": 0, "why": "Zostawił też otwarte okno, a na końcu kot z nim zamieszkał, więc czekał właśnie na niego." }
+    ]
+  }
+}

@@ -6,7 +6,7 @@
     { "id": "bar.caffe", "it": ["il caffè"], "g": "m", "pl": "kawa", "pron": "il kaf-FE", "ex": { "it": "Un caffè, per favore.", "pl": "Poproszę kawę." }, "note": "Zamawiając *un caffè*, dostaniesz espresso." },
     { "id": "bar.cornetto", "it": ["il cornetto", "la brioche"], "g": "m", "pl": "rogalik", "pron": "il kor-NET-to", "ex": { "it": "Vorrei un cornetto.", "pl": "Chciałbym rogalika." }, "note": "Nazwa zależy od regionu. Na północy częściej usłyszysz *la brioche*." },
     { "id": "bar.acqua", "it": ["l'acqua"], "g": "f", "pl": "woda", "pron": "LAK-kua", "ex": { "it": "Vorrei un'acqua naturale.", "pl": "Chciałbym wodę niegazowaną." } },
-    { "id": "bar.latte", "it": ["il latte"], "g": "m", "pl": "mleko", "pron": "il LAT-te", "ex": { "it": "Un caffè con latte.", "pl": "Kawa z mlekiem." }, "note": "Po włosku *latte* to samo mleko, nie kawa." },
+    { "id": "bar.latte", "it": ["il latte"], "g": "m", "pl": "mleko", "pron": "il LAT-te", "ex": { "it": "Vorrei un bicchiere di latte.", "pl": "Chciałbym szklankę mleka." }, "note": "Po włosku *latte* to samo mleko, nie kawa." },
     { "id": "bar.te", "it": ["il tè", "il the", "il thè"], "g": "m", "pl": "herbata", "pron": "il te", "ex": { "it": "Un tè al limone.", "pl": "Herbata z cytryną." }, "note": "Akcent odróżnia *tè* („herbata”) od *te* („ciebie”)." },
     { "id": "bar.succo", "it": ["il succo"], "g": "m", "pl": "sok", "pron": "il SUK-ko", "ex": { "it": "Un succo d'arancia, per favore.", "pl": "Poproszę sok pomarańczowy." } },
     { "id": "bar.panino", "it": ["il panino"], "g": "m", "pl": "kanapka", "pron": "il pa-NI-no", "ex": { "it": "Un panino al prosciutto.", "pl": "Kanapka z szynką." } },

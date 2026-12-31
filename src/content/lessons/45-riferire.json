@@ -1,0 +1,87 @@
+{
+  "id": "riferire", "order": 45, "level": "B2",
+  "title": "Kto co powiedział", "titleIt": "Riferire",
+  "goal": "Powtórzysz komuś, co powiedzieli, o co zapytali i o co poprosili inni.",
+  "words": [
+    { "id": "riferire.riferire", "it": ["riferire"], "pl": "przekazać (czyjeś słowa)", "pron": "ri-fe-RI-re", "ex": { "it": "Gli riferirò il tuo messaggio.", "pl": "Przekażę mu twoją wiadomość." } },
+    { "id": "riferire.ammettere", "it": ["ammettere"], "pl": "przyznać (że coś jest prawdą)", "pron": "am-MET-te-re", "ex": { "it": "Ha ammesso che aveva torto.", "pl": "Przyznał, że nie miał racji." }, "note": "Imiesłów: *ammesso*." },
+    { "id": "riferire.negare", "it": ["negare", "smentire"], "pl": "zaprzeczyć", "pron": "ne-GA-re", "ex": { "it": "Ha negato tutto.", "pl": "Wszystkiemu zaprzeczył." }, "note": "Po włosku bez przyimka: *negare qualcosa*." },
+    { "id": "riferire.vantarsi", "it": ["vantarsi"], "pl": "przechwalać się", "pron": "wan-TAR-si", "ex": { "it": "Si vantava che avrebbe vinto lui.", "pl": "Przechwalał się, że to on wygra." }, "note": "Z rzeczownikiem łączy się przez *di*: *vantarsi di un successo*." },
+    { "id": "riferire.parola", "it": ["mantenere la parola", "mantenere una promessa", "mantenere la promessa"], "pl": "dotrzymać słowa", "pron": "man-te-NE-re la pa-RO-la", "ex": { "it": "Lui mantiene sempre la parola.", "pl": "On zawsze dotrzymuje słowa." } },
+    { "id": "riferire.avvertire", "it": ["avvertire", "avvisare"], "pl": "uprzedzić, ostrzec", "pron": "aw-wer-TI-re", "ex": { "it": "Ti avevo avvertito che era chiuso.", "pl": "Uprzedzałem cię, że jest zamknięte." } },
+    { "id": "riferire.insistere", "it": ["insistere"], "pl": "nalegać, upierać się", "pron": "in-SIS-te-re", "ex": { "it": "Se insisti, vengo.", "pl": "Skoro nalegasz, przyjdę." } },
+    { "id": "riferire.rimproverare", "it": ["rimproverare"], "pl": "robić (komuś) wyrzuty, zarzucać", "pron": "rim-pro-we-RA-re", "ex": { "it": "Mi rimprovera sempre il ritardo.", "pl": "Zawsze wyrzuca mi spóźnienia." } },
+    { "id": "riferire.bugia", "it": ["la bugia", "la menzogna"], "g": "f", "pl": "kłamstwo", "pron": "la bu-DŻI-a", "ex": { "it": "Era solo una piccola bugia.", "pl": "To było tylko małe kłamstwo." }, "note": "Liczba mnoga: *le bugie*." },
+    { "id": "riferire.mentire", "it": ["mentire", "dire bugie", "dire una bugia"], "pl": "kłamać", "pron": "men-TI-re", "ex": { "it": "Non sa mentire.", "pl": "On nie umie kłamać." } },
+    { "id": "riferire.pettegolezzo", "it": ["il pettegolezzo"], "g": "m", "pl": "plotka", "pron": "il pet-te-go-LEC-co", "ex": { "it": "Sono solo pettegolezzi.", "pl": "To tylko plotki." } },
+    { "id": "riferire.spettegolare", "it": ["spettegolare", "fare pettegolezzi"], "pl": "plotkować", "pron": "spet-te-go-LA-re", "ex": { "it": "In ufficio spettegolano tutti.", "pl": "W biurze wszyscy plotkują." } },
+    { "id": "riferire.confidare", "it": ["confidare un segreto"], "pl": "zwierzyć się z tajemnicy", "pron": "kon-fi-DA-re un se-GRE-to", "ex": { "it": "Mi ha confidato un segreto.", "pl": "Zwierzył mi się z pewnej tajemnicy." }, "note": "*Confidare qualcosa a qualcuno*, a „zwierzyć się komuś” w ogóle to *confidarsi con*." },
+    { "id": "riferire.fraintendere", "it": ["fraintendere", "capire male"], "pl": "źle zrozumieć", "pron": "fra-in-TEN-de-re", "ex": { "it": "Scusa, ti ho frainteso.", "pl": "Przepraszam, źle cię zrozumiałem." } },
+    { "id": "riferire.malinteso", "it": ["il malinteso", "l'equivoco"], "g": "m", "pl": "nieporozumienie", "pron": "il ma-lin-TE-zo", "ex": { "it": "È stato tutto un malinteso.", "pl": "To wszystko było nieporozumienie." } },
+    { "id": "riferire.perparola", "it": ["parola per parola"], "pl": "słowo w słowo", "pron": "pa-RO-la per pa-RO-la", "ex": { "it": "Ripeti quello che ha detto, parola per parola.", "pl": "Powtórz to, co powiedział, słowo w słowo." } }
+  ],
+  "grammar": {
+    "title": "Powiedział, że przyjdzie: mowa zależna",
+    "points": [
+      { "text": "Gdy pierwszy czasownik jest w teraźniejszości (*dice che*), czas drugiego się nie zmienia. Zmienia się tylko osoba, jak po polsku.", "examples": [{ "it": "Marco: «Sono stanco.» → Marco dice che è stanco.", "pl": "Marco: „Jestem zmęczony”. → Marco mówi, że jest zmęczony." }] },
+      { "text": "Gdy pierwszy czasownik jest w przeszłości (*ha detto che*), Włoch cofa czas o jeden krok. Polak tego nie robi: mówi „powiedział, że jest zmęczony”, a Włoch dosłownie „że był”. W mowie czas bywa niezmieniony, gdy coś jest nadal aktualne.", "table": [["«Sono stanco» → che era stanco", "że jest zmęczony"], ["«Ho finito» → che aveva finito", "że skończył"], ["«Verrò» → che sarebbe venuto", "że przyjdzie"], ["«Aspetta!» → di aspettare", "żeby zaczekać"]] },
+      { "text": "Najtrudniejsza jest przyszłość. „Obiecał, że zadzwoni” to *ha promesso che avrebbe chiamato*. Znane ci condizionale passato znaczy tu po prostu „przyszłość widziana z przeszłości”.", "examples": [{ "it": "Sapevo che saresti venuto.", "pl": "Wiedziałem, że przyjdziesz." }] },
+      { "text": "Polecenia i prośby powtarzasz z *di* i bezokolicznikiem. Polskie „żebym nie czekał” to *di non aspettare*.", "examples": [{ "it": "Mi ha detto di non aspettare.", "pl": "Powiedział mi, żebym nie czekał." }] },
+      { "text": "Pytanie bez słówka pytającego zaczynasz od *se*, czyli „czy”. Po *ha chiesto* możesz użyć imperfetto albo, staranniej, congiuntivo.", "examples": [{ "it": "Mi ha chiesto se avevo fame. / Mi ha chiesto se avessi fame.", "pl": "Zapytał mnie, czy jestem głodny." }] },
+      { "text": "Zmieniają się też słowa związane z czasem i miejscem.", "table": [["oggi → quel giorno", "tego dnia"], ["domani → il giorno dopo", "następnego dnia"], ["ieri → il giorno prima", "poprzedniego dnia"], ["qui → lì", "tam"], ["questo → quello", "tamten"]] }
+    ]
+  },
+  "exercises": [
+    { "id": "riferire.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Mi ha detto ___ aspettare qui.", "pl": "Powiedział mi, żebym tu zaczekał.", "options": ["che", "di", "per"], "answer": 1, "why": "Polecenie w mowie zależnej to *di* i bezokolicznik, a *che* wymagałoby odmienionego czasownika." },
+    { "id": "riferire.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Ha promesso che ___ il giorno dopo.", "pl": "Obiecał, że zadzwoni następnego dnia.", "options": ["chiamasse", "ha chiamato", "avrebbe chiamato"], "answer": 2, "why": "Przyszłość widzianą z przeszłości wyraża condizionale passato." },
+    { "id": "riferire.e03", "type": "choice", "q": "Co dokładnie powiedziała Anna?", "it": "Anna ha detto che aveva già mangiato.", "options": ["„Już zjadłam”.", "„Już jem”.", "„Zaraz zjem”."], "answer": 0, "optLang": "pl", "why": "*Aveva mangiato* to cofnięte o krok *ho mangiato*." },
+    { "id": "riferire.e04", "type": "gap", "it": "Ieri Paolo ha detto che ___ fame e voleva mangiare subito.", "pl": "Wczoraj Paolo powiedział, że jest głodny i chce od razu jeść.", "hint": "avere", "answers": ["aveva"], "why": "*Ho fame* po *ha detto che* cofa się do imperfetto, tak samo jak obok *voleva*." },
+    { "id": "riferire.e05", "type": "listen", "it": "Mi ha detto di non aspettarlo.", "options": ["Powiedział mi, że na mnie nie czekał.", "Powiedział mi, żebym na niego nie czekał.", "Nie powiedział mi, że czeka."], "answer": 1, "why": "*Di non* i bezokolicznik to powtórzony zakaz, a *lo* na końcu to „na niego”." },
+    { "id": "riferire.e06", "type": "gap", "it": "Mi ha chiesto ___ volevo venire anch'io.", "pl": "Zapytał mnie, czy ja też chcę przyjść.", "answers": ["se"], "why": "„Czy” w pytaniu powtórzonym to *se*." },
+    { "id": "riferire.e07", "type": "gap", "it": "Giulia ha ammesso che il giorno prima ___ sbagliato.", "pl": "Giulia przyznała, że poprzedniego dnia popełniła błąd.", "hint": "avere", "answers": ["aveva"], "why": "Błąd był przed przyznaniem się, dlatego *ho sbagliato* zmienia się w *aveva sbagliato*." },
+    { "id": "riferire.e08", "type": "gap", "it": "Sapevo che loro ___ arrivati in ritardo.", "pl": "Wiedziałem, że przyjadą spóźnieni.", "hint": "essere", "answers": ["sarebbero"], "why": "Dla *sapevo* ich przyjazd był dopiero przyszłością, więc condizionale passato, a *arrivare* łączy się z *essere*." },
+    { "id": "riferire.e09", "type": "order", "pl": "Zapytała mnie, dlaczego się spóźniłem.", "words": ["Mi", "ha", "chiesto", "perché", "ero", "in", "ritardo"], "answers": ["Mi ha chiesto perché ero in ritardo"], "why": "Słowo pytające zostaje, a *sei in ritardo* cofa się do *ero in ritardo*." },
+    { "id": "riferire.e10", "type": "rewrite", "q": "Przekaż te słowa i cofnij czas o krok. Zacznij od *Luca ha detto che*.", "it": "Luca: «Ho finito il lavoro.»", "pl": "Luca powiedział, że skończył pracę.", "answers": ["Luca ha detto che aveva finito il lavoro.", "Luca ha detto che lui aveva finito il lavoro."], "why": "Po *ha detto che* passato prossimo cofa się do trapassato: *ho finito* zmienia się w *aveva finito*." },
+    { "id": "riferire.e11", "type": "rewrite", "q": "Przekaż to polecenie. Zacznij od *Sara mi ha detto di*.", "it": "Sara: «Non dire bugie!»", "pl": "Sara powiedziała mi, żebym nie kłamał.", "answers": ["Sara mi ha detto di non dire bugie.", "Sara mi ha detto di non mentire."], "needs": ["riferire.bugia"], "why": "Zakaz to *di non* i bezokolicznik, niezależnie od osoby, do której mówisz." },
+    { "id": "riferire.e12", "type": "translate", "pl": "Powiedział, że przyjdzie (użyj: venire).", "answers": ["Ha detto che sarebbe venuto.", "Lui ha detto che sarebbe venuto.", "Ha detto che veniva.", "Ha detto che verrà.", "Ha detto che viene.", "Disse che sarebbe venuto."], "why": "Wzorcowo *sarebbe venuto*. W mowie usłyszysz też *veniva*, a *verrà* wtedy, gdy przyjście jest wciąż przed nami." }
+  ],
+  "phrases": [
+    { "id": "riferire.f01", "it": ["Cosa ti ha detto, esattamente?"], "pl": "Co ci dokładnie powiedział?", "pron": "KO-za ti a DET-to, e-zat-ta-MEN-te" },
+    { "id": "riferire.f02", "it": ["Mi ha detto che non poteva venire."], "pl": "Powiedział mi, że nie może przyjść.", "pron": "mi a DET-to ke non po-TE-wa we-NI-re" },
+    { "id": "riferire.f03", "it": ["Ha promesso che mi avrebbe chiamato."], "pl": "Obiecał, że do mnie zadzwoni.", "pron": "a pro-MES-so ke mi aw-REB-be kja-MA-to" },
+    { "id": "riferire.f04", "it": ["Digli che lo richiamo più tardi."], "pl": "Powiedz mu, że oddzwonię później.", "pron": "DI-lji ke lo ri-KJA-mo pju TAR-di" },
+    { "id": "riferire.f05", "it": ["Non volevo dire questo, mi hai frainteso."], "pl": "Nie to miałem na myśli, źle mnie zrozumiałeś.", "pron": "non wo-LE-wo DI-re KUES-to, mi aj fra-in-TE-zo" },
+    { "id": "riferire.f06", "it": ["Mi raccomando, che resti tra noi."], "pl": "Pamiętaj, niech to zostanie między nami.", "pron": "mi rak-ko-MAN-do, ke RES-ti tra noj" }
+  ],
+  "reading": {
+    "id": "riferire.r01", "title": "La festa d'addio",
+    "parts": [
+      { "it": "Tutto è cominciato un lunedì, in ascensore. Il signor Bruni ha detto alla vicina, la signora Carla, che era un po' stanco perché in quei giorni il nipotino dormiva da lui.", "pl": "Wszystko zaczęło się w poniedziałek w windzie. Pan Bruni powiedział sąsiadce, pani Carli, że jest trochę zmęczony, bo w tych dniach nocuje u niego wnuczek." },
+      { "it": "Carla ha riferito al portiere che il signor Bruni non dormiva più. Il portiere, preoccupato, ha confidato alla postina che il signor Bruni stava male e che forse avrebbe lasciato l'appartamento.", "pl": "Carla przekazała portierowi, że pan Bruni już nie sypia. Zmartwiony portier zwierzył się listonoszce, że pan Bruni jest chory i że być może opuści mieszkanie." },
+      { "it": "Martedì la postina sosteneva che la casa era già in vendita. Un ragazzo del quinto piano le ha chiesto quanto costasse, e lei, che non voleva ammettere di non saperlo, ha inventato un prezzo.", "pl": "We wtorek listonoszka twierdziła, że mieszkanie jest już na sprzedaż. Chłopak z piątego piętra zapytał ją, ile kosztuje, a ona, nie chcąc przyznać, że nie wie, wymyśliła cenę." },
+      { "it": "Mercoledì tre famiglie hanno chiesto di visitare l'appartamento. Giovedì qualcuno ha proposto di organizzare una festa d'addio: il signor Bruni, in fondo, era sempre stato gentile con tutti.", "pl": "W środę trzy rodziny poprosiły o możliwość obejrzenia mieszkania. W czwartek ktoś zaproponował, żeby zorganizować przyjęcie pożegnalne: pan Bruni był przecież zawsze dla wszystkich miły." },
+      { "it": "Venerdì sera il signor Bruni è tornato a casa con il nipotino e ha trovato trenta persone sulle scale, una torta enorme e un cartello: «Ci mancherai». Ha chiesto chi partisse. Nessuno ha saputo rispondere.", "pl": "W piątek wieczorem pan Bruni wrócił do domu z wnuczkiem i zastał na schodach trzydzieści osób, ogromny tort i napis: „Będzie nam ciebie brakowało”. Zapytał, kto wyjeżdża. Nikt nie umiał odpowiedzieć." },
+      { "it": "Carla ha ammesso che forse c'era stato un malinteso; il portiere ha negato tutto. Il signor Bruni ha tagliato la torta e ha promesso che sarebbe rimasto. Da allora, in ascensore, parla soltanto del tempo.", "pl": "Carla przyznała, że być może zaszło nieporozumienie, a portier wszystkiemu zaprzeczył. Pan Bruni pokroił tort i obiecał, że zostanie. Od tamtej pory w windzie rozmawia wyłącznie o pogodzie." }
+    ],
+    "questions": [
+      { "id": "riferire.q01", "q": "Perché il signor Bruni era davvero stanco?", "options": ["Era malato da tempo.", "Doveva cambiare casa.", "Aveva il nipotino in casa."], "answer": 2, "why": "Powiedział tylko, że nocuje u niego wnuczek. Resztę dopowiedzieli sąsiedzi." },
+      { "id": "riferire.q02", "q": "Che cosa ha fatto la postina quando le hanno chiesto il prezzo?", "options": ["Ha detto una cifra a caso.", "Ha ammesso di non saperlo.", "Ha telefonato al signor Bruni."], "answer": 0, "why": "*Ha inventato un prezzo*, bo nie chciała się przyznać, że nie wie." },
+      { "id": "riferire.q03", "q": "Perché, alla fine, il signor Bruni parla solo del tempo?", "options": ["Perché è arrabbiato con il nipotino.", "Perché vuole evitare altri pettegolezzi.", "Perché non gli interessa la vita dei vicini."], "answer": 1, "why": "Przekonał się, że w tym domu każde zdanie rośnie z piętra na piętro, a o pogodzie trudno wymyślić plotkę." }
+    ]
+  },
+  "dialogue": {
+    "id": "riferire.d01", "title": "Co powiedział szef?", "scene": "Koleżanka Silvia była wczoraj na urlopie. Pyta cię o zebranie w pracy.",
+    "lines": [
+      { "who": "Silvia", "it": "Allora, cosa ha detto il capo ieri?", "pl": "No i co szef wczoraj powiedział?" },
+      { "who": "Ty", "ty": true, "it": "Ha detto che i risultati erano buoni.", "pl": "Powiedział, że wyniki są dobre." },
+      { "who": "Silvia", "it": "Meno male! E ha chiesto di me?", "pl": "Całe szczęście! A pytał o mnie?" },
+      { "who": "Ty", "ty": true, "it": "Sì, mi ha chiesto se avevi finito la presentazione.", "pl": "Tak, zapytał mnie, czy skończyłaś prezentację." },
+      { "who": "Silvia", "it": "Oddio. E tu che cosa gli hai risposto?", "pl": "O Boże. I co mu odpowiedziałeś?" },
+      { "who": "Ty", "ty": true, "it": "Che l'avresti mandata oggi. Non volevo mentire.", "pl": "Że wyślesz ją dzisiaj. Nie chciałem kłamać." },
+      { "who": "Silvia", "it": "Hai fatto bene. È vero che Marta se ne va?", "pl": "Dobrze zrobiłeś. Czy to prawda, że Marta odchodzi?" },
+      { "who": "Ty", "ty": true, "it": "Sono pettegolezzi. Lei ha negato tutto.", "pl": "To plotki. Ona wszystkiemu zaprzeczyła." },
+      { "who": "Silvia", "it": "Strano, a me ha confidato che cercava un altro lavoro…", "pl": "Dziwne, mnie się zwierzyła, że szuka innej pracy…" },
+      { "who": "Ty", "ty": true, "it": "E ti ha detto anche di non raccontarlo a nessuno, immagino!", "pl": "I pewnie powiedziała ci też, żebyś nikomu o tym nie mówiła!" }
+    ]
+  }
+}

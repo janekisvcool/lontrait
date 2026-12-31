@@ -1,0 +1,81 @@
+{
+  "id": "esperienze", "order": 19, "level": "A2",
+  "title": "Doświadczenia", "titleIt": "Hai mai visto Napoli?",
+  "goal": "Powiesz, co już zrobiłeś, czego jeszcze nie i czego nie robiłeś nigdy.",
+  "words": [
+    { "id": "esperienze.gia", "it": ["già"], "pl": "już", "pron": "dża", "ex": { "it": "Ho già mangiato.", "pl": "Już jadłem." } },
+    { "id": "esperienze.ancora", "it": ["ancora"], "pl": "jeszcze", "pron": "an-KO-ra", "ex": { "it": "Marta non è ancora arrivata.", "pl": "Marta jeszcze nie przyszła." } },
+    { "id": "esperienze.mai", "it": ["mai"], "pl": "nigdy", "pron": "maj", "ex": { "it": "Non ho mai visto la neve.", "pl": "Nigdy nie widziałem śniegu." }, "note": "W pytaniu znaczy „kiedyś, kiedykolwiek”." },
+    { "id": "esperienze.volta", "it": ["la volta"], "g": "f", "pl": "raz (np. pierwszy raz)", "pron": "la WOL-ta", "ex": { "it": "Sono stato a Roma tre volte.", "pl": "Byłem w Rzymie trzy razy." } },
+    { "id": "esperienze.esperienza", "it": ["l'esperienza"], "g": "f", "pl": "doświadczenie, przeżycie", "pron": "les-pe-RJEN-ca", "ex": { "it": "È stata una bella esperienza.", "pl": "To było piękne przeżycie." } },
+    { "id": "esperienze.estero", "it": ["all'estero"], "pl": "za granicą, za granicę", "pron": "al-LES-te-ro", "ex": { "it": "Mia sorella vive all'estero.", "pl": "Moja siostra mieszka za granicą." } },
+    { "id": "esperienze.scrivere", "it": ["scrivere"], "pl": "pisać", "pron": "SKRI-we-re", "ex": { "it": "Ho scritto una mail a Luca.", "pl": "Napisałem maila do Luki." } },
+    { "id": "esperienze.rispondere", "it": ["rispondere"], "pl": "odpowiadać, odpowiedzieć", "pron": "ris-PON-de-re", "ex": { "it": "Non ha risposto al messaggio.", "pl": "Nie odpowiedział na wiadomość." }, "note": "Łączy się z *a*: *rispondere a una domanda*." },
+    { "id": "esperienze.aprire", "it": ["aprire"], "pl": "otwierać, otworzyć", "pron": "a-PRI-re", "ex": { "it": "Chi ha aperto la finestra?", "pl": "Kto otworzył okno?" } },
+    { "id": "esperienze.chiudere", "it": ["chiudere"], "pl": "zamykać, zamknąć", "pron": "KJU-de-re", "ex": { "it": "Hai chiuso la porta?", "pl": "Zamknąłeś drzwi?" } },
+    { "id": "esperienze.vincere", "it": ["vincere"], "pl": "wygrać, wygrywać", "pron": "WIN-cze-re", "ex": { "it": "Abbiamo vinto la partita!", "pl": "Wygraliśmy mecz!" } },
+    { "id": "esperienze.perdere", "it": ["perdere"], "pl": "przegrać, zgubić, stracić", "pron": "PER-de-re", "ex": { "it": "Ho perso le chiavi.", "pl": "Zgubiłem klucze." }, "note": "„Spóźnić się na pociąg” to *perdere il treno*." },
+    { "id": "esperienze.rompere", "it": ["rompere"], "pl": "zepsuć, złamać, stłuc", "pron": "ROM-pe-re", "ex": { "it": "Ho rotto un bicchiere.", "pl": "Stłukłem szklankę." } },
+    { "id": "esperienze.strano", "it": ["strano"], "pl": "dziwny", "pron": "STRA-no", "ex": { "it": "Ho visto un film molto strano.", "pl": "Widziałem bardzo dziwny film." } }
+  ],
+  "grammar": {
+    "title": "Już, jeszcze nie, nigdy",
+    "points": [
+      { "text": "Wiele częstych czasowników ma nieregularny imiesłów. Najłatwiej uczyć się ich grupami, które podobnie brzmią. Pierwsza grupa kończy się na *-tto*.", "table": [["fare, fatto", "robić"], ["dire, detto", "mówić, powiedzieć"], ["leggere, letto", "czytać"], ["scrivere, scritto", "pisać"], ["rompere, rotto", "zepsuć"]] },
+      { "text": "Druga grupa kończy się na *-so*, a trzecia na *-sto*, *-nto* albo *-rto*.", "table": [["prendere, preso", "brać"], ["chiudere, chiuso", "zamykać"], ["perdere, perso", "gubić"], ["mettere, messo", "kłaść"], ["vedere, visto", "widzieć"], ["rispondere, risposto", "odpowiadać"], ["vincere, vinto", "wygrywać"], ["aprire, aperto", "otwierać"]] },
+      { "text": "Słówka *già*, *ancora* i *mai* wchodzą do środka, między *avere* lub *essere* a imiesłów.", "table": [["Ho già mangiato.", "Już jadłem."], ["Non ho ancora mangiato.", "Jeszcze nie jadłem."], ["Non ho mai mangiato pesce.", "Nigdy nie jadłem ryby."]] },
+      { "text": "W zdaniu oznajmującym *mai* potrzebuje *non*, tak jak polskie „nigdy nie”. W pytaniu *non* znika, a *mai* znaczy „kiedyś”.", "examples": [{ "it": "Hai mai visto Napoli?", "pl": "Widziałeś kiedyś Neapol?" }, { "it": "No, non ho mai visto Napoli.", "pl": "Nie, nigdy nie widziałem Neapolu." }] },
+      { "text": "O miejscach mówisz *sono stato*, czyli „byłem”. To *essere*, więc końcówka się zmienia: *stato*, *stata*, *stati*, *state*.", "examples": [{ "it": "Sei mai stato in Sardegna?", "pl": "Byłeś kiedyś na Sardynii?" }, { "it": "Marta è stata a Roma due volte.", "pl": "Marta była w Rzymie dwa razy." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "esperienze.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Che cosa hai ___ ieri?", "pl": "Co wczoraj robiłeś?", "options": ["fatto", "faciuto", "fato"], "answer": 0, "why": "*Fare* ma nieregularny imiesłów *fatto*, z podwójnym *t*." },
+    { "id": "esperienze.e02", "type": "choice", "q": "Która wersja jest poprawna?", "pl": "Nigdy nie byłem w Neapolu.", "options": ["Non sono mai stato a Napoli.", "Sono mai stato a Napoli.", "Non ho mai stato a Napoli."], "answer": 0, "why": "*Mai* wymaga tu *non*, a *stato* łączy się z *essere*." },
+    { "id": "esperienze.e03", "type": "gap", "it": "Ho ___ un film molto strano.", "pl": "Widziałem bardzo dziwny film.", "hint": "vedere", "answers": ["visto", "veduto"], "why": "*Vedere* ma nieregularny imiesłów *visto*; dawniejsze *veduto* słyszy się rzadko." },
+    { "id": "esperienze.e04", "type": "gap", "it": "Non ho ___ letto il libro.", "pl": "Jeszcze nie przeczytałem książki.", "answers": ["ancora"], "needs": ["esperienze.ancora"], "why": "„Jeszcze nie” to *non ancora*, a *ancora* stoi w środku, przed imiesłowem." },
+    { "id": "esperienze.e05", "type": "listen", "it": "Hai già risposto al messaggio?", "options": ["Odpowiedziałeś już na wiadomość?", "Napisałeś już wiadomość?", "Dlaczego nie odpowiedziałeś na wiadomość?"], "answer": 0, "why": "*Risposto* pochodzi od *rispondere* („odpowiadać”), a *già* znaczy „już”." },
+    { "id": "esperienze.e06", "type": "choice", "q": "Pytasz, czy ktoś kiedyś próbował. Co pasuje?", "it": "Hai ___ mangiato il pesce crudo?", "pl": "Jadłeś kiedyś surową rybę?", "options": ["mai", "ancora", "sempre"], "answer": 0, "why": "W pytaniu *mai* bez *non* znaczy „kiedyś, kiedykolwiek”." },
+    { "id": "esperienze.e07", "type": "gap", "it": "Chi ___ la finestra?", "pl": "Kto otworzył okno?", "hint": "aprire", "answers": ["ha aperto"], "why": "*Chi* łączy się z formą „on”, czyli *ha*, a imiesłów od *aprire* to *aperto*." },
+    { "id": "esperienze.e08", "type": "gap", "it": "Giulia ___ una lettera a sua madre.", "pl": "Giulia napisała list do swojej matki.", "hint": "scrivere", "answers": ["ha scritto"], "why": "*Scrivere* ma imiesłów *scritto*, a przy *avere* nie zmienia się on w rodzaju żeńskim." },
+    { "id": "esperienze.e09", "type": "order", "pl": "Jeszcze nie zamknąłem drzwi.", "words": ["Non", "ho", "ancora", "chiuso", "la", "porta"], "answers": ["Non ho ancora chiuso la porta", "Non ho chiuso ancora la porta", "Ancora non ho chiuso la porta"], "why": "*Ancora* zwykle stoi między *ho* a imiesłowem *chiuso*." },
+    { "id": "esperienze.e10", "type": "rewrite", "q": "Powiedz to samo w czasie przeszłym.", "it": "Prendo il treno e leggo un libro.", "pl": "Pojechałem pociągiem i przeczytałem książkę.", "answers": ["Ho preso il treno e ho letto un libro.", "Ho preso il treno e letto un libro."], "why": "Oba imiesłowy są nieregularne: *prendere* daje *preso*, a *leggere* daje *letto*." },
+    { "id": "esperienze.e11", "type": "translate", "pl": "Zgubiłem klucze.", "answers": ["Ho perso le chiavi.", "Ho perso le mie chiavi.", "Ho perduto le chiavi.", "Ho smarrito le chiavi."], "needs": ["esperienze.perdere"], "why": "*Perdere* ma imiesłów *perso*, a z *avere* nie zmienia się on w liczbie mnogiej." },
+    { "id": "esperienze.e12", "type": "translate", "pl": "Byłeś kiedyś w Rzymie?", "answers": ["Sei mai stato a Roma?", "Sei stato mai a Roma?", "Tu sei mai stato a Roma?", "Sei già stato a Roma?"], "needs": ["esperienze.mai"], "why": "„Kiedyś” w pytaniu to *mai*, które stoi między *sei* a *stato*." }
+  ],
+  "phrases": [
+    { "id": "esperienze.f01", "it": ["Sei mai stato in Sicilia?", "Sei mai stata in Sicilia?"], "pl": "Byłeś kiedyś na Sycylii?", "pron": "sej maj STA-to in si-CZI-lja" },
+    { "id": "esperienze.f02", "it": ["Non ho mai mangiato un gelato così buono!"], "pl": "Nigdy nie jadłem takich dobrych lodów!", "pron": "non o maj man-DŻA-to un dże-LA-to ko-ZI BUO-no" },
+    { "id": "esperienze.f03", "it": ["Ho già visto questo film."], "pl": "Już widziałem ten film.", "pron": "o dża WIS-to KUES-to film" },
+    { "id": "esperienze.f04", "it": ["Non ho ancora finito."], "pl": "Jeszcze nie skończyłem.", "pron": "non o an-KO-ra fi-NI-to" },
+    { "id": "esperienze.f05", "it": ["Scusa, che cosa hai detto?", "Scusa, cosa hai detto?"], "pl": "Przepraszam, co powiedziałeś?", "pron": "SKU-za, ke KO-za aj DET-to" },
+    { "id": "esperienze.f06", "it": ["È la prima volta."], "pl": "To pierwszy raz.", "pron": "e la PRI-ma WOL-ta" }
+  ],
+  "dialogue": {
+    "id": "esperienze.d01", "title": "Byłeś kiedyś w Turynie?", "scene": "Marco namawia cię na podróż do swojego rodzinnego miasta. Mole Antonelliana to słynna budowla z wieżą, symbol Turynu.",
+    "lines": [
+      { "who": "Marco", "it": "Sei mai stato a Torino?", "pl": "Byłeś kiedyś w Turynie?" },
+      { "who": "Ty", "ty": true, "it": "Sì, una volta. Ma ho visto solo la stazione!", "pl": "Tak, raz. Ale widziałem tylko dworzec!" },
+      { "who": "Marco", "it": "Solo la stazione? E perché?", "pl": "Tylko dworzec? A dlaczego?" },
+      { "who": "Ty", "ty": true, "it": "Ho perso il treno e ho dormito lì.", "pl": "Spóźniłem się na pociąg i tam spałem." },
+      { "who": "Marco", "it": "Che esperienza! Allora non hai ancora visitato il centro.", "pl": "To dopiero przeżycie! Czyli jeszcze nie zwiedziłeś centrum." },
+      { "who": "Ty", "ty": true, "it": "No, non ho mai visto la Mole. È bella?", "pl": "Nie, nigdy nie widziałem Mole. Jest ładna?" },
+      { "who": "Marco", "it": "Bellissima! Io sono già salito in cima dieci volte.", "pl": "Przepiękna! Byłem już na szczycie dziesięć razy." },
+      { "who": "Ty", "ty": true, "it": "Allora ho trovato la mia guida!", "pl": "No to znalazłem swojego przewodnika!" }
+    ]
+  },
+  "reading": {
+    "id": "esperienze.r01", "title": "La lista della nonna",
+    "parts": [
+      { "it": "Mia nonna Teresa ha ottantadue anni e un quaderno rosso. Due anni fa ha scritto sulla prima pagina: «Venti cose nuove».", "pl": "Moja babcia Teresa ma osiemdziesiąt dwa lata i czerwony zeszyt. Dwa lata temu napisała na pierwszej stronie: „Dwadzieścia nowych rzeczy”." },
+      { "it": "Ha già fatto molte cose della lista. Ha preso l'aereo per la prima volta ed è stata all'estero, a Vienna.", "pl": "Zrobiła już wiele rzeczy z listy. Pierwszy raz leciała samolotem i była za granicą, w Wiedniu." },
+      { "it": "Ha anche vinto una partita a scacchi contro un professore. Lui ha perso, ha chiuso la scacchiera e non ha detto niente.", "pl": "Wygrała też partię szachów z profesorem. On przegrał, zamknął szachownicę i nic nie powiedział." },
+      { "it": "Non ha ancora imparato a nuotare, ma ha già comprato il costume da bagno.", "pl": "Nie nauczyła się jeszcze pływać, ale kupiła już kostium kąpielowy." },
+      { "it": "Ieri ho aperto il quaderno e ho letto l'ultima cosa: «Fare la pasta con mio nipote». Stamattina la nonna è venuta a casa mia con due chili di farina.", "pl": "Wczoraj otworzyłem zeszyt i przeczytałem ostatnią rzecz: „Zrobić makaron z wnukiem”. Dziś rano babcia przyszła do mnie z dwoma kilogramami mąki." }
+    ],
+    "questions": [
+      { "id": "esperienze.q01", "q": "Czego babcia jeszcze nie zrobiła?", "options": ["Nie nauczyła się pływać.", "Nie leciała samolotem.", "Nie była za granicą."], "answer": 0, "why": "W tekście jest *non ha ancora imparato a nuotare*, choć kostium już kupiła." },
+      { "id": "esperienze.q02", "q": "Jak zachował się profesor po partii szachów?", "options": ["Zamknął szachownicę i milczał.", "Pogratulował babci.", "Poprosił o drugą partię."], "answer": 0, "why": "*Non ha detto niente* znaczy „nic nie powiedział”." },
+      { "id": "esperienze.q03", "q": "Po co babcia przyniosła mąkę?", "options": ["Chce razem z wnukiem zrobić makaron.", "Chce upiec ciasto na urodziny.", "Mąka była tańsza na targu."], "answer": 0, "why": "To ostatnia rzecz z listy: *fare la pasta con mio nipote*, a do makaronu potrzebna jest mąka." }
+    ]
+  }
+}

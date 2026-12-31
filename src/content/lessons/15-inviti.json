@@ -1,0 +1,64 @@
+{
+  "id": "inviti", "order": 15, "level": "A1",
+  "title": "Umawianie się", "titleIt": "Vuoi venire?",
+  "goal": "Zaprosisz kogoś, przyjmiesz zaproszenie albo grzecznie odmówisz.",
+  "words": [
+    { "id": "inviti.volere", "it": ["volere"], "pl": "chcieć", "pron": "wo-LE-re", "ex": { "it": "Voglio imparare l'italiano.", "pl": "Chcę się nauczyć włoskiego." } },
+    { "id": "inviti.potere", "it": ["potere"], "pl": "móc", "pron": "po-TE-re", "ex": { "it": "Posso entrare?", "pl": "Mogę wejść?" } },
+    { "id": "inviti.dovere", "it": ["dovere"], "pl": "musieć", "pron": "do-WE-re", "ex": { "it": "Oggi devo lavorare.", "pl": "Dziś muszę pracować." } },
+    { "id": "inviti.venire", "it": ["venire"], "pl": "przychodzić, przyjść", "pron": "we-NI-re", "ex": { "it": "Vieni alla festa?", "pl": "Przyjdziesz na imprezę?" }, "note": "Nieregularny: *vengo*, *vieni*, *viene*." },
+    { "id": "inviti.aspettare", "it": ["aspettare"], "pl": "czekać", "pron": "as-pet-TA-re", "ex": { "it": "Aspetto Marta davanti al cinema.", "pl": "Czekam na Martę przed kinem." }, "note": "Bez przyimka: *aspetto Marta*, a nie „na Martę”." },
+    { "id": "inviti.libero", "it": ["libero"], "pl": "wolny (niezajęty)", "pron": "LI-be-ro", "ex": { "it": "Domani sono libero.", "pl": "Jutro jestem wolny." } },
+    { "id": "inviti.occupato", "it": ["occupato", "impegnato"], "pl": "zajęty", "pron": "ok-ku-PA-to", "ex": { "it": "Oggi sono molto occupato.", "pl": "Dziś jestem bardzo zajęty." } },
+    { "id": "inviti.festa", "it": ["la festa"], "g": "f", "pl": "impreza, przyjęcie", "pron": "la FES-ta", "ex": { "it": "Sabato c'è una festa.", "pl": "W sobotę jest impreza." }, "note": "Także „święto”." },
+    { "id": "inviti.cena", "it": ["la cena"], "g": "f", "pl": "kolacja", "pron": "la CZE-na", "ex": { "it": "La cena è alle otto.", "pl": "Kolacja jest o ósmej." }, "note": "Uwaga: polska „cena” to *il prezzo*." },
+    { "id": "inviti.stasera", "it": ["stasera", "questa sera"], "pl": "dziś wieczorem", "pron": "sta-SE-ra", "ex": { "it": "Che cosa fai stasera?", "pl": "Co robisz dziś wieczorem?" } },
+    { "id": "inviti.volentieri", "it": ["volentieri"], "pl": "chętnie", "pron": "wo-len-TJE-ri", "ex": { "it": "Vengo volentieri!", "pl": "Chętnie przyjdę!" } },
+    { "id": "inviti.midispiace", "it": ["mi dispiace", "mi spiace"], "pl": "przykro mi", "pron": "mi dis-PJA-cze", "ex": { "it": "Mi dispiace, non posso.", "pl": "Przykro mi, nie mogę." } }
+  ],
+  "grammar": {
+    "title": "Chcę, mogę, muszę",
+    "points": [
+      { "text": "*Volere* („chcieć”), *potere* („móc”) i *dovere* („musieć”) są nieregularne, ale bardzo częste. Najłatwiej uczyć się ich razem.", "table": [["voglio, posso, devo", "ja"], ["vuoi, puoi, devi", "ty"], ["vuole, può, deve", "on, ona, pan, pani"], ["vogliamo, possiamo, dobbiamo", "my"], ["volete, potete, dovete", "wy"], ["vogliono, possono, devono", "oni, one"]] },
+      { "text": "Po nich stoi od razu bezokolicznik, tak jak po polsku. Nie dodajesz żadnego przyimka.", "examples": [{ "it": "Vuoi venire al cinema?", "pl": "Chcesz iść do kina?" }, { "it": "Devo lavorare.", "pl": "Muszę pracować." }] },
+      { "text": "*Non* stoi przed odmienionym czasownikiem.", "examples": [{ "it": "Stasera non posso uscire.", "pl": "Dziś wieczorem nie mogę wyjść." }] },
+      { "text": "Gdy o coś prosisz, *voglio* brzmi szorstko. Lepiej powiedzieć *vorrei* albo zapytać *posso?*", "examples": [{ "it": "Vorrei un tavolo per due.", "pl": "Poproszę stolik dla dwóch osób." }] },
+      { "text": "Uwaga: „umiem” to nie *posso*, tylko *so*. *Posso* mówi, czy coś jest możliwe.", "examples": [{ "it": "So nuotare, ma oggi non posso.", "pl": "Umiem pływać, ale dziś nie mogę." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "inviti.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Mi dispiace, non ___ venire.", "pl": "Przykro mi, nie mogę przyjść.", "options": ["posso", "può", "puoi"], "answer": 0, "why": "„Ja mogę” to *posso*, z podwójnym *s*." },
+    { "id": "inviti.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Luca, ___ un caffè?", "pl": "Luca, chcesz kawę?", "options": ["vuoi", "vuole", "voglio"], "answer": 0, "why": "Do kogoś na ty mówisz *vuoi*, z końcówką *-i*." },
+    { "id": "inviti.e03", "type": "gap", "it": "Marta ___ lavorare domani.", "pl": "Marta musi jutro pracować.", "hint": "dovere", "answers": ["deve"], "why": "Przy „on” i „ona” *dovere* ma formę *deve*." },
+    { "id": "inviti.e04", "type": "listen", "it": "Mi dispiace, stasera devo lavorare.", "options": ["Przykro mi, dziś wieczorem muszę pracować.", "Przykro mi, jutro wieczorem muszę pracować.", "Przykro mi, dziś wieczorem chcę pracować."], "answer": 0, "why": "*Devo* znaczy „muszę”, a *stasera* to „dziś wieczorem”." },
+    { "id": "inviti.e05", "type": "gap", "it": "Noi ___ andare al mare.", "pl": "Chcemy jechać nad morze.", "hint": "volere", "answers": ["vogliamo"], "why": "„My” kończy się na *-iamo*: *vogliamo*." },
+    { "id": "inviti.e06", "type": "gap", "it": "Ragazzi, ___ venire alle otto?", "pl": "Chłopaki, możecie przyjść o ósmej?", "hint": "potere", "answers": ["potete"], "why": "Do kilku osób mówisz *potete*, czyli „wy możecie”." },
+    { "id": "inviti.e07", "type": "gap", "it": "I miei amici ___ tornare a casa.", "pl": "Moi przyjaciele muszą wracać do domu.", "hint": "dovere", "answers": ["devono", "debbono"], "why": "„Oni muszą” to *devono*, a akcent pada na pierwszą sylabę: DE-wo-no." },
+    { "id": "inviti.e08", "type": "choice", "q": "Która wersja jest poprawna?", "pl": "Muszę się uczyć.", "options": ["Devo studiare.", "Devo a studiare.", "Devo studio."], "answer": 0, "why": "Po *devo* stoi od razu bezokolicznik, bez przyimka i bez odmiany." },
+    { "id": "inviti.e09", "type": "choice", "q": "Mówisz, że umiesz pływać. Co pasuje?", "it": "___ nuotare.", "pl": "Umiem pływać.", "options": ["So", "Posso", "Devo"], "answer": 0, "why": "Umiejętność wyraża *so*, a *posso* znaczy tylko, że masz taką możliwość." },
+    { "id": "inviti.e10", "type": "order", "pl": "Chcesz iść ze mną do kina?", "words": ["Vuoi", "venire", "al", "cinema", "con", "me"], "answers": ["Vuoi venire al cinema con me", "Vuoi venire con me al cinema"], "why": "Gdy ktoś ma iść z tobą, Włoch mówi *venire*, a nie *andare*." },
+    { "id": "inviti.e11", "type": "translate", "pl": "Musimy poczekać.", "answers": ["Dobbiamo aspettare.", "Noi dobbiamo aspettare."], "needs": ["inviti.aspettare", "inviti.dovere"], "why": "„My musimy” to *dobbiamo*, a po nim od razu bezokolicznik." },
+    { "id": "inviti.e12", "type": "translate", "pl": "Dziś wieczorem nie mogę przyjść.", "answers": ["Stasera non posso venire.", "Non posso venire stasera.", "Questa sera non posso venire.", "Non posso venire questa sera.", "Stasera io non posso venire.", "Io stasera non posso venire.", "Io non posso venire stasera."], "needs": ["inviti.stasera", "inviti.potere", "inviti.venire"], "why": "*Non* stoi przed *posso*, a *venire* zostaje w bezokoliczniku." }
+  ],
+  "phrases": [
+    { "id": "inviti.f01", "it": ["Sei libero stasera?"], "pl": "Masz czas dziś wieczorem? (do mężczyzny)", "pron": "sej LI-be-ro sta-SE-ra" },
+    { "id": "inviti.f02", "it": ["Vuoi venire a cena da me?", "Vuoi venire da me a cena?"], "pl": "Chcesz przyjść do mnie na kolację?", "pron": "wuoj we-NI-re a CZE-na da me" },
+    { "id": "inviti.f03", "it": ["Sì, vengo volentieri!"], "pl": "Tak, chętnie przyjdę!", "pron": "si, WEN-go wo-len-TJE-ri" },
+    { "id": "inviti.f04", "it": ["Mi dispiace, sono occupato."], "pl": "Przykro mi, jestem zajęty.", "pron": "mi dis-PJA-cze, SO-no ok-ku-PA-to" },
+    { "id": "inviti.f05", "it": ["Domani non posso, devo lavorare."], "pl": "Jutro nie mogę, muszę pracować.", "pron": "do-MA-ni non POS-so, DE-wo la-wo-RA-re" },
+    { "id": "inviti.f06", "it": ["Possiamo fare sabato?"], "pl": "Możemy się umówić na sobotę?", "pron": "pos-SJA-mo FA-re SA-ba-to" }
+  ],
+  "dialogue": {
+    "id": "inviti.d01", "title": "Kolacja u Marca", "scene": "Dzwoni Elena i chce się z tobą umówić.",
+    "lines": [
+      { "who": "Elena", "it": "Ciao! Sei libero stasera?", "pl": "Cześć! Masz dziś wieczorem czas?" },
+      { "who": "Ty", "ty": true, "it": "No, mi dispiace. Devo lavorare.", "pl": "Nie, przykro mi. Muszę pracować." },
+      { "who": "Elena", "it": "Peccato! E domani? C'è una cena da Marco.", "pl": "Szkoda! A jutro? Jest kolacja u Marca." },
+      { "who": "Ty", "ty": true, "it": "Domani sì, volentieri! Posso portare il vino?", "pl": "Jutro tak, chętnie! Mogę przynieść wino?" },
+      { "who": "Elena", "it": "Certo! Ma devi venire alle otto in punto.", "pl": "Jasne! Ale musisz przyjść punkt ósma." },
+      { "who": "Ty", "ty": true, "it": "Va bene. Può venire anche mia sorella?", "pl": "Dobrze. Może przyjść też moja siostra?" },
+      { "who": "Elena", "it": "Sì, che bello! Volete venire in macchina con me?", "pl": "Tak, super! Chcecie jechać ze mną samochodem?" },
+      { "who": "Ty", "ty": true, "it": "No, grazie, possiamo prendere l'autobus.", "pl": "Nie, dziękuję, możemy pojechać autobusem." }
+    ]
+  }
+}

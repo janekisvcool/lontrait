@@ -1,0 +1,90 @@
+{
+  "id": "delegare", "order": 49, "level": "B2",
+  "title": "Zlecanie", "titleIt": "Lo faccio fare a qualcuno",
+  "goal": "Powiesz, że coś komuś zlecasz, na coś pozwalasz albo do czegoś kogoś zmuszasz.",
+  "words": [
+    { "id": "delegare.delegare", "it": ["delegare"], "pl": "delegować, przekazywać (zadania innym)", "pron": "de-le-GA-re", "ex": { "it": "Un buon capo sa delegare.", "pl": "Dobry szef umie delegować zadania." } },
+    { "id": "delegare.affidare", "it": ["affidare"], "pl": "powierzyć (komuś coś)", "pron": "af-fi-DA-re", "ex": { "it": "Mi hanno affidato un progetto importante.", "pl": "Powierzono mi ważny projekt." } },
+    { "id": "delegare.incarico", "it": ["l'incarico"], "g": "m", "pl": "zlecone zadanie, zlecenie", "pron": "lin-KA-ri-ko", "ex": { "it": "Ho accettato l'incarico senza pensarci.", "pl": "Przyjąłem zlecenie bez zastanowienia." } },
+    { "id": "delegare.sbrigare", "it": ["sbrigare"], "pl": "załatwić, uwinąć się z (czymś)", "pron": "zbri-GA-re", "ex": { "it": "Devo sbrigare due faccende in centro.", "pl": "Muszę załatwić dwie sprawy w centrum." }, "note": "*Sbrigarsi* znaczy „pospieszyć się”: *sbrigati!*" },
+    { "id": "delegare.faidate", "it": ["il fai da te", "il bricolage"], "g": "m", "pl": "majsterkowanie (robienie samemu w domu)", "pron": "il faj da TE", "ex": { "it": "Mio padre è un appassionato di fai da te.", "pl": "Mój ojciec uwielbia majsterkować." } },
+    { "id": "delegare.idraulico", "it": ["l'idraulico"], "g": "m", "pl": "hydraulik", "pron": "li-DRAU-li-ko", "ex": { "it": "L'idraulico arriva tra le otto e mezzogiorno.", "pl": "Hydraulik przyjdzie między ósmą a dwunastą." } },
+    { "id": "delegare.rubinetto", "it": ["il rubinetto"], "g": "m", "pl": "kran", "pron": "il ru-bi-NET-to", "ex": { "it": "Il rubinetto della cucina perde.", "pl": "Kran w kuchni cieknie." }, "note": "*Perdere* o kranie albo rurze znaczy „cieknąć”." },
+    { "id": "delegare.preventivo", "it": ["il preventivo"], "g": "m", "pl": "kosztorys, wycena (przed pracą)", "pron": "il pre-wen-TI-wo", "ex": { "it": "Prima di decidere, chiedi almeno due preventivi.", "pl": "Zanim zdecydujesz, poproś o co najmniej dwie wyceny." } },
+    { "id": "delegare.ristrutturazione", "it": ["la ristrutturazione"], "g": "f", "pl": "remont (mieszkania, budynku)", "pron": "la ri-strut-tu-ra-CJO-ne", "ex": { "it": "La ristrutturazione del bagno è durata tre mesi.", "pl": "Remont łazienki trwał trzy miesiące." } },
+    { "id": "delegare.manodopera", "it": ["la manodopera"], "g": "f", "pl": "robocizna; siła robocza", "pron": "la ma-no-DO-pe-ra", "ex": { "it": "I materiali costano poco, la manodopera tanto.", "pl": "Materiały kosztują mało, a robocizna dużo." } },
+    { "id": "delegare.consegnare", "it": ["consegnare"], "pl": "dostarczyć, oddać (gotową pracę, paczkę)", "pron": "kon-se-NIA-re", "ex": { "it": "Devo consegnare il lavoro entro lunedì.", "pl": "Muszę oddać pracę do poniedziałku." } },
+    { "id": "delegare.muratore", "it": ["il muratore"], "g": "m", "pl": "murarz, robotnik budowlany", "pron": "il mu-ra-TO-re", "ex": { "it": "I muratori cominciano alle sette.", "pl": "Robotnicy zaczynają o siódmej." } },
+    { "id": "delegare.attrezzo", "it": ["l'attrezzo", "l'utensile", "l'arnese"], "g": "m", "pl": "narzędzie (np. młotek)", "pron": "lat-TREC-co", "ex": { "it": "Per questo lavoro serve un attrezzo speciale.", "pl": "Do tej pracy potrzebne jest specjalne narzędzie." }, "note": "Skrzynka z narzędziami to *la cassetta degli attrezzi*." },
+    { "id": "delegare.collaboratore", "it": ["il collaboratore"], "g": "m", "pl": "współpracownik (ktoś z zespołu, często podwładny; nie „kolega z pracy”)", "pron": "il kol-la-bo-ra-TO-re", "ex": { "it": "Affida sempre i lavori più noiosi ai collaboratori.", "pl": "Najnudniejsze prace zawsze powierza współpracownikom." }, "note": "Kobieta to *la collaboratrice*." },
+    { "id": "delegare.costringere", "it": ["costringere", "costringere a", "obbligare", "obbligare a", "forzare"], "pl": "zmusić (do czegoś)", "pron": "ko-STRIN-dże-re", "ex": { "it": "Nessuno ti costringe a restare.", "pl": "Nikt cię nie zmusza, żebyś został." }, "note": "Imiesłów: *costretto*." },
+    { "id": "delegare.accordo", "it": ["mettersi d'accordo", "accordarsi", "concordare"], "pl": "dogadać się, uzgodnić (coś wspólnie)", "pron": "MET-ter-si dak-KOR-do", "ex": { "it": "Ci siamo messi d'accordo sul prezzo.", "pl": "Dogadaliśmy się co do ceny." } }
+  ],
+  "grammar": {
+    "title": "Fare riparare, lasciare parlare",
+    "points": [
+      { "text": "Po polsku mówisz „naprawiam samochód”, nawet gdy robi to mechanik. Po włosku trzeba to rozróżnić. *Fare* + bezokolicznik znaczy, że robi to ktoś inny, bo ty to zlecasz, prosisz albo każesz.", "examples": [{ "it": "Riparo la macchina.", "pl": "Naprawiam samochód. (sam, własnymi rękami)" }, { "it": "Faccio riparare la macchina.", "pl": "Oddaję samochód do naprawy." }] },
+      { "text": "Rzeczownik stoi po obu czasownikach, a zaimek przed *fare*. Wykonawcę wprowadza *a* albo *da*, w zaimku: *gli*, *le*, *glielo*.", "table": [["Faccio riparare la bici.", "Oddaję rower do naprawy."], ["La faccio riparare.", "Oddaję go do naprawy."], ["Faccio riparare la bici a Ugo.", "Zlecam Ugowi naprawę roweru."], ["Gliela faccio riparare.", "Zlecam mu to."], ["L'ho fatta riparare.", "Dałem go do naprawy."]] },
+      { "text": "*Farsi* + bezokolicznik: ktoś robi coś przy tobie albo dla ciebie. W czasach złożonych łączy się z *essere*.", "examples": [{ "it": "Mi sono fatto tagliare i capelli.", "pl": "Obciąłem włosy. (u fryzjera)" }, { "it": "Si è fatta accompagnare a casa da Luca.", "pl": "Poprosiła Lucę, żeby odprowadził ją do domu." }] },
+      { "text": "*Lasciare* + bezokolicznik znaczy „pozwolić”. Szyk jest taki sam jak przy *fare*, a w trybie rozkazującym zaimek doczepiasz: *lasciami*.", "examples": [{ "it": "I miei non mi lasciavano uscire la sera.", "pl": "Rodzice nie pozwalali mi wychodzić wieczorem." }, { "it": "Lasciami finire!", "pl": "Daj mi skończyć!" }] },
+      { "text": "Zamiast bezokolicznika po *lasciare* może stać *che* + congiuntivo. Znaczenie jest to samo, tylko zdanie jest nieco dłuższe.", "examples": [{ "it": "Lascia che ti aiuti.", "pl": "Pozwól, że ci pomogę." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "delegare.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Ho fatto ___ la macchina dal meccanico.", "pl": "Dałem samochód do naprawy u mechanika.", "options": ["riparata", "riparare", "riparando"], "answer": 1, "why": "Po *fare* w znaczeniu „zlecić” zawsze stoi bezokolicznik, także w czasie przeszłym." },
+    { "id": "delegare.e02", "type": "choice", "q": "Która wersja jest poprawna?", "it": "La lavatrice è rotta. ___ domani.", "pl": "Pralka jest zepsuta. Jutro oddam ją do naprawy.", "options": ["Faccio la riparare", "Faccio ripararla", "La faccio riparare"], "answer": 2, "why": "W konstrukcji z *fare* zaimek stoi przed *fare*, a nie przy bezokoliczniku." },
+    { "id": "delegare.e03", "type": "gap", "it": "Mi sono ___ tagliare i capelli.", "pl": "Obciąłem włosy u fryzjera.", "hint": "fare", "answers": ["fatto"], "why": "Gdy robi to przy tobie ktoś inny, używasz *farsi* + bezokolicznik, a *farsi* łączy się z *essere*." },
+    { "id": "delegare.e04", "type": "gap", "it": "___ parlare, per favore!", "pl": "Pozwól mi mówić, proszę!", "hint": "lasciare (tu)", "answers": ["Lasciami"], "why": "W trybie rozkazującym zaimek *mi* doczepiasz do końca czasownika." },
+    { "id": "delegare.e05", "type": "listen", "it": "Faccio controllare il preventivo a mia sorella.", "options": ["Daję siostrze kosztorys do sprawdzenia.", "Sprawdzam kosztorys mojej siostry.", "Siostra każe mi sprawdzić kosztorys."], "answer": 0, "why": "*Faccio* mówi, że to ja zlecam, a *a mia sorella* wskazuje, kto naprawdę sprawdza." },
+    { "id": "delegare.e06", "type": "gap", "it": "Il capo ___ ha fatto riscrivere la relazione.", "pl": "Szef kazał mu napisać raport od nowa.", "hint": "zaimek", "answers": ["gli"], "why": "Czasownik ma już dopełnienie (*la relazione*), więc wykonawca jest w celowniku: *gli*, a nie *lo*." },
+    { "id": "delegare.e07", "type": "choice", "q": "Kto kogo odprowadził?", "it": "Si è fatta accompagnare a casa da Luca.", "optLang": "pl", "options": ["Ona odprowadziła Lucę.", "Luca odprowadził ją.", "Luca i ona wrócili osobno."], "answer": 1, "why": "Przy *farsi* + bezokolicznik czynność wykonuje osoba po *da*, a podmiot tylko z niej korzysta." },
+    { "id": "delegare.e08", "type": "gap", "it": "I genitori non ___ uscire la sera.", "pl": "Rodzice nie pozwalają mu wychodzić wieczorem.", "hint": "zaimek + lasciare", "answers": ["lo lasciano"], "why": "*Uscire* nie ma dopełnienia, więc osoba jest w bierniku: *lo*; zaimek stoi przed *lasciare*." },
+    { "id": "delegare.e09", "type": "order", "pl": "Kazałem dzieciom posprzątać kuchnię.", "words": ["Ho", "fatto", "pulire", "la", "cucina", "ai", "bambini"], "answers": ["Ho fatto pulire la cucina ai bambini", "Ho fatto pulire ai bambini la cucina", "Ai bambini ho fatto pulire la cucina"], "why": "*Fatto* i bezokolicznik stoją obok siebie, a rzeczowniki dopiero po nich." },
+    { "id": "delegare.e10", "type": "rewrite", "q": "Zastąp zaimkami i umowę, i Marca.", "it": "Faccio tradurre il contratto a Marco.", "pl": "Zlecam Marcowi przetłumaczenie umowy.", "answers": ["Glielo faccio tradurre."], "why": "*Gli* + *lo* łączą się w *glielo*, a cały zaimek stoi przed *fare*." },
+    { "id": "delegare.e11", "type": "rewrite", "q": "Sam tego nie robisz: powiedz, że naprawę zlecasz hydraulikowi.", "it": "Riparo il rubinetto.", "pl": "Naprawiam kran.", "answers": ["Faccio riparare il rubinetto all'idraulico.", "Faccio riparare il rubinetto dall'idraulico.", "Faccio riparare all'idraulico il rubinetto.", "Faccio riparare dall'idraulico il rubinetto.", "Faccio riparare il rubinetto a un idraulico.", "Faccio riparare il rubinetto da un idraulico.", "Lo faccio riparare all'idraulico.", "Lo faccio riparare dall'idraulico."], "needs": ["delegare.idraulico", "delegare.rubinetto"], "why": "Odmieniasz tylko *fare*, a wykonawcę wprowadzasz przez *a* lub *da* z rodzajnikiem." },
+    { "id": "delegare.e12", "type": "translate", "pl": "Muszę oddać samochód do naprawy. (użyj: fare, riparare)", "answers": ["Devo far riparare la macchina.", "Devo fare riparare la macchina.", "Devo far riparare l'auto.", "Devo fare riparare l'auto."], "why": "*Devo riparare la macchina* znaczyłoby, że naprawisz go sam. Przed bezokolicznikiem *fare* zwykle skraca się do *far*." }
+  ],
+  "phrases": [
+    { "id": "delegare.f01", "it": ["Me ne occupo io, non ti preoccupare.", "Me ne occupo io, non preoccuparti."], "pl": "Ja się tym zajmę, nie martw się.", "pron": "me ne OK-ku-po I-o, non ti pre-ok-ku-PA-re" },
+    { "id": "delegare.f02", "it": ["Mi può fare un preventivo, per favore?", "Può farmi un preventivo, per favore?"], "pl": "Czy może mi pan zrobić wycenę?", "pron": "mi puo FA-re un pre-wen-TI-wo, per fa-WO-re" },
+    { "id": "delegare.f03", "it": ["Lasciami finire, poi parli tu."], "pl": "Daj mi skończyć, potem ty mówisz.", "pron": "LASZ-sza-mi fi-NI-re, poj PAR-li tu" },
+    { "id": "delegare.f04", "it": ["Fammi sapere appena puoi."], "pl": "Daj mi znać, jak tylko będziesz mógł.", "pron": "FAM-mi sa-PE-re ap-PE-na puoj" },
+    { "id": "delegare.f05", "it": ["Devo farmi tagliare i capelli."], "pl": "Muszę obciąć włosy. (u fryzjera)", "pron": "DE-wo FAR-mi ta-LJA-re i ka-PEL-li" },
+    { "id": "delegare.f06", "it": ["Non farmi aspettare troppo!"], "pl": "Nie każ mi czekać zbyt długo!", "pron": "non FAR-mi a-spet-TA-re TROP-po" }
+  ],
+  "reading": {
+    "id": "delegare.r01", "title": "L'uomo che delegava tutto",
+    "parts": [
+      { "it": "Mio zio Ettore ha una sola regola: non fare mai quello che può far fare a un altro.", "pl": "Mój wujek Ettore ma jedną zasadę: nigdy nie robić tego, co może zlecić komuś innemu." },
+      { "it": "Si fa preparare il caffè dalla moglie, si fa leggere il giornale dal nipote e fa annaffiare i fiori alla vicina.", "pl": "Kawę parzy mu żona, gazetę czyta mu wnuk, a kwiaty każe podlewać sąsiadce." },
+      { "it": "«Non sono pigro», spiega. «Lascio che ognuno scopra il proprio talento».", "pl": "„Nie jestem leniwy”, wyjaśnia. „Pozwalam, żeby każdy odkrył swój talent”." },
+      { "it": "L'anno scorso ha deciso di ristrutturare la cucina. Naturalmente non ha toccato neanche un martello.", "pl": "W zeszłym roku postanowił wyremontować kuchnię. Oczywiście nie tknął nawet młotka." },
+      { "it": "Ha chiesto un preventivo a cinque ditte, le ha messe in concorrenza e poi ha affidato tutto a un certo Gino, il più simpatico.", "pl": "Poprosił o wycenę pięć firm, kazał im ze sobą konkurować, a potem powierzył wszystko niejakiemu Ginowi, najsympatyczniejszemu." },
+      { "it": "Gino però aveva la stessa filosofia di mio zio: faceva fare i lavori al cugino, che a sua volta li faceva fare a un amico.", "pl": "Tyle że Gino wyznawał tę samą filozofię co wujek: robotę zlecał kuzynowi, który z kolei zlecał ją koledze." },
+      { "it": "Dopo tre mesi la cucina non era finita, il lavandino perdeva acqua e nessuno sapeva di chi fosse la colpa.", "pl": "Po trzech miesiącach kuchnia nie była skończona, zlew przeciekał i nikt nie wiedział, czyja to wina." },
+      { "it": "Una domenica mia zia, stanca di aspettare, ha aperto la cassetta degli attrezzi e ha riparato il lavandino da sola, in venti minuti.", "pl": "Pewnej niedzieli ciocia, zmęczona czekaniem, otworzyła skrzynkę z narzędziami i sama naprawiła zlew, w dwadzieścia minut." },
+      { "it": "Poi ha guardato mio zio e gli ha dato un grembiule. «Oggi», ha detto, «la cena la faccio fare a te».", "pl": "Potem spojrzała na wujka i dała mu fartuch. „Dzisiaj”, powiedziała, „kolację robisz ty”." },
+      { "it": "Abbiamo mangiato spaghetti scotti e senza sale. Erano buonissimi.", "pl": "Jedliśmy rozgotowane, niesolone spaghetti. Były przepyszne." }
+    ],
+    "questions": [
+      { "id": "delegare.q01", "q": "Perché la ristrutturazione non finiva mai?", "options": ["Perché mancavano i soldi.", "Perché ognuno faceva fare il lavoro a un altro.", "Perché la zia aveva cambiato idea."], "answer": 1, "why": "Gino zlecał pracę kuzynowi, a ten koledze: *a sua volta li faceva fare a un amico*." },
+      { "id": "delegare.q02", "q": "Chi ha riparato il lavandino?", "options": ["Gino.", "Il cugino di Gino.", "La zia."], "answer": 2, "why": "Ciocia zrobiła to *da sola*, czyli sama, w dwadzieścia minut." },
+      { "id": "delegare.q03", "q": "Perché gli spaghetti erano «buonissimi», secondo te?", "options": ["Perché per una volta lo zio aveva fatto qualcosa lui.", "Perché lo zio è un ottimo cuoco.", "Perché li aveva preparati la vicina."], "answer": 0, "why": "Makaron był rozgotowany i bez soli, więc nie chodzi o smak, tylko o to, że wujek wreszcie coś zrobił sam." }
+    ]
+  },
+  "dialogue": {
+    "id": "delegare.d01", "title": "Przeciekający kran", "scene": "Rozmawiasz ze współlokatorem Davidem. W łazience znowu cieknie woda.",
+    "lines": [
+      { "who": "Davide", "it": "Il rubinetto perde ancora. Lo riparo io stasera.", "pl": "Kran znowu cieknie. Naprawię go wieczorem." },
+      { "who": "Ty", "ty": true, "it": "Lascia stare! L'ultima volta hai allagato il bagno. Facciamolo riparare.", "pl": "Daj spokój! Ostatnim razem zalałeś łazienkę. Oddajmy to fachowcowi." },
+      { "who": "Davide", "it": "Ma l'idraulico ci fa pagare anche l'aria che respira!", "pl": "Ale hydraulik każe nam płacić nawet za powietrze, którym oddycha!" },
+      { "who": "Ty", "ty": true, "it": "Ne conosco uno onesto. Mi sono fatto dare il numero da Carla.", "pl": "Znam jednego uczciwego. Wziąłem numer od Carli." },
+      { "who": "Davide", "it": "Va bene, ma prima fagli fare un preventivo.", "pl": "Dobrze, ale najpierw niech zrobi wycenę." },
+      { "who": "Ty", "ty": true, "it": "Certo. E la padrona di casa? Le facciamo pagare la metà?", "pl": "Jasne. A właścicielka? Niech zapłaci połowę?" },
+      { "who": "Davide", "it": "Magari! Quella pretende l'affitto in anticipo e non ripara niente.", "pl": "Chciałoby się! Ona żąda czynszu z góry i niczego nie naprawia." },
+      { "who": "Ty", "ty": true, "it": "Lasciami provare. Con le buone maniere si ottiene tutto.", "pl": "Daj mi spróbować. Grzecznością można wszystko załatwić." },
+      { "who": "Davide", "it": "D'accordo, allora te ne occupi tu. Io metto un secchio sotto.", "pl": "Dobra, to ty się tym zajmij. Ja podstawię wiadro." },
+      { "who": "Ty", "ty": true, "it": "Perfetto. Questo sì che lo sai fare!", "pl": "Doskonale. To akurat potrafisz!" }
+    ]
+  }
+}

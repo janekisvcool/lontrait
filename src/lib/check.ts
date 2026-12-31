@@ -35,11 +35,11 @@ const ACCENT_PAIRS: Record<string, string> = {
 }
 
 /** Prawdziwe słowa, które łatwo pomylić z innymi; to nie literówki. */
-const CONFUSABLE = [
+const CONFUSABLE = new Set([
   'ano', 'anno', 'nono', 'nonno', 'pena', 'penna', 'sono', 'sonno', 'casa', 'cassa', 'capello', 'cappello', 'pesce', 'pesca', 'pesche',
   'sete', 'sette', 'carne', 'cane', 'pane', 'panne', 'vino', 'vicino', 'conto', 'canto', 'notte', 'note', 'tuta', 'tutta', 'caro', 'carro',
   'poi', 'puoi', 'può', 'dieci', 'dici', 'prendo', 'perdo', 'parlo', 'parto', 'bene', 'beve', 'dove', 'dopo', 'nove', 'neve', 'nuove',
-]
+])
 
 /** Formy „ja”, przed którymi wolno dodać lub pominąć *io*. */
 const FIRST_PERSON = new Set([
@@ -106,7 +106,7 @@ function compareToken(got: string, want: string, lexicon: Set<string>): TokenDif
 
   // Inne prawdziwe słowo albo literówka
   const allowed = w.length <= 3 ? 0 : w.length <= 7 ? 1 : 2
-  if (!lexicon.has(got) && !lexicon.has(g) && distance(g, w) <= allowed) return { verdict: 'warn', message: `Literówka: *${want}*.` }
+  if (![got, g].some((x) => lexicon.has(x) || CONFUSABLE.has(x)) && distance(g, w) <= allowed) return { verdict: 'warn', message: `Literówka: *${want}*.` }
   return { verdict: 'wrong', message: `Zamiast *${got}* powinno być *${want}*.` }
 }
 
@@ -155,11 +155,11 @@ function withPronoun(answer: string): string[] {
   return [answer]
 }
 
-export function checkAnswer(input: string, accepted: string[], knownWords: Iterable<string> = []): CheckResult {
+export function checkAnswer(input: string, accepted: string[], knownWords: Iterable<string> = new Set()): CheckResult {
   const got = tokens(input)
   const canonical = accepted[0]!
   if (!got.length) return { verdict: 'wrong', correct: canonical, messages: ['Nic nie wpisano.'] }
-  const lexicon = new Set([...CONFUSABLE, ...knownWords])
+  const lexicon = knownWords instanceof Set ? knownWords as Set<string> : new Set(knownWords)
   let best: (Aligned & { answer: string }) | undefined
   for (const base of accepted) for (const answer of withPronoun(base)) {
     const r = align(got, tokens(answer), lexicon)

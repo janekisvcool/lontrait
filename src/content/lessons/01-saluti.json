@@ -23,7 +23,7 @@
       { "text": "Czasownik *essere* znaczy „być”. Na początek wystarczą trzy formy.", "table": [["io sono", "jestem"], ["tu sei", "jesteś"], ["lui / lei è", "on / ona jest"]] },
       { "text": "Tak jak po polsku, słowo „ja” czy „ty” zwykle pomijasz. Sama forma mówi, o kogo chodzi.", "examples": [{ "it": "Sono Marco.", "pl": "Jestem Marco." }, { "it": "Sei Anna?", "pl": "Jesteś Anna?" }] },
       { "text": "Uważaj na akcent: *è* znaczy „jest”, a *e* znaczy „i”.", "examples": [{ "it": "Lui è Luca e lei è Sara.", "pl": "On to Luca, a ona to Sara." }] },
-      { "text": "Do pana lub pani mówisz *Lei* i używasz formy *è*.", "examples": [{ "it": "Lei è il signor Rossi?", "pl": "Czy pan to pan Rossi?" }] }
+      { "text": "Do pana lub pani mówisz *Lei* i używasz formy *è*.", "examples": [{ "it": "Lei è il signor Rossi?", "pl": "Czy mam przyjemność z panem Rossim?" }] }
     ]
   },
   "exercises": [

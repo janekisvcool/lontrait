@@ -17,12 +17,13 @@ describe('lekcje', () => {
   const lessons = raw.map((r) => r.data as Lesson)
 
   it('identyfikatory i kolejność się nie powtarzają', () => {
-    const ids = lessons.flatMap((l) => [l.id, l.dialogue.id, ...l.words.map((w) => w.id), ...l.exercises.map((e) => e.id), ...l.phrases.map((p) => p.id)])
+    const ids = lessons.flatMap((l) => [l.id, l.dialogue.id, ...l.words.map((w) => w.id), ...l.exercises.map((e) => e.id), ...l.phrases.map((p) => p.id), ...(l.reading ? [l.reading.id, ...l.reading.questions.map((q) => q.id)] : [])])
     expect(ids.filter((x, i) => ids.indexOf(x) !== i)).toEqual([])
     expect(lessons.map((l) => l.order).sort((a, b) => a - b)).toEqual(lessons.map((_, i) => i + 1))
   })
 
-  it.each(lessons)('$id: treść jest spójna', (l) => {
+  it.each(raw)('$f: treść jest spójna', ({ data }) => {
+    const l = data as Lesson
     const ownWords = new Set(l.words.map((w) => w.id))
     for (const w of l.words) {
       const startsWithArticle = /^(il |lo |la |l'|i |gli |le )/.test(w.it[0]!)
@@ -43,6 +44,10 @@ describe('lekcje', () => {
       if ('answers' in e) for (const a of e.answers) expect(checkAnswer(a, e.answers).verdict, `${e.id}: ${a}`).toBe('ok')
     }
     expect(l.dialogue.lines.some((x) => x.ty)).toBe(true)
+    if (!['A0', 'A1'].includes(l.level)) expect(l.reading, 'od A2 potrzebny jest tekst').toBeDefined()
+    for (const x of [...l.words.flatMap((w) => [w.ex.it, ...w.it]), ...l.phrases.flatMap((p) => p.it), ...l.dialogue.lines.map((d) => d.it), ...(l.reading?.parts.map((p) => p.it) ?? [])]) {
+      expect(x, 'włoski bez gwiazdek i bez polskich liter').not.toMatch(/[*ąćęłńśźż_]/i)
+    }
   })
 
   it('gwiazdki wokół włoskiego są zawsze parzyste', () => {

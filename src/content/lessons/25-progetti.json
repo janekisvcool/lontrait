@@ -1,0 +1,81 @@
+{
+  "id": "progetti", "order": 25, "level": "A2",
+  "title": "Plany na przyszłość", "titleIt": "I progetti",
+  "goal": "Opowiesz o swoich planach i obiecasz, że coś zrobisz.",
+  "words": [
+    { "id": "progetti.progetto", "it": ["il progetto", "il piano"], "g": "m", "pl": "plan, projekt", "pron": "il pro-DŻET-to", "ex": { "it": "Quali sono i tuoi progetti per l'estate?", "pl": "Jakie masz plany na lato?" } },
+    { "id": "progetti.trasferirsi", "it": ["trasferirsi", "traslocare", "cambiare casa"], "pl": "przeprowadzić się", "pron": "tras-fe-RIR-si", "ex": { "it": "Mia sorella si trasferisce a Milano.", "pl": "Moja siostra przeprowadza się do Mediolanu." }, "note": "*Trasferirsi* to przenieść się do innego miasta, *traslocare* to przewieźć rzeczy do nowego mieszkania." },
+    { "id": "progetti.diventare", "it": ["diventare"], "pl": "stać się, zostać (kimś)", "pron": "di-wen-TA-re", "ex": { "it": "Luca vuole diventare medico.", "pl": "Luca chce zostać lekarzem." }, "note": "Czas przeszły z *essere*: *è diventato medico*." },
+    { "id": "progetti.laurearsi", "it": ["laurearsi"], "pl": "ukończyć studia", "pron": "lau-re-AR-si", "ex": { "it": "Mi sono laureato a Cracovia.", "pl": "Ukończyłem studia w Krakowie." }, "note": "Dyplom ukończenia studiów to *la laurea*." },
+    { "id": "progetti.sposarsi", "it": ["sposarsi"], "pl": "pobrać się, wziąć ślub", "pron": "spo-ZAR-si", "ex": { "it": "Anna e Marco si sposano a giugno.", "pl": "Anna i Marco pobierają się w czerwcu." } },
+    { "id": "progetti.lavoro", "it": ["cambiare lavoro"], "pl": "zmienić pracę", "pron": "kam-BJA-re la-WO-ro", "ex": { "it": "Voglio cambiare lavoro.", "pl": "Chcę zmienić pracę." }, "note": "Bez rodzajnika, tak jak *cambiare casa*." },
+    { "id": "progetti.risparmiare", "it": ["risparmiare"], "pl": "oszczędzać", "pron": "ris-par-MJA-re", "ex": { "it": "Risparmio cento euro al mese.", "pl": "Oszczędzam sto euro miesięcznie." } },
+    { "id": "progetti.imparare", "it": ["imparare"], "pl": "nauczyć się", "pron": "im-pa-RA-re", "ex": { "it": "Voglio imparare a cucinare.", "pl": "Chcę nauczyć się gotować." }, "note": "Przed bezokolicznikiem stoi *a*: *imparare a fare qualcosa*." },
+    { "id": "progetti.smettere", "it": ["smettere"], "pl": "przestać, rzucić (nałóg)", "pron": "ZMET-te-re", "ex": { "it": "Mio padre ha smesso di fumare.", "pl": "Mój ojciec rzucił palenie." }, "note": "Przed bezokolicznikiem stoi *di*: *smettere di fumare*." },
+    { "id": "progetti.promettere", "it": ["promettere"], "pl": "obiecywać", "pron": "pro-MET-te-re", "ex": { "it": "Ti prometto di studiare di più.", "pl": "Obiecuję ci, że będę się więcej uczyć." }, "note": "Przed bezokolicznikiem stoi *di*. Czas przeszły: *ho promesso*." },
+    { "id": "progetti.settimana", "it": ["la settimana prossima", "la prossima settimana"], "g": "f", "pl": "przyszły tydzień, w przyszłym tygodniu", "pron": "la set-ti-MA-na PROS-si-ma", "ex": { "it": "La settimana prossima sono in ferie.", "pl": "W przyszłym tygodniu mam urlop." }, "note": "„W przyszłym tygodniu” po włosku bez przyimka. Podobnie *l'anno prossimo*, w przyszłym roku." },
+    { "id": "progetti.fra", "it": ["fra un anno", "tra un anno"], "pl": "za rok", "pron": "fra un AN-no", "ex": { "it": "Fra un anno finisco l'università.", "pl": "Za rok kończę studia." }, "note": "*Fra* i *tra* znaczą to samo." },
+    { "id": "progetti.forse", "it": ["forse", "magari"], "pl": "może, być może", "pron": "FOR-se", "ex": { "it": "Forse ho una soluzione.", "pl": "Może mam rozwiązanie." } },
+    { "id": "progetti.ungiorno", "it": ["un giorno"], "pl": "kiedyś (w przyszłości), pewnego dnia", "pron": "un DŻOR-no", "ex": { "it": "Un giorno voglio vedere la Sicilia.", "pl": "Kiedyś chcę zobaczyć Sycylię." } }
+  ],
+  "grammar": {
+    "title": "Czas przyszły: futuro semplice",
+    "points": [
+      { "text": "Odetnij końcowe *-e* od bezokolicznika i dodaj *-ò, -ai, -à, -emo, -ete, -anno*. Uwaga: w czasownikach na *-are* litera *a* zmienia się w *e*: *parlare*, ale *parlerò*.", "table": [["io parlerò, prenderò, dormirò", "będę mówić, wezmę, będę spać"], ["tu parlerai, prenderai, dormirai", "będziesz mówić, weźmiesz, będziesz spać"], ["lui / lei parlerà, prenderà, dormirà", "będzie mówić, weźmie, będzie spać"], ["noi parleremo, prenderemo, dormiremo", "będziemy mówić, weźmiemy, będziemy spać"], ["voi parlerete, prenderete, dormirete", "będziecie mówić, weźmiecie, będziecie spać"], ["loro parleranno, prenderanno, dormiranno", "będą mówić, wezmą, będą spać"]] },
+      { "text": "Włoski ma jedną formę na „będę robić” i „zrobię”.", "examples": [{ "it": "Domani scriverò a Giulia.", "pl": "Jutro napiszę do Giulii." }, { "it": "Domani scriverò tutto il giorno.", "pl": "Jutro będę pisać cały dzień." }] },
+      { "text": "Najczęstsze czasowniki mają krótszy rdzeń. Końcówki są zawsze te same.", "table": [["essere, fare, stare: sarò, farò, starò", "będę, zrobię, zostanę"], ["avere, andare: avrò, andrò", "będę mieć, pójdę"], ["dovere, potere: dovrò, potrò", "będę musieć, będę móc"], ["vedere, vivere: vedrò, vivrò", "zobaczę, będę żyć"], ["venire, volere: verrò, vorrò", "przyjdę, będę chcieć"]] },
+      { "text": "Pisownia pilnuje wymowy: *pagare* i *cercare* dostają *h*, a *mangiare* i *cominciare* tracą *i*.", "examples": [{ "it": "Pagherò io e poi cercherò un taxi.", "pl": "Ja zapłacę, a potem poszukam taksówki." }, { "it": "Mangeremo alle otto.", "pl": "Zjemy o ósmej." }] },
+      { "text": "O bliskich, pewnych planach Włosi często mówią w czasie teraźniejszym: *domani parto*. *Futuro* pasuje do obietnic, prognoz i dalszych planów. Po *quando* używaj go tak jak po polsku.", "examples": [{ "it": "Quando arriverò, ti chiamerò.", "pl": "Kiedy przyjadę, zadzwonię do ciebie." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "progetti.e01", "type": "choice", "q": "Która forma jest poprawna?", "it": "Domani ___ a mia madre.", "pl": "Jutro zadzwonię do mamy.", "options": ["telefonerò", "telefonarò", "telefonerà"], "answer": 0, "why": "W czasownikach na *-are* *a* zmienia się w *e*, a końcówka przy *io* to *-ò*." },
+    { "id": "progetti.e02", "type": "choice", "q": "Która forma jest poprawna?", "it": "Noi ___ a Bologna.", "pl": "Będziemy mieszkać w Bolonii.", "options": ["vivremo", "viveremo", "vivranno"], "answer": 0, "why": "*Vivere* ma skrócony rdzeń *vivr-*, a przy *noi* końcówka to *-emo*." },
+    { "id": "progetti.e03", "type": "gap", "it": "Fra un anno Marta ___ medico.", "pl": "Za rok Marta zostanie lekarką.", "hint": "diventare", "answers": ["diventerà"], "why": "*Diventare* zmienia *a* w *e*, a przy *lei* końcówka to *-à* z akcentem." },
+    { "id": "progetti.e04", "type": "gap", "it": "Dopo il viaggio voi ___ stanchi.", "pl": "Po podróży będziecie zmęczeni.", "hint": "essere", "answers": ["sarete"], "why": "*Essere* ma w futuro rdzeń *sar-*, do którego przy *voi* dodajesz *-ete*." },
+    { "id": "progetti.e05", "type": "listen", "it": "Quando arriverò a Roma, ti chiamerò.", "options": ["Kiedy przyjadę do Rzymu, zadzwonię do ciebie.", "Kiedy przyjedziesz do Rzymu, zadzwoń do mnie.", "Kiedy przyjechałem do Rzymu, zadzwoniłem do ciebie."], "answer": 0, "why": "Końcówka *-ò* w *arriverò* i *chiamerò* oznacza „ja” w przyszłości." },
+    { "id": "progetti.e06", "type": "choice", "q": "Która forma jest poprawna?", "it": "Stasera ___ io.", "pl": "Dziś wieczorem ja zapłacę.", "options": ["pagherò", "pagerò", "pagarò"], "answer": 0, "why": "Bez *h* litera *g* przed *e* brzmiałaby jak „dż”, dlatego piszemy *pagherò*." },
+    { "id": "progetti.e07", "type": "gap", "it": "Un giorno loro ___ una casa al mare.", "pl": "Kiedyś będą mieć dom nad morzem.", "hint": "avere", "answers": ["avranno"], "why": "*Avere* skraca się do *avr-*, a przy *loro* końcówka to *-anno*." },
+    { "id": "progetti.e08", "type": "gap", "it": "Domenica noi ___ al mare.", "pl": "W niedzielę pojedziemy nad morze.", "hint": "andare (futuro)", "answers": ["andremo"], "why": "*Andare* ma w futuro krótszy rdzeń *andr-*." },
+    { "id": "progetti.e09", "type": "order", "pl": "Za dwa miesiące zmienię pracę.", "words": ["Fra", "due", "mesi", "cambierò", "lavoro"], "answers": ["Fra due mesi cambierò lavoro.", "Cambierò lavoro fra due mesi."], "why": "„Za” w znaczeniu czasu to *fra* albo *tra*, a *cambiare lavoro* nie ma rodzajnika." },
+    { "id": "progetti.e10", "type": "rewrite", "q": "Przepisz to jako obietnicę na przyszłość (futuro).", "it": "Non fumo più e vado in palestra.", "pl": "Nie będę więcej palić i będę chodzić na siłownię.", "answers": ["Non fumerò più e andrò in palestra."], "why": "*Fumare* zmienia *a* w *e*, a *andare* ma skrócony rdzeń *andr-*." },
+    { "id": "progetti.e11", "type": "translate", "pl": "Zrobię to jutro. (futuro)", "answers": ["Lo farò domani.", "Domani lo farò.", "Io lo farò domani."], "why": "*Fare* ma w futuro formę *farò*, a zaimek *lo* stoi przed czasownikiem." },
+    { "id": "progetti.e12", "type": "translate", "pl": "Za rok przeprowadzimy się do Włoch. (trasferirsi, futuro)", "answers": ["Fra un anno ci trasferiremo in Italia.", "Tra un anno ci trasferiremo in Italia.", "Ci trasferiremo in Italia fra un anno.", "Ci trasferiremo in Italia tra un anno."], "needs": ["progetti.trasferirsi", "progetti.fra"], "why": "Czasownik jest zwrotny, więc przy *noi* przed nim stoi *ci*, a do kraju jedziesz z *in*." }
+  ],
+  "phrases": [
+    { "id": "progetti.f01", "it": ["Che progetti hai per l'estate?", "Quali sono i tuoi progetti per l'estate?"], "pl": "Jakie masz plany na lato?", "pron": "ke pro-DŻET-ti aj per les-TA-te" },
+    { "id": "progetti.f02", "it": ["Un giorno vivrò in Italia."], "pl": "Kiedyś będę mieszkać we Włoszech.", "pron": "un DŻOR-no wi-WRO in i-TA-lja" },
+    { "id": "progetti.f03", "it": ["Ti chiamerò quando arriverò.", "Quando arriverò, ti chiamerò."], "pl": "Zadzwonię do ciebie, kiedy przyjadę.", "pron": "ti kja-me-RO KUAN-do ar-ri-we-RO" },
+    { "id": "progetti.f04", "it": ["L'anno prossimo cambierò lavoro."], "pl": "W przyszłym roku zmienię pracę.", "pron": "LAN-no PROS-si-mo kam-bje-RO la-WO-ro" },
+    { "id": "progetti.f05", "it": ["Vedremo!"], "pl": "Zobaczymy!", "pron": "we-DRE-mo" },
+    { "id": "progetti.f06", "it": ["Andrà tutto bene."], "pl": "Wszystko będzie dobrze.", "pron": "an-DRA TUT-to BE-ne" }
+  ],
+  "dialogue": {
+    "id": "progetti.d01", "title": "Co po studiach?", "scene": "Rozmawiasz z Giulią o planach na przyszły rok.",
+    "lines": [
+      { "who": "Giulia", "it": "Allora, che progetti hai per l'anno prossimo?", "pl": "No i jakie masz plany na przyszły rok?" },
+      { "who": "Ty", "ty": true, "it": "Mi trasferirò a Bologna! Comincerò un nuovo lavoro.", "pl": "Przeprowadzę się do Bolonii! Zacznę nową pracę." },
+      { "who": "Giulia", "it": "Che bella notizia! E dove abiterai?", "pl": "Co za dobra wiadomość! A gdzie będziesz mieszkać?" },
+      { "who": "Ty", "ty": true, "it": "Non lo so ancora. Forse all'inizio starò da un amico.", "pl": "Jeszcze nie wiem. Może na początku zatrzymam się u kolegi." },
+      { "who": "Giulia", "it": "Fra un anno parlerai italiano benissimo!", "pl": "Za rok będziesz świetnie mówić po włosku!" },
+      { "who": "Ty", "ty": true, "it": "Vedremo! E tu, che cosa farai dopo la laurea?", "pl": "Zobaczymy! A ty co zrobisz po studiach?" },
+      { "who": "Giulia", "it": "Io e Matteo ci sposeremo a settembre. Verrai al matrimonio?", "pl": "Ja i Matteo pobierzemy się we wrześniu. Przyjedziesz na ślub?" },
+      { "who": "Ty", "ty": true, "it": "Certo, ci sarò. Promesso!", "pl": "Jasne, będę. Obiecuję!" }
+    ]
+  },
+  "reading": {
+    "id": "progetti.r01", "title": "La lista",
+    "parts": [
+      { "it": "Il 31 dicembre ho scritto una lista: «L'anno prossimo mi alzerò alle sei e andrò a correre. Risparmierò cento euro al mese. Non mangerò più dolci e imparerò a suonare la chitarra.»", "pl": "31 grudnia napisałem listę: „W przyszłym roku będę wstawać o szóstej i biegać. Będę oszczędzać sto euro miesięcznie. Nie będę już jeść słodyczy i nauczę się grać na gitarze”." },
+      { "it": "Il primo gennaio mi sono alzato alle undici. Pioveva e non sono andato a correre.", "pl": "Pierwszego stycznia wstałem o jedenastej. Padało i nie poszedłem biegać." },
+      { "it": "A pranzo mia madre ha portato una torta al cioccolato. Era buonissima.", "pl": "Na obiad mama przyniosła tort czekoladowy. Był przepyszny." },
+      { "it": "Il 2 gennaio ho comprato una chitarra molto bella. Costava trecento euro.", "pl": "2 stycznia kupiłem bardzo ładną gitarę. Kosztowała trzysta euro." },
+      { "it": "Ieri ho trovato la lista in un libro e ho cambiato solo due parole. Adesso comincia così: «Un giorno mi alzerò alle sei…»", "pl": "Wczoraj znalazłem tę listę w książce i zmieniłem tylko dwa słowa. Teraz zaczyna się tak: „Kiedyś będę wstawać o szóstej…”." }
+    ],
+    "questions": [
+      { "id": "progetti.q01", "q": "Dlaczego 1 stycznia autor nie poszedł biegać?", "options": ["Bo wstał późno i padał deszcz.", "Bo był chory.", "Bo był na obiedzie u mamy."], "answer": 0, "why": "W tekście: *mi sono alzato alle undici. Pioveva*." },
+      { "id": "progetti.q02", "q": "Któremu postanowieniu zaszkodził zakup gitary?", "options": ["Oszczędzaniu pieniędzy.", "Rezygnacji ze słodyczy.", "Porannemu wstawaniu."], "answer": 0, "why": "Miał odkładać sto euro miesięcznie, a na gitarę wydał od razu trzysta." },
+      { "id": "progetti.q03", "q": "Co znaczy zmiana na końcu listy?", "options": ["Autor odkłada postanowienia na bliżej nieokreśloną przyszłość.", "Autor dotrzymał wszystkich postanowień.", "Autor zaczyna od jutra."], "answer": 0, "why": "*Un giorno* znaczy „kiedyś”, a to dużo mniej konkretne niż *l'anno prossimo*." }
+    ]
+  }
+}

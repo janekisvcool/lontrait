@@ -9,7 +9,7 @@
     { "id": "ristorante.vino", "it": ["il vino"], "g": "m", "pl": "wino", "pron": "il WI-no", "ex": { "it": "Il vino rosso è buono.", "pl": "Czerwone wino jest dobre." } },
     { "id": "ristorante.pane", "it": ["il pane"], "g": "m", "pl": "chleb", "pron": "il PA-ne", "ex": { "it": "Ancora pane?", "pl": "Jeszcze chleba?" } },
     { "id": "ristorante.pesce", "it": ["il pesce"], "g": "m", "pl": "ryba", "pron": "il PE-sze", "ex": { "it": "Per me il pesce.", "pl": "Dla mnie ryba." } },
-    { "id": "ristorante.carne", "it": ["la carne"], "g": "f", "pl": "mięso", "pron": "la KAR-ne", "ex": { "it": "Non mangio la carne.", "pl": "Nie jem mięsa." } },
+    { "id": "ristorante.carne", "it": ["la carne"], "g": "f", "pl": "mięso", "pron": "la KAR-ne", "ex": { "it": "Non mangio carne.", "pl": "Nie jem mięsa." } },
     { "id": "ristorante.verdure", "it": ["le verdure", "la verdura"], "g": "f", "plural": true, "pl": "warzywa", "pron": "le wer-DU-re", "ex": { "it": "Le verdure sono fresche.", "pl": "Warzywa są świeże." }, "note": "*La verdura* i *le verdure* znaczą „warzywa”. Obie formy są dobre." },
     { "id": "ristorante.dolce", "it": ["il dolce"], "g": "m", "pl": "deser", "pron": "il DOL-cze", "ex": { "it": "Prendiamo il dolce?", "pl": "Bierzemy deser?" } },
     { "id": "ristorante.prendo", "it": ["prendo", "io prendo"], "pl": "biorę", "pron": "PREN-do", "ex": { "it": "Prendo la pasta.", "pl": "Biorę makaron." }, "note": "Tak zamawia się w restauracji." },
@@ -19,7 +19,7 @@
   "grammar": {
     "title": "Il, lo, la i liczba mnoga",
     "points": [
-      { "text": "Gdy wiadomo, o którą rzecz chodzi, używasz rodzajnika określonego. Każdy ma swoją formę w liczbie mnogiej.", "table": [["il → i", "męski: il vino, i vini"], ["lo → gli", "męski przed z, s + spółgłoska: lo studente, gli studenti"], ["l' → gli", "męski przed samogłoską: l'amico, gli amici"], ["la → le", "żeński: la pizza, le pizze"], ["l' → le", "żeński przed samogłoską: l'amica, le amiche"]] },
+      { "text": "Gdy wiadomo, o którą rzecz chodzi, używasz rodzajnika określonego. Każdy ma swoją formę w liczbie mnogiej.", "table": [["il → i", "męski: il vino, i vini"], ["lo → gli", "męski przed z, gn, ps, s + spółgłoska: lo studente, gli studenti"], ["l' → gli", "męski przed samogłoską: l'amico, gli amici"], ["la → le", "żeński: la pizza, le pizze"], ["l' → le", "żeński przed samogłoską: l'amica, le amiche"]] },
       { "text": "Końcówki w liczbie mnogiej: *-o* zmienia się w *-i*, *-a* w *-e*, a *-e* w *-i*.", "examples": [{ "it": "il tavolo, i tavoli", "pl": "stolik, stoliki" }, { "it": "la pizza, le pizze", "pl": "pizza, pizze" }, { "it": "il dolce, i dolci", "pl": "deser, desery" }] },
       { "text": "Porównaj: *un vino* to jakieś wino, a *il vino* to konkretne wino albo wino w ogóle.", "examples": [{ "it": "Vorrei un vino. Il vino è buono.", "pl": "Chciałbym jakieś wino. To wino jest dobre." }] }
     ]
@@ -33,7 +33,7 @@
     { "id": "ristorante.e06", "type": "gap", "it": "la pizza → le ___", "pl": "pizza → pizze", "answers": ["pizze"], "why": "W rodzaju żeńskim *-a* zmienia się w *-e*." },
     { "id": "ristorante.e07", "type": "gap", "it": "___ amici di Marco sono qui.", "pl": "Przyjaciele Marca są tutaj.", "hint": "rodzajnik", "answers": ["Gli"], "why": "Przed samogłoską w liczbie mnogiej męskiej stoi *gli*." },
     { "id": "ristorante.e08", "type": "order", "pl": "Dla mnie ryba i warzywa.", "words": ["Per", "me", "il", "pesce", "e", "le", "verdure"], "answers": ["Per me il pesce e le verdure", "Per me le verdure e il pesce"], "why": "Każdy rzeczownik ma swój rodzajnik: *il pesce*, *le verdure*." },
-    { "id": "ristorante.e09", "type": "translate", "pl": "Poproszę stolik dla dwóch osób.", "answers": ["Un tavolo per due, per favore.", "Un tavolo per due persone, per favore.", "Vorrei un tavolo per due, per favore.", "Vorrei un tavolo per due.", "Vorrei un tavolo per due persone.", "Per favore, un tavolo per due."], "needs": ["ristorante.tavolo"], "why": "Chodzi o jakikolwiek stolik, więc *un tavolo*." },
+    { "id": "ristorante.e09", "type": "translate", "pl": "Poproszę stolik dla dwóch osób.", "answers": ["Un tavolo per due, per favore.", "Un tavolo per due persone, per favore.", "Vorrei un tavolo per due, per favore.", "Vorrei un tavolo per due.", "Vorrei un tavolo per due persone.", "Per favore, un tavolo per due persone.", "Per favore, un tavolo per due."], "needs": ["ristorante.tavolo"], "why": "Chodzi o jakikolwiek stolik, więc *un tavolo*." },
     { "id": "ristorante.e10", "type": "translate", "pl": "Biorę rybę.", "answers": ["Prendo il pesce."], "needs": ["ristorante.prendo", "ristorante.pesce"], "why": "Zamawiasz konkretne danie z karty, więc *il pesce*." },
     { "id": "ristorante.e11", "type": "translate", "pl": "Wino jest dobre.", "answers": ["Il vino è buono."], "needs": ["ristorante.vino", "ristorante.buono"], "why": "*Vino* jest męskie, więc *il vino* i *buono*." }
   ],

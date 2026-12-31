@@ -22,6 +22,7 @@
       { "text": "*Avere* znaczy „mieć”. Litery *h* się nie wymawia.", "table": [["io ho", "mam"], ["tu hai", "masz"], ["lui / lei ha", "ma"], ["noi abbiamo", "mamy"], ["voi avete", "macie"], ["loro hanno", "mają"]] },
       { "text": "Przed „mój” i „twój” zwykle stoi rodzajnik.", "table": [["il mio, la mia", "mój, moja"], ["il tuo, la tua", "twój, twoja"], ["il suo, la sua", "jego albo jej"]], "examples": [{ "it": "il mio amico, la tua casa", "pl": "mój przyjaciel, twój dom" }] },
       { "text": "Wyjątek: jedna osoba z rodziny. Wtedy rodzajnik znika.", "examples": [{ "it": "mia madre, tuo fratello", "pl": "moja matka, twój brat" }] },
+      { "text": "Dwie uwagi: przy *loro* („ich”) rodzajnik zostaje, a przy pieszczotliwym *mamma* i *papà* można go dodać.", "examples": [{ "it": "il loro fratello, la mia mamma", "pl": "ich brat, moja mama" }] },
       { "text": "W liczbie mnogiej rodzajnik wraca.", "examples": [{ "it": "i miei fratelli, le mie sorelle", "pl": "moi bracia, moje siostry" }] },
       { "text": "Wiek podajesz z *avere*, tak jak po polsku.", "examples": [{ "it": "Quanti anni hai?", "pl": "Ile masz lat?" }] }
     ]

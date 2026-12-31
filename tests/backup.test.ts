@@ -6,7 +6,7 @@ import { newSession } from '../src/lib/session'
 import { emptyState } from '../src/lib/state'
 
 const now = Date.now()
-let st = { ...emptyState(), session: newSession(emptyState(), lessons, now, true) }
+let st = { ...emptyState(), session: newSession(emptyState(), lessons, now) }
 for (let i = 0; i < 25; i++) st = advance(st, i % 5 ? 'ok' : 'wrong', now) as typeof st
 
 describe('kopia', () => {

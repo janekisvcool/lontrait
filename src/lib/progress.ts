@@ -29,6 +29,7 @@ export function applyOutcome(st: AppState, step: Step, verdict: Verdict, now: nu
     case 'grammar': s.grammar = { ...s.grammar, [step.id]: s.grammar[step.id] ?? now }; break
     case 'repeat': s.spoken = { ...s.spoken, [step.id]: (s.spoken[step.id] ?? 0) + 1 }; break
     case 'dialogue': s.dialogues = { ...s.dialogues, [step.id]: now }; break
+    case 'text': s.texts = { ...s.texts, [step.id]: now }; break
     case 'newWord': case 'hear': break
   }
   const key = dayKey(now), day = s.days[key] ?? emptyDay(), p = pillarOf(step)
@@ -61,4 +62,15 @@ export function advance(st: AppState, verdict: Verdict, now: number): AppState {
 export function addSeconds(st: AppState, sec: number, now: number): AppState {
   const key = dayKey(now), day = st.days[key] ?? emptyDay()
   return { ...st, days: { ...st.days, [key]: { ...day, sec: day.sec + sec } }, session: st.session && { ...st.session, sec: st.session.sec + sec } }
+}
+
+export function addSounds(st: AppState, sounds: { s: string; bad: boolean }[]): AppState {
+  const all = { ...st.sounds }
+  for (const x of sounds) {
+    const o = all[x.s] ?? { n: 0, bad: 0 }
+    // Starsze próby stopniowo tracą znaczenie, żeby było widać poprawę.
+    const old = o.n >= 40 ? { n: Math.round(o.n / 2), bad: Math.round(o.bad / 2) } : o
+    all[x.s] = { n: old.n + 1, bad: old.bad + (x.bad ? 1 : 0) }
+  }
+  return { ...st, sounds: all }
 }

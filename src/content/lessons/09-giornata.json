@@ -10,7 +10,7 @@
     { "id": "giornata.dormo", "it": ["dormo", "io dormo"], "pl": "śpię", "pron": "DOR-mo", "ex": { "it": "Dormo otto ore.", "pl": "Śpię osiem godzin." } },
     { "id": "giornata.torno", "it": ["torno", "io torno"], "pl": "wracam", "pron": "TOR-no", "ex": { "it": "Torno a casa alle sei.", "pl": "Wracam do domu o szóstej." } },
     { "id": "giornata.abito", "it": ["abito", "io abito", "vivo", "io vivo"], "pl": "mieszkam", "pron": "A-bi-to", "ex": { "it": "Abito a Varsavia.", "pl": "Mieszkam w Warszawie." }, "note": "Często możesz też powiedzieć *vivo*." },
-    { "id": "giornata.mattina", "it": ["la mattina"], "g": "f", "pl": "rano, poranek", "pron": "la mat-TI-na", "ex": { "it": "La mattina studio italiano.", "pl": "Rano uczę się włoskiego." } },
+    { "id": "giornata.mattina", "it": ["la mattina", "il mattino"], "g": "f", "pl": "rano, poranek", "pron": "la mat-TI-na", "ex": { "it": "La mattina studio italiano.", "pl": "Rano uczę się włoskiego." } },
     { "id": "giornata.sera", "it": ["la sera"], "g": "f", "pl": "wieczór, wieczorem", "pron": "la SE-ra", "ex": { "it": "La sera leggo un libro.", "pl": "Wieczorem czytam książkę." } },
     { "id": "giornata.casa", "it": ["la casa"], "g": "f", "pl": "dom, mieszkanie", "pron": "la KA-za", "ex": { "it": "Sono a casa.", "pl": "Jestem w domu." }, "note": "„W domu” i „do domu” to *a casa*, bez rodzajnika." },
     { "id": "giornata.sempre", "it": ["sempre"], "pl": "zawsze", "pron": "SEM-pre", "ex": { "it": "Mangio sempre a casa.", "pl": "Zawsze jem w domu." }, "note": "Stoi zwykle po czasowniku." },
@@ -36,7 +36,7 @@
     { "id": "giornata.e08", "type": "gap", "it": "Marco ___ otto ore.", "pl": "Marco śpi osiem godzin.", "hint": "dormire", "answers": ["dorme"], "why": "*Dormire* kończy się na *-ire*, więc „on” ma *-e*." },
     { "id": "giornata.e09", "type": "translate", "pl": "Wstaję o siódmej.", "answers": ["Mi alzo alle sette.", "Io mi alzo alle sette.", "Alle sette mi alzo."], "needs": ["giornata.mialzo"], "why": "*Mi* stoi przed czasownikiem, a „o siódmej” to *alle sette*." },
     { "id": "giornata.e10", "type": "translate", "pl": "Mieszkam w Warszawie.", "answers": ["Abito a Varsavia.", "Vivo a Varsavia."], "needs": ["giornata.abito"], "why": "Przed nazwą miasta stoi *a*. *Abito* i *vivo* znaczą tu to samo." },
-    { "id": "giornata.e11", "type": "translate", "pl": "Rano piję kawę.", "answers": ["La mattina bevo un caffè.", "La mattina bevo il caffè.", "La mattina bevo caffè.", "Bevo un caffè la mattina.", "Bevo il caffè la mattina.", "Di mattina bevo un caffè.", "Di mattina bevo il caffè."], "needs": ["giornata.bevo", "giornata.mattina"], "why": "„Rano” to *la mattina*, z rodzajnikiem i bez przyimka." }
+    { "id": "giornata.e11", "type": "translate", "pl": "Rano piję kawę.", "answers": ["La mattina bevo un caffè.", "La mattina bevo il caffè.", "La mattina bevo caffè.", "Bevo un caffè la mattina.", "Bevo il caffè la mattina.", "Di mattina bevo un caffè.", "Di mattina bevo il caffè.", "Bevo caffè la mattina.", "Al mattino bevo un caffè.", "Al mattino bevo il caffè."], "needs": ["giornata.bevo", "giornata.mattina"], "why": "„Rano” to *la mattina*, z rodzajnikiem i bez przyimka." }
   ],
   "phrases": [
     { "id": "giornata.f01", "it": ["Mi alzo alle sette.", "Alle sette mi alzo."], "pl": "Wstaję o siódmej.", "pron": "mi AL-co AL-le SET-te" },

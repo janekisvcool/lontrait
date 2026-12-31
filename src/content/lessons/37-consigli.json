@@ -1,0 +1,85 @@
+{
+  "id": "consigli", "order": 37, "level": "B1",
+  "title": "Rady i warunki", "titleIt": "Se vuoi un consiglio",
+  "goal": "Doradzisz komuś i powiesz, co się stanie, jeśli spełni się jakiś warunek.",
+  "words": [
+    { "id": "consigli.consiglio", "it": ["il consiglio", "il suggerimento"], "g": "m", "pl": "rada", "pron": "il kon-SI-ljo", "ex": { "it": "Mi dai un consiglio?", "pl": "Poradzisz mi coś?" } },
+    { "id": "consigli.consigliare", "it": ["consigliare", "raccomandare", "suggerire"], "pl": "radzić, polecać", "pron": "kon-si-LJA-re", "ex": { "it": "Che cosa mi consiglia?", "pl": "Co mi pan poleca?" }, "note": "„Radzę ci coś zrobić” to *ti consiglio di* i bezokolicznik." },
+    { "id": "consigli.evitare", "it": ["evitare"], "pl": "unikać", "pron": "e-wi-TA-re", "ex": { "it": "Evita il centro all'ora di punta.", "pl": "Unikaj centrum w godzinach szczytu." }, "note": "Bez przyimka: *evitare il traffico*, czyli „unikać korków”." },
+    { "id": "consigli.sconsigliare", "it": ["sconsigliare"], "pl": "odradzać", "pron": "skon-si-LJA-re", "ex": { "it": "Ti sconsiglio quel ristorante.", "pl": "Odradzam ci tę restaurację." }, "note": "Początkowe *s-* często odwraca znaczenie: *consigliare* i *sconsigliare*." },
+    { "id": "consigli.convenire", "it": ["convenire"], "pl": "opłacać się (być korzystniejszym)", "pron": "kon-we-NI-re", "ex": { "it": "Conviene comprare i biglietti prima.", "pl": "Opłaca się kupić bilety wcześniej." }, "note": "Używasz głównie formy *conviene*, często z *ti*: *ti conviene*." },
+    { "id": "consigli.pena", "it": ["valere la pena", "valerne la pena"], "pl": "być wartym zachodu", "pron": "wa-LE-re la PE-na", "ex": { "it": "È lontano, ma vale la pena.", "pl": "To daleko, ale warto." } },
+    { "id": "consigli.approfittare", "it": ["approfittare"], "pl": "skorzystać (z okazji)", "pron": "ap-pro-fit-TA-re", "ex": { "it": "Approfitta del bel tempo!", "pl": "Skorzystaj z ładnej pogody!" }, "note": "„Z czegoś” to *di*: *approfittare di un'occasione*." },
+    { "id": "consigli.rimandare", "it": ["rimandare", "rinviare", "posticipare", "spostare"], "pl": "przełożyć (na później), odkładać", "pron": "ri-man-DA-re", "ex": { "it": "Rimandiamo la cena a sabato.", "pl": "Przełóżmy kolację na sobotę." } },
+    { "id": "consigli.affrontare", "it": ["affrontare"], "pl": "stawić czoła, zmierzyć się (z problemem)", "pron": "af-fron-TA-re", "ex": { "it": "Prima o poi devi affrontare il problema.", "pl": "Prędzej czy później musisz zmierzyć się z problemem." }, "note": "Bez przyimka: *affrontare un problema*." },
+    { "id": "consigli.scadenza", "it": ["la scadenza", "il termine"], "g": "f", "pl": "ostateczny termin", "pron": "la ska-DEN-ca", "ex": { "it": "La scadenza è venerdì.", "pl": "Ostateczny termin mija w piątek." }, "note": "Na jedzeniu: *la data di scadenza*, czyli data ważności." },
+    { "id": "consigli.rischiare", "it": ["rischiare"], "pl": "ryzykować", "pron": "ris-KJA-re", "ex": { "it": "Così rischi di perdere tutto.", "pl": "W ten sposób ryzykujesz, że wszystko stracisz." } },
+    { "id": "consigli.riuscire", "it": ["riuscire", "farcela"], "pl": "zdołać, dać radę (coś zrobić)", "pron": "ri-u-SZI-re", "ex": { "it": "Non riesco a dormire.", "pl": "Nie mogę zasnąć." }, "note": "Odmienia się jak *uscire*. Przed bezokolicznikiem stoi *a*." },
+    { "id": "consigli.arrendersi", "it": ["arrendersi"], "pl": "poddać się", "pron": "ar-REN-der-si", "ex": { "it": "Non arrenderti proprio adesso!", "pl": "Nie poddawaj się akurat teraz!" } },
+    { "id": "consigli.altrimenti", "it": ["altrimenti", "sennò", "se no", "in caso contrario"], "pl": "w przeciwnym razie, bo inaczej", "pron": "al-tri-MEN-ti", "ex": { "it": "Mangia qualcosa, altrimenti stai male.", "pl": "Zjedz coś, bo inaczej źle się poczujesz." } }
+  ],
+  "grammar": {
+    "title": "Jeśli chcesz, pomogę ci: se",
+    "points": [
+      { "text": "„Jeśli” to *se*. Gdy warunek jest realny, po *se* stoi zwykły czas teraźniejszy, a w drugiej części teraźniejszy, przyszły albo polecenie.", "table": [["Se vuoi, ti aiuto.", "Jeśli chcesz, pomogę ci."], ["Se studi, passerai l'esame.", "Jeśli będziesz się uczyć, zdasz."], ["Se hai fame, mangia!", "Jeśli jesteś głodny, jedz!"]] },
+      { "text": "Gdy mówisz o przyszłości, po *se* może stać też czas przyszły, tak jak po polsku. W mowie częściej usłyszysz teraźniejszy. Obie wersje są poprawne.", "examples": [{ "it": "Se domani pioverà, resteremo a casa.", "pl": "Jeśli jutro będzie padać, zostaniemy w domu." }, { "it": "Se domani piove, restiamo a casa.", "pl": "Jak jutro będzie padać, zostajemy w domu." }] },
+      { "text": "Najważniejsza zasada: po *se* w znaczeniu „jeśli” nigdy nie ma form typu *vorresti* czy *potresti*. „Jeśli chcesz” to tylko *se vuoi*. Zdania z „gdyby” buduje się inaczej i poznasz je później." },
+      { "text": "Do rady pasuje *dovresti*, *ti conviene* albo polecenie. Stoją w drugiej części zdania, nie po *se*.", "examples": [{ "it": "Se sei stanco, dovresti riposare.", "pl": "Jeśli jesteś zmęczony, powinieneś odpocząć." }, { "it": "Se hai fretta, ti conviene il treno.", "pl": "Jeśli ci się spieszy, lepiej wybierz pociąg." }] },
+      { "text": "To samo *se* znaczy też „czy” w środku zdania.", "examples": [{ "it": "Non so se è aperto.", "pl": "Nie wiem, czy jest otwarte." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "consigli.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Se ___ fame, c'è della pizza in cucina.", "pl": "Jeśli jesteś głodny, w kuchni jest pizza.", "options": ["hai", "avresti", "avere"], "answer": 0, "why": "Warunek jest realny, więc po *se* stoi zwykły czas teraźniejszy." },
+    { "id": "consigli.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Se domani pioverà, ___ a casa.", "pl": "Jeśli jutro będzie padać, zostaniemy w domu.", "options": ["resteremo", "resteremmo", "siamo restati"], "answer": 0, "why": "Obie części mówią o przyszłości. *Resteremmo* z dwoma *m* znaczyłoby „zostalibyśmy”." },
+    { "id": "consigli.e03", "type": "gap", "it": "Se ___ mal di testa, riposati.", "pl": "Jeśli boli cię głowa, odpocznij.", "hint": "avere", "answers": ["hai"], "why": "Po *se* czas teraźniejszy, a w drugiej części może stać polecenie." },
+    { "id": "consigli.e04", "type": "listen", "it": "Se vuoi risparmiare, evita i ristoranti del centro.", "options": ["Jeśli chcesz oszczędzić, unikaj restauracji w centrum.", "Jeśli chcesz dobrze zjeść, idź do restauracji w centrum.", "Oszczędzam, więc unikam restauracji w centrum."], "answer": 0, "why": "*Se vuoi* to „jeśli chcesz”, a *evita* to polecenie „unikaj”." },
+    { "id": "consigli.e05", "type": "choice", "q": "Która wersja jest poprawna?", "pl": "Jeśli chcesz, ja zadzwonię.", "options": ["Se vuoi, telefono io.", "Se vorresti, telefono io.", "Se voglia, telefono io."], "answer": 0, "why": "Po *se* nie stawiasz *condizionale*, więc tylko *se vuoi*." },
+    { "id": "consigli.e06", "type": "gap", "it": "Se non ti sbrighi, ___ il treno.", "pl": "Jeśli się nie pospieszysz, spóźnisz się na pociąg.", "hint": "perdere", "answers": ["perderai", "perdi"], "why": "Skutek może stać w czasie przyszłym albo w teraźniejszym, jedno i drugie jest poprawne." },
+    { "id": "consigli.e07", "type": "gap", "it": "Non so ___ viene anche Luca.", "pl": "Nie wiem, czy Luca też przyjdzie.", "answers": ["se"], "why": "„Czy” w środku zdania to także *se*." },
+    { "id": "consigli.e08", "type": "order", "pl": "Jeśli wyjedziesz od razu, dotrzesz na czas.", "words": ["Se", "parti", "subito", "arrivi", "in", "tempo"], "answers": ["Se parti subito arrivi in tempo", "Arrivi in tempo se parti subito"], "why": "Część z *se* może stać na początku albo na końcu. W obu częściach wystarczy czas teraźniejszy." },
+    { "id": "consigli.e09", "type": "gap", "it": "Se ___ il sole, andremo al mare.", "pl": "Jeśli będzie słońce, pojedziemy nad morze.", "hint": "esserci", "answers": ["ci sarà", "c'è"], "why": "Po *se* może stać czas przyszły *ci sarà* albo w mowie codziennej teraźniejszy *c'è*." },
+    { "id": "consigli.e10", "type": "rewrite", "q": "Zacznij zdanie od *se*.", "it": "Prenota adesso e paghi meno.", "pl": "Zarezerwuj teraz, a zapłacisz mniej. → Jeśli zarezerwujesz teraz, zapłacisz mniej.", "answers": ["Se prenoti adesso, paghi meno.", "Se prenoti adesso, pagherai meno.", "Se prenoterai adesso, pagherai meno.", "Se adesso prenoti, paghi meno.", "Se prenoti adesso, paghi di meno.", "Se prenoti adesso, pagherai di meno.", "Se adesso prenoti, pagherai meno."], "why": "Polecenie *prenota* zmienia się w warunek: *se* i forma *tu*, czyli *prenoti*." },
+    { "id": "consigli.e11", "type": "rewrite", "q": "Powiedz to samo. Zacznij od *se non*.", "it": "Studia, altrimenti non passi l'esame.", "pl": "Ucz się, bo inaczej nie zdasz egzaminu. → Jeśli nie będziesz się uczyć, nie zdasz egzaminu.", "answers": ["Se non studi, non passi l'esame.", "Se non studi, non passerai l'esame.", "Se non studierai, non passerai l'esame."], "why": "*Altrimenti* kryje w sobie cały warunek „jeśli tego nie zrobisz”, czyli *se non studi*." },
+    { "id": "consigli.e12", "type": "translate", "pl": "Jeśli masz czas, zadzwoń do mnie.", "answers": ["Se hai tempo, chiamami.", "Se hai tempo, telefonami.", "Chiamami se hai tempo.", "Telefonami se hai tempo.", "Se hai tempo, dammi un colpo di telefono.", "Se hai tempo, fammi una telefonata."], "why": "Po *se* czas teraźniejszy, a w poleceniu zaimek *mi* przykleja się do czasownika." }
+  ],
+  "phrases": [
+    { "id": "consigli.f01", "it": ["Se vuoi, ti do una mano."], "pl": "Jeśli chcesz, pomogę ci.", "pron": "se wuoj, ti do U-na MA-no" },
+    { "id": "consigli.f02", "it": ["Che cosa mi consigli?"], "pl": "Co mi radzisz?", "pron": "ke KO-za mi kon-SI-lji" },
+    { "id": "consigli.f03", "it": ["Ti conviene prenotare prima."], "pl": "Lepiej zarezerwuj wcześniej.", "pron": "ti kon-WJE-ne pre-no-TA-re PRI-ma" },
+    { "id": "consigli.f04", "it": ["Se fa bello, andiamo al mare."], "pl": "Jeśli będzie ładnie, pojedziemy nad morze.", "pron": "se fa BEL-lo, an-DJA-mo al MA-re" },
+    { "id": "consigli.f05", "it": ["Secondo me vale la pena."], "pl": "Moim zdaniem warto.", "pron": "se-KON-do me WA-le la PE-na" },
+    { "id": "consigli.f06", "it": ["Sbrighiamoci, altrimenti facciamo tardi."], "pl": "Pospieszmy się, bo się spóźnimy.", "pron": "zbri-GJA-mo-czi, al-tri-MEN-ti fat-CZA-mo TAR-di" }
+  ],
+  "reading": {
+    "id": "consigli.r01", "title": "La posta di Assunta",
+    "parts": [
+      { "it": "Cara Assunta, il mio vicino suona la tromba ogni sera, dalle otto alle nove. Sempre la stessa canzone, sempre con lo stesso errore. Che cosa mi consigli? Enrico", "pl": "Droga Assunto, mój sąsiad co wieczór gra na trąbce, od ósmej do dziewiątej. Zawsze tę samą piosenkę, zawsze z tym samym błędem. Co mi radzisz? Enrico" },
+      { "it": "Caro Enrico, se chiami la polizia, avrai il silenzio ma perderai un vicino. Non conviene mai.", "pl": "Drogi Enrico, jeśli wezwiesz policję, będziesz mieć ciszę, ale stracisz sąsiada. To się nigdy nie opłaca." },
+      { "it": "Se invece vai da lui con una torta, almeno per un quarto d'ora non suonerà. È difficile mangiare e suonare la tromba.", "pl": "A jeśli pójdziesz do niego z ciastem, przynajmniej przez kwadrans nie będzie grał. Trudno jeść i grać na trąbce." },
+      { "it": "Se è una persona gentile, chiedigli di cambiare orario. Se è testardo, chiedigli almeno una canzone diversa.", "pl": "Jeśli to ktoś uprzejmy, poproś go o zmianę godziny. Jeśli jest uparty, poproś przynajmniej o inną piosenkę." },
+      { "it": "E se non funziona niente, non arrenderti: impara a suonare anche tu!", "pl": "A jeśli nic nie zadziała, nie poddawaj się: naucz się grać i ty!" },
+      { "it": "Cara Assunta, ho seguito il tuo consiglio e sono andato da lui con una torta di ciliegie. Si chiama Nino. Ha cominciato a suonare dopo la pensione, perché la sera la casa era troppo silenziosa.", "pl": "Droga Assunto, posłuchałem Twojej rady i poszedłem do niego z ciastem z wiśniami. Ma na imię Nino. Zaczął grać na emeryturze, bo wieczorami w domu było za cicho." },
+      { "it": "Adesso il martedì ceniamo insieme. La canzone è sempre quella, l'errore anche. Ma se una sera non lo sento, mi preoccupo e vado a bussare.", "pl": "Teraz we wtorki jemy razem kolację. Piosenka jest wciąż ta sama, błąd też. Ale jeśli któregoś wieczoru go nie słyszę, martwię się i idę zapukać." }
+    ],
+    "questions": [
+      { "id": "consigli.q01", "q": "Co Assunta sądzi o wzywaniu policji?", "options": ["Że to się nie opłaca, bo psuje stosunki z sąsiadem.", "Że to najszybsze i najlepsze wyjście.", "Że warto to zrobić, jeśli sąsiad jest uparty."], "answer": 0, "why": "Pisze: *avrai il silenzio ma perderai un vicino* i dodaje *non conviene mai*." },
+      { "id": "consigli.q02", "q": "Dlaczego Nino zaczął grać na trąbce?", "options": ["Bo wieczorami doskwierała mu cisza.", "Bo chciał grać w orkiestrze.", "Bo chciał zdenerwować sąsiada."], "answer": 0, "why": "Zaczął na emeryturze, *perché la sera la casa era troppo silenziosa*." },
+      { "id": "consigli.q03", "q": "Jak zmieniło się nastawienie Enrica?", "options": ["Zaprzyjaźnił się z Ninem i teraz niepokoi go cisza.", "Nino gra bez błędów, więc Enricowi to nie przeszkadza.", "Przyzwyczaił się do hałasu, ale unika Nina."], "answer": 0, "why": "Muzyka się nie zmieniła, ale Enrico jada z Ninem kolacje i martwi się, gdy go nie słyszy." }
+    ]
+  },
+  "dialogue": {
+    "id": "consigli.d01", "title": "Wyjazd na weekend", "scene": "Planujesz weekend w Wenecji i pytasz o radę Davide, który tam studiował.",
+    "lines": [
+      { "who": "Ty", "ty": true, "it": "Sabato vado a Venezia. Che cosa mi consigli?", "pl": "W sobotę jadę do Wenecji. Co mi radzisz?" },
+      { "who": "Davide", "it": "Se vuoi vedere piazza San Marco senza folla, devi andarci alle sette di mattina.", "pl": "Jeśli chcesz zobaczyć plac Świętego Marka bez tłumów, musisz tam iść o siódmej rano." },
+      { "who": "Ty", "ty": true, "it": "Alle sette? Se mi alzo così presto, a pranzo dormo!", "pl": "O siódmej? Jeśli wstanę tak wcześnie, w porze obiadu będę spał!" },
+      { "who": "Davide", "it": "Vale la pena, credimi. Hai già prenotato l'albergo?", "pl": "Warto, uwierz mi. Zarezerwowałeś już hotel?" },
+      { "who": "Ty", "ty": true, "it": "Non ancora. Se è troppo caro, posso dormire a Mestre.", "pl": "Jeszcze nie. Jeśli będzie za drogo, mogę nocować w Mestre." },
+      { "who": "Davide", "it": "Allora sbrigati, altrimenti non troverai più niente.", "pl": "To się pospiesz, bo inaczej nic już nie znajdziesz." },
+      { "who": "Ty", "ty": true, "it": "E per mangiare?", "pl": "A co z jedzeniem?" },
+      { "who": "Davide", "it": "Evita i posti con le foto dei piatti. Se vedi dei veneziani al banco, entra!", "pl": "Unikaj lokali ze zdjęciami potraw. Jeśli zobaczysz przy barze wenecjan, wchodź!" },
+      { "who": "Ty", "ty": true, "it": "E se mi perdo?", "pl": "A jeśli się zgubię?" },
+      { "who": "Davide", "it": "Se ti perdi, approfittane: è il modo migliore per vedere Venezia.", "pl": "Jeśli się zgubisz, skorzystaj z okazji: to najlepszy sposób na oglądanie Wenecji." }
+    ]
+  }
+}

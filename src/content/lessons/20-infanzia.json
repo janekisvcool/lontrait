@@ -1,0 +1,81 @@
+{
+  "id": "infanzia", "order": 20, "level": "A2",
+  "title": "Dzieciństwo", "titleIt": "L'infanzia",
+  "goal": "Opowiesz, jak wyglądało twoje dzieciństwo i co wtedy zwykle robiłeś.",
+  "words": [
+    { "id": "infanzia.infanzia", "it": ["l'infanzia"], "g": "f", "pl": "dzieciństwo", "pron": "lin-FAN-cja", "ex": { "it": "Ho avuto un'infanzia felice.", "pl": "Miałem szczęśliwe dzieciństwo." } },
+    { "id": "infanzia.dabambino", "it": ["da bambino", "da piccolo", "quando ero bambino", "quando ero piccolo"], "pl": "jako dziecko, w dzieciństwie", "pron": "da bam-BI-no", "ex": { "it": "Da bambino mangiavo solo pasta.", "pl": "Jako dziecko jadłem tylko makaron." }, "note": "Kobieta powie *da bambina*, a kilka osób *da bambini*." },
+    { "id": "infanzia.nonni", "it": ["i nonni"], "g": "m", "plural": true, "pl": "dziadkowie", "pron": "i NON-ni", "ex": { "it": "I nonni abitavano vicino a noi.", "pl": "Dziadkowie mieszkali blisko nas." }, "note": "*Il nonno* to dziadek, *la nonna* to babcia. Podwójne *n* wymawiaj wyraźnie." },
+    { "id": "infanzia.giocattolo", "it": ["il giocattolo"], "g": "m", "pl": "zabawka", "pron": "il dżo-KAT-to-lo", "ex": { "it": "Il mio giocattolo preferito era un treno rosso.", "pl": "Moją ulubioną zabawką był czerwony pociąg." } },
+    { "id": "infanzia.favola", "it": ["la favola", "la fiaba"], "g": "f", "pl": "bajka", "pron": "la FA-wo-la", "ex": { "it": "La sera la nonna leggeva una favola.", "pl": "Wieczorem babcia czytała bajkę." } },
+    { "id": "infanzia.campagna", "it": ["la campagna"], "g": "f", "pl": "wieś (okolica poza miastem)", "pron": "la kam-PA-nia", "ex": { "it": "Passavamo l'estate in campagna.", "pl": "Spędzaliśmy lato na wsi." }, "note": "„Na wsi” i „na wieś” to po włosku *in campagna*." },
+    { "id": "infanzia.cortile", "it": ["il cortile"], "g": "m", "pl": "podwórko", "pron": "il kor-TI-le", "ex": { "it": "I bambini giocavano in cortile.", "pl": "Dzieci bawiły się na podwórku." } },
+    { "id": "infanzia.elementare", "it": ["la scuola elementare", "la scuola primaria"], "g": "f", "pl": "szkoła podstawowa", "pron": "la SKUO-la e-le-men-TA-re", "ex": { "it": "La mia scuola elementare era vicino a casa.", "pl": "Moja szkoła podstawowa była blisko domu." } },
+    { "id": "infanzia.compagno", "it": ["il compagno di classe"], "g": "m", "pl": "kolega z klasy", "pron": "il kom-PA-nio di KLAS-se", "ex": { "it": "Marco era il mio compagno di classe.", "pl": "Marco był moim kolegą z klasy." }, "note": "Koleżanka z klasy to *la compagna di classe*." },
+    { "id": "infanzia.nascondino", "it": ["giocare a nascondino"], "pl": "bawić się w chowanego", "pron": "dżo-KA-re a nas-kon-DI-no", "ex": { "it": "Dopo la scuola giocavamo a nascondino.", "pl": "Po szkole bawiliśmy się w chowanego." } },
+    { "id": "infanzia.paura", "it": ["avere paura", "aver paura", "temere"], "pl": "bać się", "pron": "a-WE-re pa-U-ra", "ex": { "it": "Avevo paura dei cani grandi.", "pl": "Bałem się dużych psów." }, "note": "Dosłownie „mieć strach”. Dalej stoi *di*: *paura del buio*, strach przed ciemnością." },
+    { "id": "infanzia.litigare", "it": ["litigare"], "pl": "kłócić się", "pron": "li-ti-GA-re", "ex": { "it": "Io e mio fratello litigavamo spesso.", "pl": "Ja i mój brat często się kłóciliśmy." }, "note": "Po włosku bez „się”." },
+    { "id": "infanzia.timido", "it": ["timido"], "pl": "nieśmiały", "pron": "TI-mi-do", "ex": { "it": "A scuola ero molto timido.", "pl": "W szkole byłem bardzo nieśmiały." } },
+    { "id": "infanzia.unavolta", "it": ["una volta", "un tempo", "in passato"], "pl": "kiedyś, dawniej", "pron": "U-na WOL-ta", "ex": { "it": "Una volta qui c'era un cinema.", "pl": "Kiedyś było tu kino." }, "note": "Bajki zaczynają się od *C'era una volta…*, czyli „Był sobie raz…”." }
+  ],
+  "grammar": {
+    "title": "Czas imperfetto: jak było dawniej",
+    "points": [
+      { "text": "*Imperfetto* opisuje to, co dawniej trwało albo się powtarzało. Najczęściej odpowiada polskiemu czasowi przeszłemu niedokonanemu: „mieszkałem”, „chodziliśmy”, „czytała”.", "examples": [{ "it": "Da bambino abitavo in campagna.", "pl": "Jako dziecko mieszkałem na wsi." }, { "it": "Ogni domenica andavamo dai nonni.", "pl": "W każdą niedzielę jeździliśmy do dziadków." }] },
+      { "text": "Odmiana jest bardzo regularna. Odetnij *-re* od bezokolicznika i dodaj *-vo, -vi, -va, -vamo, -vate, -vano*.", "table": [["io parlavo, vivevo, dormivo", "mówiłem, żyłem, spałem"], ["tu parlavi, vivevi, dormivi", "mówiłeś, żyłeś, spałeś"], ["lui / lei parlava, viveva, dormiva", "mówił, żył, spał"], ["noi parlavamo, vivevamo, dormivamo", "mówiliśmy, żyliśmy, spaliśmy"], ["voi parlavate, vivevate, dormivate", "mówiliście, żyliście, spaliście"], ["loro parlavano, vivevano, dormivano", "mówili, żyli, spali"]] },
+      { "text": "Całkiem nieregularny jest tylko *essere*. *Avere* odmienia się zwyczajnie: *avevo, avevi, aveva*…", "table": [["io ero", "byłem"], ["tu eri", "byłeś"], ["lui / lei era", "był, była"], ["noi eravamo", "byliśmy"], ["voi eravate", "byliście"], ["loro erano", "byli"]] },
+      { "text": "Trzy ważne czasowniki mają dłuższy rdzeń, ale końcówki zwykłe.", "table": [["fare: facevo, facevi, faceva…", "robiłem, robiłeś, robił…"], ["bere: bevevo, bevevi, beveva…", "piłem, piłeś, pił…"], ["dire: dicevo, dicevi, diceva…", "mówiłem, mówiłeś, mówił…"]] },
+      { "text": "W *imperfetto* opisujesz też wygląd, charakter, wiek, pogodę i godzinę w przeszłości.", "examples": [{ "it": "Avevo sei anni ed ero timido.", "pl": "Miałem sześć lat i byłem nieśmiały." }, { "it": "Erano le otto e faceva freddo.", "pl": "Była ósma i było zimno." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "infanzia.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Da bambino ___ a Torino.", "pl": "Jako dziecko mieszkałem w Turynie.", "options": ["abitavo", "abitava", "abitavi"], "answer": 0, "why": "Przy *io* imperfetto kończy się na *-vo*." },
+    { "id": "infanzia.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Io e Marco ___ sempre in cortile.", "pl": "Ja i Marco zawsze bawiliśmy się na podwórku.", "options": ["giocavamo", "giocavano", "giocavate"], "answer": 0, "why": "„Ja i Marco” to „my”, a przy *noi* końcówka to *-vamo*." },
+    { "id": "infanzia.e03", "type": "gap", "it": "Quando ___ piccolo, avevo paura del buio.", "pl": "Kiedy byłem mały, bałem się ciemności.", "hint": "essere", "answers": ["ero"], "why": "*Essere* jest nieregularne: przy *io* mówisz *ero*." },
+    { "id": "infanzia.e04", "type": "choice", "q": "Która forma pasuje?", "it": "I miei nonni ___ una casa in campagna.", "pl": "Moi dziadkowie mieli dom na wsi.", "options": ["avevano", "aveva", "avevamo"], "answer": 0, "why": "*I miei nonni* to „oni”, więc końcówka to *-vano*." },
+    { "id": "infanzia.e05", "type": "gap", "it": "Mia nonna ___ il pane in casa.", "pl": "Moja babcia robiła chleb w domu.", "hint": "fare", "answers": ["faceva"], "why": "*Fare* ma w imperfetto dłuższy rdzeń *face-*, a przy *lei* końcówkę *-va*." },
+    { "id": "infanzia.e06", "type": "listen", "it": "Da piccola mia sorella litigava con tutti.", "options": ["Jako dziecko moja siostra kłóciła się ze wszystkimi.", "Jako dziecko moja siostra bawiła się ze wszystkimi.", "Moja młodsza siostra kłóci się ze wszystkimi."], "answer": 0, "why": "*Da piccola* znaczy „jako dziecko”, a końcówka *-ava* pokazuje przeszłość." },
+    { "id": "infanzia.e07", "type": "gap", "it": "Voi dove ___ in vacanza da bambini?", "pl": "Dokąd jeździliście na wakacje jako dzieci?", "hint": "andare", "answers": ["andavate"], "why": "*Andare* jest w imperfetto regularne, a przy *voi* końcówka to *-vate*." },
+    { "id": "infanzia.e08", "type": "gap", "it": "A colazione noi ___ sempre latte caldo.", "pl": "Na śniadanie zawsze piliśmy ciepłe mleko.", "hint": "bere", "answers": ["bevevamo"], "why": "*Bere* ma w imperfetto rdzeń *beve-*, do którego dodajesz *-vamo*." },
+    { "id": "infanzia.e09", "type": "order", "pl": "Każdego lata jeździliśmy do dziadków.", "words": ["Ogni", "estate", "andavamo", "dai", "nonni"], "answers": ["Ogni estate andavamo dai nonni.", "Andavamo dai nonni ogni estate.", "Andavamo ogni estate dai nonni."], "why": "To zwyczaj, który się powtarzał, więc stoi imperfetto, a „do kogoś” to *da*." },
+    { "id": "infanzia.e10", "type": "rewrite", "q": "Powiedz, że tak było dawniej (imperfetto).", "it": "Mio padre lavora molto e torna tardi.", "pl": "Mój ojciec dużo pracował i wracał późno.", "answers": ["Mio padre lavorava molto e tornava tardi."], "why": "Oba czasowniki opisują zwyczaj z przeszłości, więc oba stoją w imperfetto." },
+    { "id": "infanzia.e11", "type": "translate", "pl": "Moja siostra była nieśmiała.", "answers": ["Mia sorella era timida."], "needs": ["infanzia.timido"], "why": "Cechy charakteru w przeszłości opisujesz w imperfetto, a przymiotnik ma końcówkę żeńską *-a*." },
+    { "id": "infanzia.e12", "type": "translate", "pl": "Jako dziecko miałem dużo zabawek. (użyj: da bambino)", "answers": ["Da bambino avevo molti giocattoli.", "Da bambino avevo tanti giocattoli.", "Avevo molti giocattoli da bambino.", "Avevo tanti giocattoli da bambino."], "needs": ["infanzia.dabambino", "infanzia.giocattolo"], "why": "„Miałem” jako opis dawnego stanu to *avevo*, a *molti* i *tanti* zgadzają się z rodzajem męskim." }
+  ],
+  "phrases": [
+    { "id": "infanzia.f01", "it": ["Da bambino abitavo in campagna.", "Da piccolo abitavo in campagna."], "pl": "Jako dziecko mieszkałem na wsi.", "pron": "da bam-BI-no a-bi-TA-wo in kam-PA-nia" },
+    { "id": "infanzia.f02", "it": ["Ogni estate andavamo dai nonni."], "pl": "Każdego lata jeździliśmy do dziadków.", "pron": "O-ni es-TA-te an-da-WA-mo daj NON-ni" },
+    { "id": "infanzia.f03", "it": ["Com'eri da bambino?", "Com'eri da piccolo?"], "pl": "Jaki byłeś jako dziecko?", "pron": "kom-E-ri da bam-BI-no" },
+    { "id": "infanzia.f04", "it": ["Ero timido e avevo pochi amici."], "pl": "Byłem nieśmiały i miałem niewielu przyjaciół.", "pron": "E-ro TI-mi-do e a-WE-wo PO-ki a-MI-czi" },
+    { "id": "infanzia.f05", "it": ["Avevo paura del buio."], "pl": "Bałem się ciemności.", "pron": "a-WE-wo pa-U-ra del BU-jo" },
+    { "id": "infanzia.f06", "it": ["Una volta qui non c'era niente."], "pl": "Kiedyś nic tu nie było.", "pron": "U-na WOL-ta kui non CZE-ra NJEN-te" }
+  ],
+  "dialogue": {
+    "id": "infanzia.d01", "title": "Stara fotografia", "scene": "Oglądasz z Giulią zdjęcia z dzieciństwa.",
+    "lines": [
+      { "who": "Giulia", "it": "Che carino! Sei tu in questa foto?", "pl": "Jaki słodki! To ty na tym zdjęciu?" },
+      { "who": "Ty", "ty": true, "it": "Sì, avevo sei anni. Eravamo dai nonni, in campagna.", "pl": "Tak, miałem sześć lat. Byliśmy u dziadków, na wsi." },
+      { "who": "Giulia", "it": "Andavi spesso da loro?", "pl": "Często do nich jeździłeś?" },
+      { "who": "Ty", "ty": true, "it": "Ogni estate. Giocavo in cortile tutto il giorno.", "pl": "Każdego lata. Cały dzień bawiłem się na podwórku." },
+      { "who": "Giulia", "it": "E com'eri? Tranquillo?", "pl": "A jaki byłeś? Spokojny?" },
+      { "who": "Ty", "ty": true, "it": "A scuola sì, ero timido. A casa litigavo sempre con mia sorella!", "pl": "W szkole tak, byłem nieśmiały. W domu ciągle kłóciłem się z siostrą!" },
+      { "who": "Giulia", "it": "Anch'io litigavo con mio fratello. Voleva sempre i miei giocattoli.", "pl": "Ja też kłóciłam się z bratem. Zawsze chciał moje zabawki." },
+      { "who": "Ty", "ty": true, "it": "E adesso? Siete amici?", "pl": "A teraz? Jesteście przyjaciółmi?" }
+    ]
+  },
+  "reading": {
+    "id": "infanzia.r01", "title": "La casa con la porta verde",
+    "parts": [
+      { "it": "Da bambino passavo ogni estate dai nonni, in campagna. La loro casa era piccola e aveva una porta verde.", "pl": "Jako dziecko spędzałem każde lato u dziadków na wsi. Ich dom był mały i miał zielone drzwi." },
+      { "it": "La mattina la nonna faceva il pane e il nonno beveva il caffè in cortile. Io e i miei cugini giocavamo a nascondino fino a sera.", "pl": "Rano babcia piekła chleb, a dziadek pił kawę na podwórku. Ja i moi kuzyni bawiliśmy się w chowanego aż do wieczora." },
+      { "it": "Di notte avevo paura del buio. Allora la nonna lasciava la porta aperta e raccontava una favola.", "pl": "W nocy bałem się ciemności. Wtedy babcia zostawiała otwarte drzwi i opowiadała bajkę." },
+      { "it": "La favola cominciava sempre così: «C'era una volta una casa con la porta verde…»", "pl": "Bajka zawsze zaczynała się tak: „Był sobie raz dom z zielonymi drzwiami…”." },
+      { "it": "Oggi in quella casa abito io. La porta è ancora verde e la sera i miei figli vogliono sempre la stessa favola.", "pl": "Dziś w tym domu mieszkam ja. Drzwi są nadal zielone, a wieczorem moje dzieci chcą zawsze tej samej bajki." }
+    ],
+    "questions": [
+      { "id": "infanzia.q01", "q": "Co robił dziadek rano?", "options": ["Pił kawę na podwórku.", "Piekł chleb.", "Bawił się z wnukami."], "answer": 0, "why": "W tekście: *il nonno beveva il caffè in cortile*. Chleb piekła babcia." },
+      { "id": "infanzia.q02", "q": "Dlaczego babcia zostawiała otwarte drzwi?", "options": ["Bo chłopiec bał się ciemności.", "Bo w domu było gorąco.", "Bo kuzyni wracali późno."], "answer": 0, "why": "*Avevo paura del buio* znaczy „bałem się ciemności”." },
+      { "id": "infanzia.q03", "q": "Kto najpewniej opowiada bajkę dzisiaj?", "options": ["Autor, swoim dzieciom.", "Babcia, swoim prawnukom.", "Kuzyni autora."], "answer": 0, "why": "Autor mieszka teraz w tym domu, a jego dzieci co wieczór proszą o tę samą bajkę." }
+    ]
+  }
+}

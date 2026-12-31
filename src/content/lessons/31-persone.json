@@ -1,0 +1,85 @@
+{
+  "id": "persone", "order": 31, "level": "B1",
+  "title": "Opisywanie ludzi", "titleIt": "Che tipo è?",
+  "goal": "Opiszesz czyjś charakter i powiesz, komu ufasz i z kim się dogadujesz.",
+  "words": [
+    { "id": "persone.carattere", "it": ["il carattere"], "g": "m", "pl": "charakter (człowieka)", "pron": "il ka-RAT-te-re", "ex": { "it": "Mia nonna ha un carattere forte.", "pl": "Moja babcia ma silny charakter." }, "note": "Uwaga na podwójne *t*. *Il carattere* to też „czcionka”." },
+    { "id": "persone.difetto", "it": ["il difetto"], "g": "m", "pl": "wada", "pron": "il di-FET-to", "ex": { "it": "Il suo unico difetto è la fretta.", "pl": "Jego jedyną wadą jest pośpiech." }, "note": "Zaleta to *il pregio*." },
+    { "id": "persone.affidabile", "it": ["affidabile"], "pl": "godny zaufania, solidny", "pron": "af-fi-DA-bi-le", "ex": { "it": "È un collega molto affidabile.", "pl": "To kolega, na którym można polegać." } },
+    { "id": "persone.sincero", "it": ["sincero", "schietto", "franco"], "pl": "szczery", "pron": "sin-CZE-ro", "ex": { "it": "Sii sincero: ti piace?", "pl": "Bądź szczery: podoba ci się?" } },
+    { "id": "persone.premuroso", "it": ["premuroso"], "pl": "troskliwy", "pron": "pre-mu-RO-zo", "ex": { "it": "Suo marito è molto premuroso.", "pl": "Jej mąż jest bardzo troskliwy." } },
+    { "id": "persone.riservato", "it": ["riservato", "chiuso", "introverso"], "pl": "skryty, zamknięty w sobie", "pron": "ri-ser-WA-to", "ex": { "it": "È riservato, non parla mai di sé.", "pl": "Jest skryty, nigdy nie mówi o sobie." }, "note": "O stoliku albo miejscu *riservato* znaczy „zarezerwowany”." },
+    { "id": "persone.testardo", "it": ["testardo", "cocciuto", "ostinato"], "pl": "uparty", "pron": "tes-TAR-do", "ex": { "it": "È testardo come un mulo.", "pl": "Jest uparty jak osioł." }, "note": "Po włosku uparty jest muł: *il mulo*." },
+    { "id": "persone.orgoglioso", "it": ["orgoglioso", "fiero"], "pl": "dumny", "pron": "or-go-LJO-zo", "ex": { "it": "Sono orgoglioso di mia figlia.", "pl": "Jestem dumny z córki." }, "note": "„Dumny z kogoś” to *orgoglioso di qualcuno*." },
+    { "id": "persone.pigro", "it": ["pigro"], "pl": "leniwy", "pron": "PI-gro", "ex": { "it": "La domenica sono molto pigro.", "pl": "W niedziele jestem bardzo leniwy." } },
+    { "id": "persone.egoista", "it": ["egoista"], "pl": "samolubny", "pron": "e-go-IS-ta", "ex": { "it": "Marco non è cattivo, è solo egoista.", "pl": "Marco nie jest zły, jest tylko samolubny." }, "note": "Forma *egoista* jest wspólna dla niego i dla niej. W liczbie mnogiej: *egoisti*, *egoiste*." },
+    { "id": "persone.fidarsi", "it": ["fidarsi", "avere fiducia"], "pl": "ufać (komuś)", "pron": "fi-DAR-si", "ex": { "it": "Mi fido di te.", "pl": "Ufam ci." }, "note": "Po polsku „komuś”, po włosku *di qualcuno*." },
+    { "id": "persone.daccordo", "it": ["andare d'accordo"], "pl": "dobrze się dogadywać (z kimś)", "pron": "an-DA-re dak-KOR-do", "ex": { "it": "Vado d'accordo con i miei suoceri.", "pl": "Dobrze się dogaduję z teściami." }, "note": "Nie myl z *essere d'accordo*, czyli „zgadzać się” w jakiejś sprawie." },
+    { "id": "persone.socievole", "it": ["socievole"], "pl": "towarzyski", "pron": "so-CZE-wo-le", "ex": { "it": "Mio figlio è molto socievole.", "pl": "Mój syn jest bardzo towarzyski." }},
+    { "id": "persone.assomigliare", "it": ["assomigliare", "somigliare", "essere simile"], "pl": "być podobnym (do kogoś)", "pron": "as-so-mi-LJA-re", "ex": { "it": "Assomigli a tuo padre.", "pl": "Jesteś podobny do ojca." }, "note": "Łączy się z *a*: *assomigliare a qualcuno*." }
+  ],
+  "grammar": {
+    "title": "Który, z którym, ten, kto: che, cui, chi",
+    "points": [
+      { "text": "Polskie „który, która, którego, które” to najczęściej jedno słowo: *che*. Nie odmienia się i nie zależy od rodzaju. Nie wolno go pominąć.", "examples": [{ "it": "Ho un'amica che vive a Bari.", "pl": "Mam przyjaciółkę, która mieszka w Bari." }, { "it": "Il ragazzo che hai visto è mio cugino.", "pl": "Chłopak, którego widziałeś, to mój kuzyn." }] },
+      { "text": "Po przyimku zamiast *che* stoi *cui*. Przyimek zależy od czasownika: *parlare di*, więc *di cui*; *fidarsi di*, więc też *di cui*.", "table": [["con cui", "z którym, z którą, z którymi"], ["di cui", "o którym, którego"], ["a cui", "któremu, do którego"], ["per cui", "dla którego, z powodu którego"], ["in cui", "w którym"]], "examples": [{ "it": "È l'uomo con cui lavoro.", "pl": "To człowiek, z którym pracuję." }] },
+      { "text": "*Chi* bez rzeczownika znaczy „ten, kto” albo „ci, którzy”. Czasownik stoi zawsze w liczbie pojedynczej.", "examples": [{ "it": "Chi cerca trova.", "pl": "Kto szuka, ten znajduje." }, { "it": "Non sopporto chi parla al cinema.", "pl": "Nie znoszę tych, którzy rozmawiają w kinie." }] },
+      { "text": "„To, co” to *quello che* albo *ciò che*. „Wszystko, co” to *tutto quello che*.", "examples": [{ "it": "Fa sempre quello che vuole.", "pl": "Zawsze robi to, co chce." }] },
+      { "text": "Szybki test: masz przed sobą rzeczownik? Wybierz *che*. Rzeczownik i przyimek? *Cui*. Nie ma rzeczownika, a chodzi o człowieka? *Chi*." }
+    ]
+  },
+  "exercises": [
+    { "id": "persone.e01", "type": "choice", "q": "Które słowo pasuje?", "it": "Ho un amico ___ vive a Torino.", "pl": "Mam przyjaciela, który mieszka w Turynie.", "options": ["che", "chi", "cui"], "answer": 0, "why": "Po rzeczowniku i bez przyimka „który” to zawsze *che*." },
+    { "id": "persone.e02", "type": "choice", "q": "Które słowo pasuje?", "it": "La collega con ___ lavoro è molto affidabile.", "pl": "Koleżanka, z którą pracuję, jest bardzo solidna.", "options": ["cui", "che", "chi"], "answer": 0, "why": "Po przyimku *con* „którą” to *cui*." },
+    { "id": "persone.e03", "type": "gap", "it": "È una persona ___ dice sempre la verità.", "pl": "To osoba, która zawsze mówi prawdę.", "answers": ["che"], "why": "„Która” jest tu podmiotem i nie ma przed nią przyimka, więc *che*." },
+    { "id": "persone.e04", "type": "listen", "it": "È una persona di cui ti puoi fidare.", "options": ["To osoba, której możesz zaufać.", "To osoba, która ci ufa.", "To osoba, z którą się dogadasz."], "answer": 0, "why": "*Fidarsi* łączy się z *di*, dlatego *di cui* to tutaj „której”." },
+    { "id": "persone.e05", "type": "gap", "it": "Il vicino ___ ti ho parlato è molto testardo.", "pl": "Sąsiad, o którym ci mówiłem, jest bardzo uparty.", "answers": ["di cui", "del quale"], "why": "„Mówić o kimś” to *parlare di*, więc „o którym” to *di cui*." },
+    { "id": "persone.e06", "type": "choice", "q": "Które słowo pasuje?", "it": "___ arriva tardi non trova posto.", "pl": "Kto przychodzi późno, nie znajduje miejsca.", "options": ["Chi", "Che", "Cui"], "answer": 0, "why": "Nie ma rzeczownika, chodzi o „tego, kto”, więc *chi* i czasownik w liczbie pojedynczej." },
+    { "id": "persone.e07", "type": "gap", "it": "Non credo a tutto ___ dice.", "pl": "Nie wierzę we wszystko, co on mówi.", "answers": ["quello che", "ciò che", "quel che"], "why": "Po *tutto* polskie „co” to *quello che* albo *ciò che*, samo *che* nie wystarczy." },
+    { "id": "persone.e08", "type": "order", "pl": "Dziewczyna, do której napisałem, jest nieśmiała.", "words": ["La", "ragazza", "a", "cui", "ho", "scritto", "è", "timida"], "answers": ["La ragazza a cui ho scritto è timida", "È timida la ragazza a cui ho scritto"], "why": "„Pisać do kogoś” to *scrivere a*, więc „do której” to *a cui*." },
+    { "id": "persone.e09", "type": "gap", "it": "Questa è la casa ___ sono nato.", "pl": "To jest dom, w którym się urodziłem.", "answers": ["in cui", "dove", "nella quale"], "why": "„W którym” to *in cui*, a gdy mowa o miejscu, można też powiedzieć *dove*." },
+    { "id": "persone.e10", "type": "rewrite", "q": "Połącz oba zdania w jedno.", "it": "Ho un cugino. Lui vive in Canada.", "pl": "Mam kuzyna. On mieszka w Kanadzie. → Mam kuzyna, który mieszka w Kanadzie.", "answers": ["Ho un cugino che vive in Canada.", "Io ho un cugino che vive in Canada."], "why": "*Che* zastępuje *lui*, dlatego *lui* znika." },
+    { "id": "persone.e11", "type": "rewrite", "q": "Połącz oba zdania w jedno.", "it": "Marta è un'amica. Esco spesso con lei.", "pl": "Marta to przyjaciółka. Często z nią wychodzę. → Marta to przyjaciółka, z którą często wychodzę.", "answers": ["Marta è un'amica con cui esco spesso.", "Marta è un'amica con la quale esco spesso.", "Marta è un'amica con cui spesso esco."], "why": "*Con lei* zmienia się w *con cui* i przechodzi na początek drugiej części." },
+    { "id": "persone.e12", "type": "translate", "pl": "To osoba, z którą się dobrze dogaduję.", "answers": ["È una persona con cui vado d'accordo.", "È una persona con cui vado molto d'accordo.", "È una persona con la quale vado d'accordo.", "È una persona con la quale vado molto d'accordo.", "È una persona con cui mi trovo bene.", "È la persona con cui vado d'accordo.", "Questa è una persona con cui vado d'accordo.", "È la persona con cui vado molto d'accordo.", "Questa è una persona con cui vado molto d'accordo.", "È una persona con cui mi intendo bene."], "needs": ["persone.daccordo"], "why": "*Andare d'accordo* łączy się z *con*, a po przyimku stoi *cui*." }
+  ],
+  "phrases": [
+    { "id": "persone.f01", "it": ["È una persona di cui mi fido."], "pl": "To osoba, której ufam.", "pron": "e U-na per-SO-na di KU-i mi FI-do" },
+    { "id": "persone.f02", "it": ["Che tipo è?"], "pl": "Jaki on jest? (z charakteru)", "pron": "ke TI-po e" },
+    { "id": "persone.f03", "it": ["Andiamo molto d'accordo."], "pl": "Świetnie się dogadujemy.", "pron": "an-DJA-mo MOL-to dak-KOR-do" },
+    { "id": "persone.f04", "it": ["Non sopporto chi arriva in ritardo."], "pl": "Nie znoszę tych, którzy się spóźniają.", "pron": "non sop-POR-to ki ar-RI-wa in ri-TAR-do" },
+    { "id": "persone.f05", "it": ["È il collega di cui ti ho parlato."], "pl": "To kolega, o którym ci mówiłem.", "pron": "e il kol-LE-ga di KU-i ti o par-LA-to" },
+    { "id": "persone.f06", "it": ["Non è quello che volevo dire."], "pl": "Nie to chciałem powiedzieć.", "pron": "non e KUEL-lo ke wo-LE-wo DI-re" }
+  ],
+  "reading": {
+    "id": "persone.r01", "title": "Il Generale del terzo piano",
+    "parts": [
+      { "it": "Nel mio palazzo vive una signora che tutti chiamano «il Generale». In realtà si chiama Ornella e ha settantotto anni.", "pl": "W moim bloku mieszka pani, którą wszyscy nazywają „Generałem”. Tak naprawdę ma na imię Ornella i ma siedemdziesiąt osiem lat." },
+      { "it": "Ha un carattere difficile. È testarda, litiga con tutti e non sopporta chi lascia la bicicletta davanti all'ascensore.", "pl": "Ma trudny charakter. Jest uparta, kłóci się ze wszystkimi i nie znosi tych, którzy zostawiają rower przed windą." },
+      { "it": "All'inizio avevo paura di lei. Quando la incontravo sulle scale, la salutavo e scappavo.", "pl": "Na początku się jej bałem. Gdy spotykałem ją na schodach, mówiłem „dzień dobry” i uciekałem." },
+      { "it": "Poi, l'inverno scorso, sono stato male per una settimana. Il secondo giorno ho trovato davanti alla porta una borsa in cui c'erano una zuppa calda, due arance e un biglietto: «Mangi e non dica niente».", "pl": "Potem, zeszłej zimy, przez tydzień chorowałem. Drugiego dnia znalazłem pod drzwiami torbę, w której były gorąca zupa, dwie pomarańcze i karteczka: „Niech pan je i nic nie mówi”." },
+      { "it": "La zuppa è arrivata ogni giorno, fino a domenica.", "pl": "Zupa pojawiała się codziennie, aż do niedzieli." },
+      { "it": "Ma quello che mi ha sorpreso di più è un'altra cosa. La signora Bassi, la vicina con cui Ornella litiga sempre, mi ha detto: «Il venerdì mi fa la spesa. Non mi saluta, ma me la porta fino in cucina».", "pl": "Ale najbardziej zaskoczyło mnie coś innego. Pani Bassi, sąsiadka, z którą Ornella zawsze się kłóci, powiedziała mi: „W piątki robi mi zakupy. Nie mówi mi dzień dobry, ale przynosi mi je aż do kuchni”." },
+      { "it": "Adesso so di chi mi posso fidare. Ci sono persone che parlano bene e persone che portano la zuppa.", "pl": "Teraz wiem, komu mogę ufać. Są ludzie, którzy ładnie mówią, i ludzie, którzy przynoszą zupę." }
+    ],
+    "questions": [
+      { "id": "persone.q01", "q": "Co znalazł autor pod drzwiami, gdy był chory?", "options": ["Torbę z jedzeniem i karteczką.", "Zakupy od pani Bassi.", "Rower Ornelli."], "answer": 0, "why": "W torbie były *una zuppa calda, due arance e un biglietto*." },
+      { "id": "persone.q02", "q": "Co najbardziej zaskoczyło autora?", "options": ["Że Ornella pomaga sąsiadce, z którą się kłóci.", "Że Ornella ma siedemdziesiąt osiem lat.", "Że pani Bassi nie lubi zupy."], "answer": 0, "why": "Po *quello che mi ha sorpreso di più* następuje historia o zakupach dla pani Bassi." },
+      { "id": "persone.q03", "q": "Co autor chce powiedzieć ostatnim zdaniem?", "options": ["Ważniejsze jest to, co ktoś robi, niż to, co mówi.", "Mili ludzie zawsze dobrze gotują.", "Ornella powinna być grzeczniejsza."], "answer": 0, "why": "Ornella nie jest miła w słowach, ale to na nią można liczyć, dlatego autor jej ufa." }
+    ]
+  },
+  "dialogue": {
+    "id": "persone.d01", "title": "Nowy współlokator", "scene": "Opowiadasz Paoli o człowieku, z którym dzielisz mieszkanie.",
+    "lines": [
+      { "who": "Paola", "it": "Allora, com'è il ragazzo con cui dividi l'appartamento?", "pl": "No i jaki jest ten chłopak, z którym dzielisz mieszkanie?" },
+      { "who": "Ty", "ty": true, "it": "Davide? È un tipo particolare. All'inizio sembra riservato.", "pl": "Davide? To specyficzny typ. Na początku wydaje się zamknięty w sobie." },
+      { "who": "Paola", "it": "E poi?", "pl": "A potem?" },
+      { "who": "Ty", "ty": true, "it": "Poi parla per tre ore di quello che ha mangiato a pranzo.", "pl": "A potem przez trzy godziny opowiada o tym, co jadł na obiad." },
+      { "who": "Paola", "it": "Oddio! Ma andate d'accordo?", "pl": "O matko! Ale dogadujecie się?" },
+      { "who": "Ty", "ty": true, "it": "Sì, perché è affidabile. È uno che paga sempre in tempo.", "pl": "Tak, bo jest solidny. To ktoś, kto zawsze płaci na czas." },
+      { "who": "Paola", "it": "Beato te! La mia coinquilina è pigra e non lava mai i piatti.", "pl": "Ty to masz dobrze! Moja współlokatorka jest leniwa i nigdy nie zmywa." },
+      { "who": "Ty", "ty": true, "it": "È quella che ho conosciuto alla tua festa?", "pl": "To ta, którą poznałem na twojej imprezie?" },
+      { "who": "Paola", "it": "Sì, lei. Non è cattiva, ma ha un difetto che non sopporto: vuole sempre avere ragione.", "pl": "Tak, ona. Nie jest zła, ale ma wadę, której nie znoszę: zawsze chce mieć rację." },
+      { "who": "Ty", "ty": true, "it": "Allora assomiglia a qualcuno di cui mi fido molto!", "pl": "W takim razie jest podobna do kogoś, komu bardzo ufam!" }
+    ]
+  }
+}

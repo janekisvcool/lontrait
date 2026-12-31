@@ -33,7 +33,7 @@
     { "id": "chisei.e05", "type": "listen", "it": "Parlo un po' di italiano.", "options": ["Mówię trochę po włosku.", "Mówię dobrze po włosku.", "Nie mówię po włosku."], "answer": 0, "why": "*Un po'* znaczy „trochę”." },
     { "id": "chisei.e06", "type": "order", "pl": "Nie jestem Włochem.", "words": ["Non", "sono", "italiano"], "answers": ["Non sono italiano"], "why": "*Non* stoi tuż przed czasownikiem." },
     { "id": "chisei.e07", "type": "gap", "it": "Anna e Marco ___ italiani.", "pl": "Anna i Marco są Włochami.", "hint": "essere", "answers": ["sono"], "why": "„Oni są” to *sono*, tak samo jak „jestem”." },
-    { "id": "chisei.e08", "type": "choice", "q": "Jak zapytasz „Skąd jesteś?”", "options": ["Di dove sei?", "Chi sei?", "Come stai?"], "answer": 0, "why": "*Di dove sei?* pyta o pochodzenie. *Chi sei?* to „kim jesteś?”." },
+    { "id": "chisei.e08", "type": "choice", "q": "Jak zapytasz „Skąd jesteś?”?", "options": ["Di dove sei?", "Chi sei?", "Come stai?"], "answer": 0, "why": "*Di dove sei?* pyta o pochodzenie. *Chi sei?* to „kim jesteś?”." },
     { "id": "chisei.e09", "type": "translate", "pl": "Nazywam się Piotr i jestem Polakiem.", "answers": ["Mi chiamo Piotr e sono polacco.", "Io mi chiamo Piotr e sono polacco."], "needs": ["chisei.michiamo", "chisei.polacco"], "why": "„I” to *e* bez akcentu. Narodowość piszesz małą literą." },
     { "id": "chisei.e10", "type": "translate", "pl": "Uczę się włoskiego.", "answers": ["Studio italiano.", "Studio l'italiano."], "needs": ["chisei.studio"], "why": "*Studio* to „uczę się”, a nazwa języka może stać bez rodzajnika." },
     { "id": "chisei.e11", "type": "translate", "pl": "Przepraszam, nie rozumiem. (do pana)", "answers": ["Scusi, non capisco.", "Mi scusi, non capisco."], "needs": ["chisei.capisco"], "why": "Do pana mówisz *scusi*, a „nie” przed czasownikiem to *non*." }
@@ -47,7 +47,7 @@
     { "id": "chisei.f06", "it": ["Scusi, non capisco.", "Mi scusi, non capisco."], "pl": "Przepraszam, nie rozumiem. (do pana)", "pron": "SKU-zi, non ka-PIS-ko" }
   ],
   "dialogue": {
-    "id": "chisei.d01", "title": "Skąd jesteś?", "scene": "Sara, nowa znajoma, chce Cię lepiej poznać.",
+    "id": "chisei.d01", "title": "Skąd jesteś?", "scene": "Sara, nowa znajoma, chce cię lepiej poznać.",
     "lines": [
       { "who": "Sara", "it": "Ciao! Come ti chiami?", "pl": "Cześć! Jak masz na imię?" },
       { "who": "Ty", "ty": true, "it": "Mi chiamo Piotr. E tu?", "pl": "Mam na imię Piotr. A ty?" },

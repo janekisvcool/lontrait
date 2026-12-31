@@ -1,0 +1,85 @@
+{
+  "id": "istruzioni", "order": 30, "level": "B1",
+  "title": "Daj mi to, powiedz mu to", "titleIt": "Istruzioni per l'uso",
+  "goal": "Krótko powiesz, żeby ktoś ci coś dał, wytłumaczył lub oddał, i zrozumiesz instrukcje domowe.",
+  "words": [
+    { "id": "istruzioni.istruzioni", "it": ["le istruzioni"], "g": "f", "plural": true, "pl": "instrukcja (obsługi; liczba mnoga)", "pron": "le is-tru-CJO-ni", "ex": { "it": "Hai letto le istruzioni?", "pl": "Przeczytałeś instrukcję?" }, "note": "Włosi mówią o instrukcji obsługi w liczbie mnogiej: *le istruzioni per l'uso*." },
+    { "id": "istruzioni.montare", "it": ["montare", "assemblare"], "pl": "złożyć, zmontować (np. mebel)", "pron": "mon-TA-re", "ex": { "it": "Ho montato l'armadio da solo.", "pl": "Sam złożyłem szafę." }, "note": "Rozłożyć na części to *smontare*." },
+    { "id": "istruzioni.funzionare", "it": ["funzionare"], "pl": "działać (o urządzeniu, planie)", "pron": "fun-cjo-NA-re", "ex": { "it": "Il wifi non funziona.", "pl": "Wi-Fi nie działa." } },
+    { "id": "istruzioni.accendere", "it": ["accendere"], "pl": "włączyć (światło, urządzenie)", "pron": "at-CZEN-de-re", "ex": { "it": "Puoi accendere la luce?", "pl": "Możesz włączyć światło?" }, "note": "Imiesłów jest nieregularny: *ho acceso*." },
+    { "id": "istruzioni.spegnere", "it": ["spegnere"], "pl": "wyłączyć (światło, urządzenie)", "pron": "SPE-nie-re", "ex": { "it": "Ho dimenticato di spegnere il forno.", "pl": "Zapomniałem wyłączyć piekarnik." }, "note": "Imiesłów jest nieregularny: *ho spento*." },
+    { "id": "istruzioni.premere", "it": ["premere", "schiacciare"], "pl": "nacisnąć (przycisk)", "pron": "PRE-me-re", "ex": { "it": "Devi premere due volte.", "pl": "Musisz nacisnąć dwa razy." } },
+    { "id": "istruzioni.pulsante", "it": ["il pulsante", "il tasto", "il bottone"], "g": "m", "pl": "przycisk (na urządzeniu)", "pron": "il pul-SAN-te", "ex": { "it": "Il pulsante verde è per accendere.", "pl": "Zielony przycisk służy do włączania." }, "note": "Klawisz klawiatury to *il tasto*, a *il bottone* to też guzik przy koszuli." },
+    { "id": "istruzioni.telecomando", "it": ["il telecomando"], "g": "m", "pl": "pilot (do telewizora)", "pron": "il te-le-ko-MAN-do", "ex": { "it": "Dov'è il telecomando?", "pl": "Gdzie jest pilot?" } },
+    { "id": "istruzioni.presa", "it": ["la presa", "la presa elettrica", "la presa di corrente"], "g": "f", "pl": "gniazdko (elektryczne)", "pron": "la PRE-za", "ex": { "it": "C'è una presa dietro il letto.", "pl": "Za łóżkiem jest gniazdko." } },
+    { "id": "istruzioni.lavastoviglie", "it": ["la lavastoviglie"], "g": "f", "pl": "zmywarka", "pron": "la la-wa-sto-WI-lje", "ex": { "it": "La lavastoviglie è piena.", "pl": "Zmywarka jest pełna." }, "note": "W liczbie mnogiej się nie zmienia: *due lavastoviglie*." },
+    { "id": "istruzioni.rompersi", "it": ["rompersi", "guastarsi"], "pl": "zepsuć się (o urządzeniu)", "pron": "ROM-per-si", "ex": { "it": "Si è rotto il frigorifero.", "pl": "Zepsuła się lodówka." }, "note": "*Rompersi* to też „stłuc się” i „złamać się”. Imiesłów: *rotto*." },
+    { "id": "istruzioni.aggiustare", "it": ["aggiustare", "riparare"], "pl": "naprawić", "pron": "ad-dżus-TA-re", "ex": { "it": "Mio zio sa aggiustare tutto.", "pl": "Mój wujek umie wszystko naprawić." } },
+    { "id": "istruzioni.cacciavite", "it": ["il cacciavite"], "g": "m", "pl": "śrubokręt", "pron": "il kat-cza-WI-te", "ex": { "it": "Mi passi il cacciavite?", "pl": "Podasz mi śrubokręt?" } },
+    { "id": "istruzioni.pila", "it": ["la pila", "la batteria"], "g": "f", "pl": "bateria (np. do pilota)", "pron": "la PI-la", "ex": { "it": "Bisogna cambiare le pile.", "pl": "Trzeba wymienić baterie." }, "note": "Bateria w telefonie to tylko *la batteria*." }
+  ],
+  "grammar": {
+    "title": "Me lo, glielo: dwa zaimki naraz",
+    "points": [
+      { "text": "Gdy obok siebie stoją „komu” i „co”, najpierw idzie „komu”, tak jak w polskim „daj mi to”. *Mi*, *ti*, *ci*, *vi* zmieniają wtedy *i* na *e*.", "table": [["mi + lo = me lo", "mi to, mi go"], ["ti + la = te la", "ci ją"], ["ci + li = ce li", "nam ich, nam je"], ["vi + le = ve le", "wam je"]], "examples": [{ "it": "Te lo spiego io.", "pl": "Ja ci to wytłumaczę." }] },
+      { "text": "„Jemu”, „jej”, „im”, a także „panu” i „pani” łączą się z drugim zaimkiem w jedno słowo, które zaczyna się na *glie-*. Z samego zaimka nie widać, o kogo chodzi, pokazuje to kontekst.", "table": [["glielo", "mu / jej / im go, to"], ["gliela", "mu / jej / im ją"], ["glieli", "mu / jej / im ich, je (rodzaj męski)"], ["gliele", "mu / jej / im je (rodzaj żeński)"]], "examples": [{ "it": "Il libro di Anna? Glielo porto domani.", "pl": "Książka Anny? Zaniosę jej ją jutro." }] },
+      { "text": "Para zaimków stoi przed odmienionym czasownikiem. Do bezokolicznika przykleja się na końcu, a bezokolicznik traci *-e*. Przy *potere*, *volere* i *dovere* masz wybór.", "examples": [{ "it": "Me lo puoi dire?", "pl": "Możesz mi to powiedzieć?" }, { "it": "Puoi dirmelo?", "pl": "Możesz mi to powiedzieć?" }] },
+      { "text": "W poleceniu na „ty” zaimki też są na końcu, w jednym słowie. Po krótkich *da'*, *di'*, *fa'* podwaja się spółgłoska. Akcent zostaje na czasowniku: *DAM-me-lo*, *SPJE-ga-me-lo*. W formie grzecznościowej zaimki wracają przed czasownik.", "table": [["dammelo", "daj mi to"], ["dimmelo", "powiedz mi to"], ["spiegamelo", "wytłumacz mi to"], ["non dirglielo", "nie mów mu tego"], ["me lo dica", "proszę mi to powiedzieć"]] },
+      { "text": "W *passato prossimo* przed *ho*, *hai*, *ha* zaimki *lo* i *la* skracają się do *l'*, a imiesłów dopasowuje końcówkę do rzeczy.", "examples": [{ "it": "La torta? Me l'ha portata Sara.", "pl": "Tort? Przyniosła mi go Sara." }, { "it": "Le chiavi? Gliele ho date ieri.", "pl": "Klucze? Dałem mu je wczoraj." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "istruzioni.e01", "type": "choice", "q": "Która forma pasuje?", "it": "___ spiego subito.", "pl": "Zaraz ci to wytłumaczę.", "options": ["Te lo", "Ti lo", "Lo ti"], "answer": 0, "why": "Najpierw „komu”, potem „co”, a *ti* przed *lo* zmienia się w *te*." },
+    { "id": "istruzioni.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Il cacciavite di Luca? ___ porto domani.", "pl": "Śrubokręt Luki? Zaniosę mu go jutro.", "options": ["Glielo", "Gli lo", "Gliela"], "answer": 0, "why": "*Gli* i *lo* łączą się w jedno słowo, a *cacciavite* jest rodzaju męskiego." },
+    { "id": "istruzioni.e03", "type": "gap", "it": "La password? ___ do subito.", "pl": "Hasło? Zaraz ci je dam.", "hint": "ti + la", "answers": ["Te la"], "why": "*La password* jest żeńskie, więc *la*, a *ti* zmienia się w *te*." },
+    { "id": "istruzioni.e04", "type": "listen", "it": "Quando hai finito con il cacciavite, me lo restituisci?", "options": ["Gdy skończysz ze śrubokrętem, oddasz mi go?", "Gdy skończysz ze śrubokrętem, oddasz mu go?", "Gdy znajdziesz śrubokręt, naprawisz mi to?"], "answer": 0, "why": "*Me lo* to „mi go”. „Mu go” brzmiałoby *glielo*." },
+    { "id": "istruzioni.e05", "type": "gap", "it": "Ho le chiavi di Anna. ___ porto stasera.", "pl": "Mam klucze Anny. Zaniosę jej je wieczorem.", "hint": "le + le", "answers": ["Gliele"], "why": "„Jej” (*le*) w parze zmienia się w *glie-*, a klucze to rodzaj żeński w liczbie mnogiej: *gliele*." },
+    { "id": "istruzioni.e06", "type": "choice", "q": "Mówisz do kolegi: „Daj mi to!”. Jak to brzmi po włosku?", "options": ["Dammelo!", "Damelo!", "Me lo dammi!"], "answer": 0, "why": "Po *da'* podwaja się *m*, a oba zaimki stoją na końcu w jednym słowie." },
+    { "id": "istruzioni.e07", "type": "gap", "it": "Non capisco questa regola. ___, per favore!", "pl": "Nie rozumiem tej zasady. Wytłumacz mi ją, proszę!", "hint": "spiegare + mi + la", "answers": ["Spiegamela"], "why": "W poleceniu na „ty” zaimki przyklejają się do *spiega*. *La regola* jest żeńska, więc *-mela*." },
+    { "id": "istruzioni.e08", "type": "order", "pl": "Powiem wam to jutro.", "words": ["Ve", "lo", "dico", "domani"], "answers": ["Ve lo dico domani", "Domani ve lo dico"], "why": "*Vi* i *lo* dają *ve lo*, a cała para stoi przed czasownikiem." },
+    { "id": "istruzioni.e09", "type": "gap", "it": "La ricetta? Me l'ha ___ mia nonna.", "pl": "Przepis? Dała mi go babcia.", "hint": "dare", "answers": ["data"], "why": "W *l'* ukrywa się *la* (*la ricetta*), więc imiesłów kończy się na *-a*." },
+    { "id": "istruzioni.e10", "type": "rewrite", "q": "Zastąp „co” i „komu” zaimkami.", "it": "Porto il telecomando a Paolo.", "pl": "Zanoszę pilota Paolowi. → Zanoszę mu go.", "answers": ["Glielo porto.", "Io glielo porto."], "why": "*A Paolo* to *gli*, *il telecomando* to *lo*, razem *glielo* przed czasownikiem." },
+    { "id": "istruzioni.e11", "type": "rewrite", "q": "Zastąp „mi” i „prawdę” parą zaimków.", "it": "Puoi dirmi la verità?", "pl": "Możesz mi powiedzieć prawdę? → Możesz mi ją powiedzieć?", "answers": ["Puoi dirmela?", "Me la puoi dire?", "Tu puoi dirmela?", "Tu me la puoi dire?"], "why": "Zaimki przyklejasz do bezokolicznika bez *-e* (*dir-*) albo stawiasz przed *puoi*." },
+    { "id": "istruzioni.e12", "type": "translate", "pl": "Kto ci to wytłumaczył? (użyj dwóch zaimków)", "answers": ["Chi te l'ha spiegato?", "Chi te lo ha spiegato?"], "why": "*Ti* zmienia się w *te*, a *lo* przed *ha* zwykle skraca się do *l'*." }
+  ],
+  "phrases": [
+    { "id": "istruzioni.f01", "it": ["Me lo puoi spiegare?", "Puoi spiegarmelo?"], "pl": "Możesz mi to wytłumaczyć?", "pron": "me lo puoj spje-GA-re" },
+    { "id": "istruzioni.f02", "it": ["Te lo dico dopo."], "pl": "Powiem ci to później.", "pron": "te lo DI-ko DO-po" },
+    { "id": "istruzioni.f03", "it": ["Dammelo, ci penso io."], "pl": "Daj mi to, ja się tym zajmę.", "pron": "DAM-me-lo, czi PEN-so I-o" },
+    { "id": "istruzioni.f04", "it": ["Non funziona. Si è rotto?"], "pl": "Nie działa. Zepsuło się?", "pron": "non fun-CJO-na. si e ROT-to" },
+    { "id": "istruzioni.f05", "it": ["Gliel'ho già detto due volte.", "Glielo ho già detto due volte."], "pl": "Już mu to mówiłem dwa razy.", "pron": "lje-LO dża DET-to DU-e WOL-te" },
+    { "id": "istruzioni.f06", "it": ["Quando me lo restituisci?"], "pl": "Kiedy mi to oddasz?", "pron": "KUAN-do me lo res-ti-tu-I-szi" }
+  ],
+  "reading": {
+    "id": "istruzioni.r01", "title": "Un biglietto sul frigorifero",
+    "parts": [
+      { "it": "Caro ospite, benvenuto! Le istruzioni per questa casa sono tante, ma te le spiego con calma.", "pl": "Drogi gościu, witaj! Instrukcji do tego domu jest dużo, ale spokojnie ci je wytłumaczę." },
+      { "it": "La lavastoviglie fa un rumore strano. Non si è rotta: canta. Premi il pulsante due volte e lasciala in pace.", "pl": "Zmywarka dziwnie hałasuje. Nie zepsuła się, ona śpiewa. Naciśnij przycisk dwa razy i zostaw ją w spokoju." },
+      { "it": "La presa vicino alla finestra non funziona. Aldo, il vicino, ogni estate mi promette: «Domani te la aggiusto!»", "pl": "Gniazdko przy oknie nie działa. Aldo, sąsiad, co lato mi obiecuje: „Jutro ci je naprawię!”" },
+      { "it": "A proposito di Aldo: il cacciavite rosso nel cassetto è suo. Restituisciglielo tu, per favore, perché io me lo dimentico sempre.", "pl": "A skoro mowa o Aldzie: czerwony śrubokręt w szufladzie jest jego. Oddaj mu go, proszę, bo ja zawsze o tym zapominam." },
+      { "it": "Sul tavolo c'è una torta di mele. È per te, ma la vuole anche il gatto del terzo piano. Non dargliela, neanche quando piange!", "pl": "Na stole jest ciasto z jabłkami. Jest dla ciebie, ale chce je też kot z trzeciego piętra. Nie dawaj mu go, nawet gdy płacze!" },
+      { "it": "Prima di partire, spegni tutte le luci e lascia le chiavi ad Aldo. Lui me le porta la sera, e così beviamo un bicchiere di vino insieme.", "pl": "Przed wyjazdem wyłącz wszystkie światła i zostaw klucze Aldowi. On mi je przynosi wieczorem i wtedy pijemy razem kieliszek wina." },
+      { "it": "Sì, lo so: potresti anche mettermele nella cassetta della posta. Ma non dirglielo, ti prego. Un abbraccio, Pina", "pl": "Tak, wiem: mógłbyś też wrzucić mi je do skrzynki na listy. Ale nie mów mu tego, proszę cię. Ściskam, Pina" }
+    ],
+    "questions": [
+      { "id": "istruzioni.q01", "q": "Co gość ma zrobić z czerwonym śrubokrętem?", "options": ["Oddać go sąsiadowi.", "Naprawić nim gniazdko.", "Schować go do szuflady."], "answer": 0, "why": "*Restituisciglielo* to „oddaj mu go”, a śrubokręt należy do Alda." },
+      { "id": "istruzioni.q02", "q": "Co Pina pisze o zmywarce?", "options": ["Że hałasuje, ale działa.", "Że się zepsuła.", "Że nie wolno jej włączać."], "answer": 0, "why": "*Non si è rotta: canta* to żart: hałas jest normalny, wystarczy nacisnąć przycisk dwa razy." },
+      { "id": "istruzioni.q03", "q": "Dlaczego Pina chce, żeby klucze trafiły do Alda?", "options": ["Bo dzięki temu Aldo ją odwiedza.", "Bo nie ma skrzynki na listy.", "Bo Aldo wynajmuje mieszkanie następnym gościom."], "answer": 0, "why": "Skrzynka by wystarczyła, ale wtedy nie byłoby wspólnego wieczoru. Dlatego prosi: *non dirglielo*." }
+    ]
+  },
+  "dialogue": {
+    "id": "istruzioni.d01", "title": "Śpiewająca zmywarka", "scene": "Mieszkasz przez tydzień w domu koleżanki. Dzwonisz do niej, bo coś nie działa.",
+    "lines": [
+      { "who": "Ty", "ty": true, "it": "Ciao Sara, scusa il disturbo. La lavastoviglie non funziona.", "pl": "Cześć, Sara, przepraszam, że przeszkadzam. Zmywarka nie działa." },
+      { "who": "Sara", "it": "Hai letto le istruzioni? Te le ho lasciate sul frigorifero.", "pl": "Czytałeś instrukcję? Zostawiłam ci ją na lodówce." },
+      { "who": "Ty", "ty": true, "it": "Sì, ma non le capisco. Me lo spieghi tu?", "pl": "Tak, ale jej nie rozumiem. Wytłumaczysz mi to?" },
+      { "who": "Sara", "it": "Certo. Vedi il pulsante verde? Tienilo premuto per tre secondi.", "pl": "Jasne. Widzisz zielony przycisk? Przytrzymaj go trzy sekundy." },
+      { "who": "Ty", "ty": true, "it": "L'ho già fatto, ma non succede niente.", "pl": "Już to zrobiłem, ale nic się nie dzieje." },
+      { "who": "Sara", "it": "Allora è la presa. Ogni tanto si rompe.", "pl": "W takim razie to gniazdko. Czasem się psuje." },
+      { "who": "Ty", "ty": true, "it": "Posso aggiustartela io. Hai un cacciavite?", "pl": "Mogę ci je naprawić. Masz śrubokręt?" },
+      { "who": "Sara", "it": "L'ho prestato a Marco. Chiediglielo, abita al secondo piano.", "pl": "Pożyczyłam go Marcowi. Poproś go o niego, mieszka na drugim piętrze." },
+      { "who": "Ty", "ty": true, "it": "Va bene. E poi glielo restituisco o lo tengo qui?", "pl": "Dobrze. A potem mu go oddać czy zatrzymać tutaj?" },
+      { "who": "Sara", "it": "Tienilo tu, è mio! Marco se lo dimentica sempre.", "pl": "Zatrzymaj, jest mój! Marco zawsze o tym zapomina." }
+    ]
+  }
+}

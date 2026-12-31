@@ -1,0 +1,91 @@
+{
+  "id": "destino", "order": 47, "level": "B2",
+  "title": "Gdyby wtedy…", "titleIt": "Scherzi del destino",
+  "goal": "Powiesz, co by było, gdyby w przeszłości coś potoczyło się inaczej.",
+  "words": [
+    { "id": "destino.destino", "it": ["il destino", "il fato", "la sorte"], "g": "m", "pl": "przeznaczenie, los", "pron": "il de-STI-no", "ex": { "it": "Forse era destino che ci incontrassimo.", "pl": "Może było nam pisane się spotkać." } },
+    { "id": "destino.imprevedibile", "it": ["imprevedibile"], "pl": "nieprzewidywalny", "pron": "im-pre-we-DI-bi-le", "ex": { "it": "La vita è imprevedibile.", "pl": "Życie jest nieprzewidywalne." } },
+    { "id": "destino.percaso", "it": ["per caso", "casualmente"], "pl": "przypadkiem", "pron": "per KA-zo", "ex": { "it": "L'ho saputo per caso.", "pl": "Dowiedziałem się o tym przypadkiem." } },
+    { "id": "destino.fortuna", "it": ["il colpo di fortuna"], "g": "m", "pl": "łut szczęścia, szczęśliwy traf", "pron": "il KOL-po di for-TU-na", "ex": { "it": "Trovare quella casa è stato un colpo di fortuna.", "pl": "Znalezienie tego domu to był łut szczęścia." } },
+    { "id": "destino.svolta", "it": ["la svolta"], "g": "f", "pl": "punkt zwrotny, przełom", "pron": "la ZWOL-ta", "ex": { "it": "Quel viaggio è stato una svolta nella mia vita.", "pl": "Ta podróż była punktem zwrotnym w moim życiu." } },
+    { "id": "destino.bivio", "it": ["il bivio"], "g": "m", "pl": "rozwidlenie dróg, rozdroże", "pron": "il BI-wjo", "ex": { "it": "A trent'anni mi sono trovato a un bivio.", "pl": "W wieku trzydziestu lat znalazłem się na rozdrożu." } },
+    { "id": "destino.occasione", "it": ["cogliere l'occasione", "cogliere l'opportunità"], "pl": "skorzystać z okazji (dosłownie: „zerwać” okazję)", "pron": "KO-lje-re lok-ka-ZJO-ne", "ex": { "it": "Ho colto l'occasione e sono partito.", "pl": "Skorzystałem z okazji i wyjechałem." }, "note": "Imiesłów jest nieregularny: *colto*." },
+    { "id": "destino.passi", "it": ["tornare sui propri passi"], "pl": "zawrócić, wycofać się z decyzji (dosłownie: wrócić po własnych krokach)", "pron": "tor-NA-re suj PRO-pri PAS-si", "ex": { "it": "Ormai era tardi per tornare sui propri passi.", "pl": "Było już za późno, żeby się wycofać." }, "note": "O konkretnej osobie: *sono tornato sui miei passi*." },
+    { "id": "destino.voltarepagina", "it": ["voltare pagina"], "pl": "zamknąć pewien rozdział i zacząć od nowa (dosłownie: przewrócić kartkę)", "pron": "wol-TA-re PA-dżi-na", "ex": { "it": "Dopo il divorzio ha voltato pagina.", "pl": "Po rozwodzie zaczął nowe życie." } },
+    { "id": "destino.imbattersi", "it": ["imbattersi in", "imbattersi"], "pl": "natknąć się (na kogoś, na coś)", "pron": "im-BAT-ter-si in", "ex": { "it": "Mi sono imbattuto in un vecchio amico.", "pl": "Natknąłem się na starego przyjaciela." } },
+    { "id": "destino.fareintempo", "it": ["fare in tempo", "fare in tempo a"], "pl": "zdążyć (coś zrobić)", "pron": "FA-re in TEM-po", "ex": { "it": "Non ho fatto in tempo a salutarla.", "pl": "Nie zdążyłem się z nią pożegnać." } },
+    { "id": "destino.primopasso", "it": ["fare il primo passo"], "pl": "zrobić pierwszy krok", "pron": "FA-re il PRI-mo PAS-so", "ex": { "it": "Nessuno dei due voleva fare il primo passo.", "pl": "Żadne z nich nie chciało zrobić pierwszego kroku." } },
+    { "id": "destino.perunpelo", "it": ["per un pelo", "per poco", "per un soffio"], "pl": "o włos, ledwo", "pron": "per un PE-lo", "ex": { "it": "Ho perso il treno per un pelo.", "pl": "Spóźniłem się na pociąg o włos." } },
+    { "id": "destino.sennodipoi", "it": ["con il senno di poi", "col senno di poi"], "pl": "z perspektywy czasu (gdy już mądrzy po fakcie)", "pron": "kon il SEN-no di poj", "ex": { "it": "Con il senno di poi è facile giudicare.", "pl": "Z perspektywy czasu łatwo jest oceniać." } },
+    { "id": "destino.andareafinire", "it": ["andare a finire"], "pl": "skończyć się, potoczyć się (o tym, jak się sprawy ułożą)", "pron": "an-DA-re a fi-NI-re", "ex": { "it": "E com'è andata a finire?", "pl": "I jak to się skończyło?" } },
+    { "id": "destino.inevitabile", "it": ["inevitabile"], "pl": "nieunikniony", "pron": "i-ne-wi-TA-bi-le", "ex": { "it": "Un incontro tra i due era inevitabile.", "pl": "Spotkanie tych dwojga było nieuniknione." } }
+  ],
+  "grammar": {
+    "title": "Gdybym był wiedział: se avessi saputo, sarei venuto",
+    "points": [
+      { "text": "Mówisz o czymś, co się nie stało i już się nie zmieni. Po polsku „gdybym wiedział, przyszedłbym” może dotyczyć i teraz, i wtedy. Włoski ma na „wtedy” osobne formy: *se* + congiuntivo trapassato, a w drugiej części condizionale passato.", "examples": [{ "it": "Se avessi saputo, sarei venuto.", "pl": "Gdybym (wtedy) wiedział, przyszedłbym." }, { "it": "Se sapessi, verrei.", "pl": "Gdybym (teraz) wiedział, przyszedłbym." }] },
+      { "text": "Część z *se*: *avessi* albo *fossi* + imiesłów. To warunek, który się nie spełnił.", "table": [["se avessi saputo", "gdybym wiedział"], ["se avessi saputo (tu)", "gdybyś wiedział"], ["se avesse saputo", "gdyby wiedział, wiedziała"], ["se fossimo partiti", "gdybyśmy wyjechali"], ["se foste partiti", "gdybyście wyjechali"], ["se fossero partiti", "gdyby wyjechali"]] },
+      { "text": "Część ze skutkiem: *avrei* albo *sarei* + imiesłów. Wybór *avere* czy *essere* jest taki sam jak w passato prossimo, a po *essere* imiesłów zgadza się z osobą.", "table": [["avrei detto", "powiedziałbym"], ["avresti fatto", "zrobiłbyś"], ["sarebbe andata", "poszłaby"], ["ci saremmo persi", "zgubilibyśmy się"]], "examples": [{ "it": "Se Anna fosse uscita prima, sarebbe arrivata in tempo.", "pl": "Gdyby Anna wyszła wcześniej, zdążyłaby na czas." }] },
+      { "text": "W takich zdaniach po *se* nigdy nie stawiaj *avrei* ani *sarei*. Polskie „by” jest w obu częściach zdania, ale włoski condizionale stoi tylko w tej drugiej. Kolejność części jest dowolna.", "examples": [{ "it": "Non ti avrei conosciuta se non avessi perso il treno.", "pl": "Nie poznałbym cię, gdybym nie spóźnił się na pociąg." }] },
+      { "text": "W luźnej rozmowie Włosi często zastępują obie formy zwykłym imperfetto. Warto to rozumieć, ale w piśmie i oficjalnie używaj pełnych form.", "examples": [{ "it": "Se lo sapevo, non venivo.", "pl": "Gdybym wiedział, tobym nie przyszedł." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "destino.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Se non ___ il treno, non ti avrei conosciuta.", "pl": "Gdybym nie spóźnił się na pociąg, nie poznałbym cię.", "options": ["avrei perso", "avessi perso", "ho perso"], "answer": 1, "why": "Po *se* o niespełnionej przeszłości stoi congiuntivo trapassato, a condizionale tylko w drugiej części." },
+    { "id": "destino.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Se fossi partito prima, ___ in tempo.", "pl": "Gdybym wyjechał wcześniej, dotarłbym na czas.", "options": ["fossi arrivato", "avrei arrivato", "sarei arrivato"], "answer": 2, "why": "Skutek wyraża condizionale passato, a *arrivare* łączy się z *essere*, stąd *sarei*." },
+    { "id": "destino.e03", "type": "gap", "it": "Se lo ___, te l'avrei detto.", "pl": "Gdybym to wtedy wiedział, powiedziałbym ci.", "hint": "sapere", "answers": ["avessi saputo"], "why": "Warunek z przeszłości to *avessi* + imiesłów, bo *sapere* tworzy czasy złożone z *avere*." },
+    { "id": "destino.e04", "type": "gap", "it": "Se avessi avuto più tempo, ___ anche al museo.", "pl": "Gdybym miał więcej czasu, poszedłbym też do muzeum.", "hint": "andare", "answers": ["sarei andato"], "why": "*Andare* łączy się z *essere*, a imiesłów ma męską końcówkę *-o*, bo mówi mężczyzna." },
+    { "id": "destino.e05", "type": "listen", "it": "Se mi avesse dato retta, non avrebbe perso il lavoro.", "options": ["Gdybym go posłuchał, nie straciłbym pracy.", "Gdyby mnie posłuchał, nie straciłby pracy.", "Jeśli mnie posłucha, nie straci pracy."], "answer": 1, "why": "*Avesse* i *avrebbe* to trzecia osoba, a *mi* mówi, kogo nie posłuchał." },
+    { "id": "destino.e06", "type": "gap", "it": "Che cosa ___ se non ti fossi trasferito a Torino?", "pl": "Co byś zrobił, gdybyś nie przeprowadził się do Turynu?", "hint": "fare", "answers": ["avresti fatto"], "why": "Pytasz o skutek, więc używasz condizionale passato; dla *tu* to *avresti* + imiesłów." },
+    { "id": "destino.e07", "type": "choice", "q": "Tak mówi się w luźnej rozmowie. Co to znaczy?", "it": "Se me lo dicevi, venivo a prenderti.", "optLang": "pl", "options": ["Gdybyś mi powiedział, przyjechałbym po ciebie.", "Jeśli mi powiesz, przyjadę po ciebie.", "Kazałeś mi po siebie przyjechać."], "answer": 0, "why": "W mowie potocznej imperfetto w obu częściach zastępuje *se me l'avessi detto, sarei venuto*." },
+    { "id": "destino.e08", "type": "order", "pl": "Gdybyśmy wyszli wcześniej, nie spóźnilibyśmy się na samolot.", "words": ["Se", "fossimo", "usciti", "prima", "non", "avremmo", "perso", "l'aereo"], "answers": ["Se fossimo usciti prima non avremmo perso l'aereo", "Non avremmo perso l'aereo se fossimo usciti prima"], "why": "Forma z *fossimo* idzie razem z *se*, a *avremmo* należy do skutku." },
+    { "id": "destino.e09", "type": "gap", "it": "Se Marta non ___ in ritardo, non avrebbe incontrato Paolo.", "pl": "Gdyby Marta nie przyszła spóźniona, nie spotkałaby Paola.", "hint": "arrivare", "answers": ["fosse arrivata"], "why": "Po *essere* imiesłów zgadza się z osobą, więc przy Marcie ma końcówkę *-a*." },
+    { "id": "destino.e10", "type": "rewrite", "q": "Powiedz, co by było, gdyby stało się inaczej. Użyj *se*.", "it": "Non ho studiato, quindi non ho superato l'esame.", "pl": "Nie uczyłem się, więc nie zdałem egzaminu.", "answers": ["Se avessi studiato, avrei superato l'esame.", "Avrei superato l'esame se avessi studiato."], "why": "Rzeczywistość była przecząca, więc niespełniony warunek i jego skutek są twierdzące." },
+    { "id": "destino.e11", "type": "translate", "pl": "Gdybym wyszedł wcześniej, zdążyłbym. (mowa o przeszłości)", "answers": ["Se fossi uscito prima, avrei fatto in tempo.", "Avrei fatto in tempo se fossi uscito prima.", "Se fossi uscito prima, ce l'avrei fatta.", "Ce l'avrei fatta se fossi uscito prima.", "Se uscivo prima, facevo in tempo.", "Se fossi uscito prima, sarei arrivato in tempo.", "Sarei arrivato in tempo se fossi uscito prima."], "needs": ["destino.fareintempo"], "why": "*Uscire* ma *essere*, a *fare in tempo* ma *avere*, więc w jednym zdaniu spotykają się oba." },
+    { "id": "destino.e12", "type": "translate", "pl": "Gdybyś mi to powiedział, pomógłbym ci. (mowa o przeszłości)", "answers": ["Se me l'avessi detto, ti avrei aiutato.", "Se me lo avessi detto, ti avrei aiutato.", "Se me l'avessi detto, ti avrei aiutata.", "Se me lo avessi detto, ti avrei aiutata.", "Ti avrei aiutato se me l'avessi detto.", "Ti avrei aiutato se me lo avessi detto.", "Se me l'avessi detto, ti avrei dato una mano.", "Se me lo avessi detto, ti avrei dato una mano.", "Se me lo dicevi, ti aiutavo.", "Se tu me l'avessi detto, ti avrei aiutato.", "Ti avrei aiutata se me l'avessi detto.", "Ti avrei dato una mano se me l'avessi detto."], "why": "Zaimki stoją przed *avessi* i przed *avrei*, a *me lo* przed samogłoską zwykle skraca się do *me l'*." }
+  ],
+  "phrases": [
+    { "id": "destino.f01", "it": ["Se l'avessi saputo, sarei venuto prima."], "pl": "Gdybym wiedział, przyszedłbym wcześniej.", "pron": "se la-WES-si sa-PU-to, sa-REJ we-NU-to PRI-ma" },
+    { "id": "destino.f02", "it": ["Che cosa avresti fatto al mio posto?"], "pl": "Co byś zrobił na moim miejscu?", "pron": "ke KO-za a-WRE-sti FAT-to al MI-o PO-sto" },
+    { "id": "destino.f03", "it": ["Meno male che non ti ho dato retta!"], "pl": "Całe szczęście, że cię nie posłuchałem!", "pron": "ME-no MA-le ke non ti o DA-to RET-ta" },
+    { "id": "destino.f04", "it": ["Con il senno di poi, rifarei la stessa scelta."], "pl": "Z perspektywy czasu dokonałbym tego samego wyboru.", "pron": "kon il SEN-no di poj, ri-fa-REJ la STES-sa SZEL-ta" },
+    { "id": "destino.f05", "it": ["Ci siamo conosciuti per puro caso."], "pl": "Poznaliśmy się zupełnie przypadkiem.", "pron": "czi SJA-mo ko-no-SZU-ti per PU-ro KA-zo" },
+    { "id": "destino.f06", "it": ["E poi com'è andata a finire?"], "pl": "I jak to się potem skończyło?", "pron": "e poj ko-ME an-DA-ta a fi-NI-re" }
+  ],
+  "reading": {
+    "id": "destino.r01", "title": "Il treno delle 7.12",
+    "parts": [
+      { "it": "Per dieci anni ho preso lo stesso treno, quello delle 7.12, e per dieci anni mi sono seduto nello stesso vagone.", "pl": "Przez dziesięć lat jeździłem tym samym pociągiem, tym o 7.12, i przez dziesięć lat siadałem w tym samym wagonie." },
+      { "it": "Una mattina di novembre la sveglia non ha suonato: sono arrivato in stazione di corsa e ho perso il treno per un pelo.", "pl": "Pewnego listopadowego ranka budzik nie zadzwonił: przybiegłem na dworzec i spóźniłem się na pociąg o włos." },
+      { "it": "Ero furioso. Sono entrato nel bar di fronte, dove non avevo mai messo piede, e ho ordinato un caffè.", "pl": "Byłem wściekły. Wszedłem do baru naprzeciwko, w którym moja noga nigdy wcześniej nie postała, i zamówiłem kawę." },
+      { "it": "Accanto a me una donna leggeva ad alta voce un annuncio: un liutaio del quartiere cercava un apprendista, anche senza esperienza.", "pl": "Obok mnie jakaś kobieta czytała na głos ogłoszenie: lutnik z dzielnicy szukał ucznia, nawet bez doświadczenia." },
+      { "it": "Da ragazzo suonavo il violino, ma avevo rinunciato alla musica per un posto sicuro in banca.", "pl": "Jako chłopak grałem na skrzypcach, ale zrezygnowałem z muzyki dla pewnej posady w banku." },
+      { "it": "Quel pomeriggio ho bussato alla porta del laboratorio, più per curiosità che per convinzione.", "pl": "Tego popołudnia zapukałem do drzwi pracowni, bardziej z ciekawości niż z przekonania." },
+      { "it": "Oggi costruisco violini. Guadagno meno di prima e ho sempre le mani sporche di colla, ma non guardo più l'orologio.", "pl": "Dziś buduję skrzypce. Zarabiam mniej niż przedtem i mam wiecznie ręce brudne od kleju, ale już nie patrzę na zegarek." },
+      { "it": "Mia sorella dice che era destino. Io non ne sono così sicuro.", "pl": "Moja siostra mówi, że tak było pisane. Ja nie jestem tego taki pewien." },
+      { "it": "Se la sveglia avesse suonato, sarei salito sul mio solito vagone e non mi sarei mai accorto di quel bar.", "pl": "Gdyby budzik zadzwonił, wsiadłbym do tego samego wagonu co zwykle i nigdy nie zauważyłbym tego baru." },
+      { "it": "Se però, dopo il caffè, fossi andato in banca come sempre, non sarebbe cambiato niente lo stesso.", "pl": "Gdybym jednak po kawie poszedł jak zawsze do banku, i tak nic by się nie zmieniło." },
+      { "it": "La sveglia, insomma, ha fatto la sua parte. Il resto l'ho fatto io, bussando a una porta.", "pl": "Budzik zrobił więc swoje. Resztę zrobiłem ja, pukając do drzwi." }
+    ],
+    "questions": [
+      { "id": "destino.q01", "q": "Perché il narratore entra nel bar?", "options": ["Perché ci va ogni mattina.", "Perché ha perso il treno.", "Perché cerca un nuovo lavoro."], "answer": 1, "why": "Budzik nie zadzwonił i pociąg odjechał: *ho perso il treno per un pelo*. Do tego baru nigdy wcześniej nie wchodził." },
+      { "id": "destino.q02", "q": "Che lavoro faceva prima?", "options": ["Lavorava in banca.", "Insegnava violino.", "Faceva il barista."], "answer": 0, "why": "Zrezygnował z muzyki *per un posto sicuro in banca*." },
+      { "id": "destino.q03", "q": "Che cosa pensa il narratore del destino?", "options": ["Pensa che tutto sia già scritto.", "Pensa che la sveglia gli abbia rovinato la vita.", "Pensa che il caso conti, ma che contino anche le nostre scelte."], "answer": 2, "why": "Budzik „zrobił swoje”, ale do drzwi pracowni narrator zapukał sam: *il resto l'ho fatto io*." }
+    ]
+  },
+  "dialogue": {
+    "id": "destino.d01", "title": "Jak się poznaliśmy", "scene": "Na kolacji nowa znajoma, Chiara, pyta, skąd wziąłeś się w Bolonii.",
+    "lines": [
+      { "who": "Chiara", "it": "Ma tu come sei finito a Bologna?", "pl": "A ty jak właściwie trafiłeś do Bolonii?" },
+      { "who": "Ty", "ty": true, "it": "Per caso. Dovevo andare a Firenze, ma ho perso la coincidenza.", "pl": "Przypadkiem. Miałem jechać do Florencji, ale uciekła mi przesiadka." },
+      { "who": "Chiara", "it": "E sei rimasto qui per un treno perso?", "pl": "I zostałeś tu z powodu pociągu, na który nie zdążyłeś?" },
+      { "who": "Ty", "ty": true, "it": "Sì, quella sera in un'osteria ho conosciuto Elena. Il resto lo sai.", "pl": "Tak, tego wieczoru poznałem w gospodzie Elenę. Resztę znasz." },
+      { "who": "Chiara", "it": "Quindi, se il treno fosse stato puntuale, non vi sareste mai incontrati!", "pl": "Czyli gdyby pociąg był punktualny, nigdy byście się nie spotkali!" },
+      { "who": "Ty", "ty": true, "it": "Esatto. E oggi non sarei qui a cena con te.", "pl": "Właśnie. I dziś nie siedziałbym tu z tobą na kolacji." },
+      { "who": "Chiara", "it": "Io invece ho detto di no a un lavoro a Londra. Ci penso ancora.", "pl": "A ja odmówiłam pracy w Londynie. Wciąż o tym myślę." },
+      { "who": "Ty", "ty": true, "it": "Se avessi accettato, saresti stata più felice?", "pl": "Gdybyś ją przyjęła, byłabyś szczęśliwsza?" },
+      { "who": "Chiara", "it": "Chi lo sa. Avrei guadagnato di più, ma mi sarebbero mancati il sole e gli amici.", "pl": "Kto wie. Zarabiałabym więcej, ale brakowałoby mi słońca i przyjaciół." },
+      { "who": "Ty", "ty": true, "it": "Allora brindiamo ai treni persi e alle scelte sbagliate!", "pl": "To wypijmy za spóźnione pociągi i za złe wybory!" }
+    ]
+  }
+}

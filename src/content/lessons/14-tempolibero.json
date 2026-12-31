@@ -1,0 +1,64 @@
+{
+  "id": "tempolibero", "order": 14, "level": "A1",
+  "title": "Czas wolny", "titleIt": "Il tempo libero",
+  "goal": "Powiesz, co lubisz robić, a czego nie, i zapytasz o to innych.",
+  "words": [
+    { "id": "tempolibero.leggere", "it": ["leggere"], "pl": "czytać", "pron": "LED-dże-re", "ex": { "it": "Mi piace leggere la sera.", "pl": "Lubię czytać wieczorem." }, "note": "Ja czytam to *leggo* (LEG-go), a ty czytasz to *leggi* (LED-dżi)." },
+    { "id": "tempolibero.cucinare", "it": ["cucinare"], "pl": "gotować", "pron": "ku-czi-NA-re", "ex": { "it": "Oggi cucino io.", "pl": "Dziś ja gotuję." } },
+    { "id": "tempolibero.viaggiare", "it": ["viaggiare"], "pl": "podróżować", "pron": "wjad-DŻA-re", "ex": { "it": "Viaggio spesso in treno.", "pl": "Często podróżuję pociągiem." } },
+    { "id": "tempolibero.nuotare", "it": ["nuotare"], "pl": "pływać", "pron": "nuo-TA-re", "ex": { "it": "In estate nuoto nel lago.", "pl": "Latem pływam w jeziorze." } },
+    { "id": "tempolibero.ascoltare", "it": ["ascoltare"], "pl": "słuchać", "pron": "as-kol-TA-re", "ex": { "it": "Ascolto la radio in cucina.", "pl": "Słucham radia w kuchni." } },
+    { "id": "tempolibero.guardare", "it": ["guardare"], "pl": "oglądać, patrzeć", "pron": "guar-DA-re", "ex": { "it": "La sera guardo un film.", "pl": "Wieczorem oglądam film." } },
+    { "id": "tempolibero.musica", "it": ["la musica"], "g": "f", "pl": "muzyka", "pron": "la MU-zi-ka", "ex": { "it": "La musica italiana è bella.", "pl": "Włoska muzyka jest piękna." } },
+    { "id": "tempolibero.libro", "it": ["il libro"], "g": "m", "pl": "książka", "pron": "il LI-bro", "ex": { "it": "Questo libro è molto bello.", "pl": "Ta książka jest bardzo dobra." } },
+    { "id": "tempolibero.calcio", "it": ["il calcio"], "g": "m", "pl": "piłka nożna", "pron": "il KAL-czo", "ex": { "it": "A Marco piace il calcio.", "pl": "Marco lubi piłkę nożną." } },
+    { "id": "tempolibero.mare", "it": ["il mare"], "g": "m", "pl": "morze", "pron": "il MA-re", "ex": { "it": "In estate andiamo al mare.", "pl": "Latem jeździmy nad morze." } },
+    { "id": "tempolibero.montagna", "it": ["la montagna"], "g": "f", "pl": "góra, góry", "pron": "la mon-TA-nia", "ex": { "it": "In inverno andiamo in montagna.", "pl": "Zimą jeździmy w góry." } },
+    { "id": "tempolibero.spesso", "it": ["spesso"], "pl": "często", "pron": "SPES-so", "ex": { "it": "Cucino spesso.", "pl": "Często gotuję." } }
+  ],
+  "grammar": {
+    "title": "Mi piace, mi piacciono",
+    "points": [
+      { "text": "*Mi piace* działa jak polskie „podoba mi się”, a nie jak „lubię”. Forma zależy od tego, co ci się podoba: jedna rzecz to *piace*, kilka rzeczy to *piacciono*.", "examples": [{ "it": "Mi piace il mare.", "pl": "Lubię morze." }, { "it": "Mi piacciono i libri.", "pl": "Lubię książki." }] },
+      { "text": "Gdy lubisz coś robić, po *mi piace* stawiasz bezokolicznik. Wtedy zawsze jest *piace*, nawet przy kilku czynnościach.", "examples": [{ "it": "Mi piace leggere e viaggiare.", "pl": "Lubię czytać i podróżować." }] },
+      { "text": "Zmieniasz tylko słówko na początku. Przed imieniem stawiasz *a*, bo to dosłownie „Marcie podoba się”.", "table": [["mi piace", "lubię"], ["ti piace", "lubisz"], ["Le piace", "lubi pan, lubi pani"], ["a Marta piace", "Marta lubi"]] },
+      { "text": "*Non* stoi na samym początku. *Molto* stawiasz po *piace*.", "examples": [{ "it": "Non mi piace il calcio.", "pl": "Nie lubię piłki nożnej." }, { "it": "Mi piace molto la montagna.", "pl": "Bardzo lubię góry." }] },
+      { "text": "„Ja też” to tutaj *anche a me*, a „ja też nie” to *neanche a me*. *Io* nie pasuje, bo to dosłownie „mnie też”.", "examples": [{ "it": "Mi piace nuotare. E a te? Anche a me!", "pl": "Lubię pływać. A ty? Ja też!" }] }
+    ]
+  },
+  "exercises": [
+    { "id": "tempolibero.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Mi ___ il mare.", "pl": "Lubię morze.", "options": ["piace", "piacciono", "piaccio"], "answer": 0, "why": "Morze jest jedno, więc *piace*, dosłownie „morze mi się podoba”." },
+    { "id": "tempolibero.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Mi ___ i film italiani.", "pl": "Lubię włoskie filmy.", "options": ["piacciono", "piace", "piacciamo"], "answer": 0, "why": "*I film* to liczba mnoga, więc *piacciono*." },
+    { "id": "tempolibero.e03", "type": "gap", "it": "___ piace la musica?", "pl": "Lubisz muzykę?", "answers": ["Ti", "A te"], "why": "Gdy pytasz kogoś na ty, *mi* zmienia się w *ti*." },
+    { "id": "tempolibero.e04", "type": "listen", "it": "A Marco non piace il calcio.", "options": ["Marco nie lubi piłki nożnej.", "Marco lubi piłkę nożną.", "Nie lubię grać z Markiem w piłkę."], "answer": 0, "why": "Po *a* stoi osoba, która coś lubi, a *non* przeczy tuż przed *piace*." },
+    { "id": "tempolibero.e05", "type": "gap", "it": "Mi ___ molto queste scarpe.", "pl": "Bardzo podobają mi się te buty.", "hint": "piacere", "answers": ["piacciono"], "why": "*Queste scarpe* to liczba mnoga, więc *piacciono*, choć stoi dopiero dalej." },
+    { "id": "tempolibero.e06", "type": "gap", "it": "___ Giulia piace nuotare.", "pl": "Giulia lubi pływać.", "answers": ["A"], "why": "To dosłownie „Giulii podoba się pływać”, a celownik tworzysz przez *a*." },
+    { "id": "tempolibero.e07", "type": "gap", "it": "Mi ___ cucinare e ascoltare la radio.", "pl": "Lubię gotować i słuchać radia.", "hint": "piacere", "answers": ["piace"], "why": "Przed bezokolicznikami zawsze stoi *piace*, nawet gdy są dwa." },
+    { "id": "tempolibero.e08", "type": "choice", "q": "Kolega mówi, że nie lubi piłki nożnej. Ty też nie. Co powiesz?", "options": ["Neanche a me.", "Anche a me.", "Neanche mi."], "answer": 0, "why": "Po przeczeniu „też nie” to *neanche*, a samodzielne „mnie” to *a me*." },
+    { "id": "tempolibero.e09", "type": "choice", "q": "Która wersja jest poprawna?", "pl": "Nie smakuje mi ta kawa.", "options": ["Non mi piace questo caffè.", "Mi non piace questo caffè.", "Non mi piacciono questo caffè."], "answer": 0, "why": "*Non* stoi przed *mi*, a jedna kawa wymaga *piace*." },
+    { "id": "tempolibero.e10", "type": "order", "pl": "Nie lubię gotować w niedziele.", "words": ["Non", "mi", "piace", "cucinare", "la", "domenica"], "answers": ["Non mi piace cucinare la domenica", "La domenica non mi piace cucinare"], "why": "Kolejność jest stała: *non*, *mi*, *piace* i bezokolicznik." },
+    { "id": "tempolibero.e11", "type": "translate", "pl": "Lubię włoską muzykę.", "answers": ["Mi piace la musica italiana.", "A me piace la musica italiana.", "La musica italiana mi piace."], "needs": ["tempolibero.musica"], "why": "Gdy lubisz coś w ogóle, po włosku potrzebny jest rodzajnik: *la musica*." },
+    { "id": "tempolibero.e12", "type": "translate", "pl": "Lubisz książki?", "answers": ["Ti piacciono i libri?", "A te piacciono i libri?", "I libri ti piacciono?"], "needs": ["tempolibero.libro"], "why": "*I libri* to liczba mnoga, dlatego *piacciono*." }
+  ],
+  "phrases": [
+    { "id": "tempolibero.f01", "it": ["Che cosa ti piace fare nel tempo libero?", "Cosa ti piace fare nel tempo libero?"], "pl": "Co lubisz robić w wolnym czasie?", "pron": "ke KO-za ti PJA-cze FA-re nel TEM-po LI-be-ro" },
+    { "id": "tempolibero.f02", "it": ["Mi piace molto viaggiare."], "pl": "Bardzo lubię podróżować.", "pron": "mi PJA-cze MOL-to wjad-DŻA-re" },
+    { "id": "tempolibero.f03", "it": ["Mi piacciono i film italiani."], "pl": "Lubię włoskie filmy.", "pron": "mi PJACZ-czo-no i film i-ta-LJA-ni" },
+    { "id": "tempolibero.f04", "it": ["Non mi piace il calcio."], "pl": "Nie lubię piłki nożnej.", "pron": "non mi PJA-cze il KAL-czo" },
+    { "id": "tempolibero.f05", "it": ["Anche a me piace il mare."], "pl": "Ja też lubię morze.", "pron": "AN-ke a me PJA-cze il MA-re" },
+    { "id": "tempolibero.f06", "it": ["Vado spesso in montagna."], "pl": "Często jeżdżę w góry.", "pron": "WA-do SPES-so in mon-TA-nia" }
+  ],
+  "dialogue": {
+    "id": "tempolibero.d01", "title": "Co lubisz robić?", "scene": "Jesteś z Lucą w kawiarni i rozmawiacie o wolnym czasie.",
+    "lines": [
+      { "who": "Luca", "it": "Che cosa fai nel tempo libero?", "pl": "Co robisz w wolnym czasie?" },
+      { "who": "Ty", "ty": true, "it": "Mi piace leggere. E a te che cosa piace?", "pl": "Lubię czytać. A ty co lubisz?" },
+      { "who": "Luca", "it": "A me piace il calcio. Lo sport è la mia vita!", "pl": "Ja lubię piłkę nożną. Sport to moje życie!" },
+      { "who": "Ty", "ty": true, "it": "Il calcio non mi piace molto, ma nuoto spesso.", "pl": "Piłki nożnej za bardzo nie lubię, ale często pływam." },
+      { "who": "Luca", "it": "E ti piacciono i film italiani?", "pl": "A lubisz włoskie filmy?" },
+      { "who": "Ty", "ty": true, "it": "Sì, mi piacciono molto. Guardo un film ogni settimana.", "pl": "Tak, bardzo. Oglądam jeden film w tygodniu." },
+      { "who": "Luca", "it": "Anche a me piace il cinema! Sabato c'è un bel film.", "pl": "Ja też lubię kino! W sobotę jest fajny film." },
+      { "who": "Ty", "ty": true, "it": "Perfetto, andiamo insieme!", "pl": "Świetnie, chodźmy razem!" }
+    ]
+  }
+}

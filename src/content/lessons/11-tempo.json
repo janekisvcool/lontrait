@@ -1,0 +1,64 @@
+{
+  "id": "tempo", "order": 11, "level": "A1",
+  "title": "Pogoda i pory roku", "titleIt": "Che tempo fa?",
+  "goal": "Zapytasz o pogodę i powiesz, jak jest u ciebie w różnych porach roku.",
+  "words": [
+    { "id": "tempo.tempo", "it": ["il tempo"], "g": "m", "pl": "pogoda", "pron": "il TEM-po", "ex": { "it": "Oggi il tempo è bello.", "pl": "Dziś pogoda jest ładna." }, "note": "*Il tempo* to także „czas”." },
+    { "id": "tempo.sole", "it": ["il sole"], "g": "m", "pl": "słońce", "pron": "il SO-le", "ex": { "it": "A Roma c'è il sole.", "pl": "W Rzymie świeci słońce." } },
+    { "id": "tempo.vento", "it": ["il vento"], "g": "m", "pl": "wiatr", "pron": "il WEN-to", "ex": { "it": "Oggi c'è molto vento.", "pl": "Dziś jest silny wiatr." } },
+    { "id": "tempo.piove", "it": ["piove"], "pl": "pada deszcz", "pron": "PJO-we", "ex": { "it": "A Milano piove.", "pl": "W Mediolanie pada deszcz." }, "note": "Deszcz to *la pioggia*, a bezokolicznik to *piovere*." },
+    { "id": "tempo.nevica", "it": ["nevica"], "pl": "pada śnieg", "pron": "NE-wi-ka", "ex": { "it": "In montagna nevica.", "pl": "W górach pada śnieg." }, "note": "Śnieg to *la neve*, a bezokolicznik to *nevicare*." },
+    { "id": "tempo.caldo", "it": ["caldo"], "pl": "ciepły, gorący", "pron": "KAL-do", "ex": { "it": "Il caffè è caldo.", "pl": "Kawa jest gorąca." }, "note": "Nie pomyl z angielskim „cold”: *caldo* znaczy coś odwrotnego." },
+    { "id": "tempo.freddo", "it": ["freddo"], "pl": "zimny", "pron": "FRED-do", "ex": { "it": "L'acqua è fredda.", "pl": "Woda jest zimna." } },
+    { "id": "tempo.primavera", "it": ["la primavera"], "g": "f", "pl": "wiosna", "pron": "la pri-ma-WE-ra", "ex": { "it": "In primavera la città è bella.", "pl": "Wiosną miasto jest piękne." } },
+    { "id": "tempo.estate", "it": ["l'estate"], "g": "f", "pl": "lato", "pron": "les-TA-te", "ex": { "it": "In estate vado in Italia.", "pl": "Latem jeżdżę do Włoch." } },
+    { "id": "tempo.autunno", "it": ["l'autunno"], "g": "m", "pl": "jesień", "pron": "lau-TUN-no", "ex": { "it": "In autunno torno a scuola.", "pl": "Jesienią wracam do szkoły." } },
+    { "id": "tempo.inverno", "it": ["l'inverno"], "g": "m", "pl": "zima", "pron": "lin-WER-no", "ex": { "it": "L'inverno in Polonia è lungo.", "pl": "Zima w Polsce jest długa." } },
+    { "id": "tempo.oggi", "it": ["oggi"], "pl": "dziś, dzisiaj", "pron": "OD-dżi", "ex": { "it": "Oggi non piove.", "pl": "Dziś nie pada." } }
+  ],
+  "grammar": {
+    "title": "Fare i pogoda",
+    "points": [
+      { "text": "*Fare* znaczy „robić”. Jest nieregularny i bardzo częsty.", "table": [["io faccio", "robię"], ["tu fai", "robisz"], ["lui / lei fa", "robi"], ["noi facciamo", "robimy"], ["voi fate", "robicie"], ["loro fanno", "robią"]] },
+      { "text": "Po polsku „jest zimno”, a po włosku dosłownie „robi zimno”. Forma *fa* się tu nie zmienia.", "table": [["Che tempo fa?", "Jaka jest pogoda?"], ["Fa caldo.", "Jest ciepło, gorąco."], ["Fa freddo.", "Jest zimno."], ["Fa bel tempo.", "Jest ładna pogoda."], ["Fa brutto tempo.", "Jest brzydka pogoda."]] },
+      { "text": "Słońce, wiatr i mgła po prostu „są”, więc mówisz *c'è*. Deszcz i śnieg mają własne czasowniki.", "table": [["C'è il sole.", "Świeci słońce."], ["C'è vento.", "Wieje wiatr."], ["C'è nebbia.", "Jest mgła."], ["Piove.", "Pada deszcz."], ["Nevica.", "Pada śnieg."]] },
+      { "text": "Gdy to tobie jest ciepło albo zimno, używasz *avere*, czyli dosłownie „mam zimno”.", "examples": [{ "it": "Ho freddo.", "pl": "Zimno mi." }, { "it": "Hai caldo?", "pl": "Gorąco ci?" }] },
+      { "text": "Pory roku i miesiące: *in estate*, *in inverno*, *in maggio* albo *a maggio*, po przyimku bez rodzajnika. Nazwy miesięcy piszesz małą literą.", "table": [["gennaio, febbraio, marzo", "styczeń, luty, marzec"], ["aprile, maggio, giugno", "kwiecień, maj, czerwiec"], ["luglio, agosto, settembre", "lipiec, sierpień, wrzesień"], ["ottobre, novembre, dicembre", "październik, listopad, grudzień"]] }
+    ]
+  },
+  "exercises": [
+    { "id": "tempo.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Oggi ___ freddo.", "pl": "Dziś jest zimno.", "options": ["fa", "ha", "fai"], "answer": 0, "why": "O pogodzie mówisz *fa*, dosłownie „robi zimno”." },
+    { "id": "tempo.e02", "type": "choice", "q": "Która forma pasuje?", "it": "A Napoli ___ il sole.", "pl": "W Neapolu świeci słońce.", "options": ["c'è", "ci sono", "ha"], "answer": 0, "why": "Słońce jest jedno i po prostu „jest”, więc *c'è*." },
+    { "id": "tempo.e03", "type": "choice", "q": "Jest ci zimno. Co powiesz?", "options": ["Ho freddo.", "Sono freddo.", "Faccio freddo."], "answer": 0, "why": "To, co czujesz, wyrażasz przez *avere*: *ho freddo*, dosłownie „mam zimno”." },
+    { "id": "tempo.e04", "type": "gap", "it": "Che tempo ___ a Roma?", "pl": "Jaka jest pogoda w Rzymie?", "hint": "fare", "answers": ["fa"], "why": "W pytaniu o pogodę *fare* ma zawsze formę *fa*." },
+    { "id": "tempo.e05", "type": "listen", "it": "In inverno a Torino nevica.", "options": ["Zimą w Turynie pada śnieg.", "Zimą w Turynie pada deszcz.", "Jesienią w Turynie pada śnieg."], "answer": 0, "why": "*Nevica* pochodzi od *neve* („śnieg”), a deszcz to *piove*." },
+    { "id": "tempo.e06", "type": "gap", "it": "Che cosa ___ oggi, Luca?", "pl": "Co dziś robisz, Luca?", "hint": "fare", "answers": ["fai"], "why": "Do jednej osoby na ty mówisz *fai*, z typową końcówką *-i*." },
+    { "id": "tempo.e07", "type": "gap", "it": "Noi ___ una foto.", "pl": "Robimy zdjęcie.", "hint": "fare", "answers": ["facciamo"], "why": "„My” kończy się na *-iamo*, a w *facciamo* słychać podwójne *c*." },
+    { "id": "tempo.e08", "type": "gap", "it": "In autunno a Milano ___ molto.", "pl": "Jesienią w Mediolanie dużo pada (deszcz).", "answers": ["piove"], "needs": ["tempo.piove"], "why": "Deszcz ma własny czasownik, więc nie potrzebujesz ani *fa*, ani *c'è*." },
+    { "id": "tempo.e09", "type": "choice", "q": "Które słowo pasuje?", "it": "___ estate fa caldo.", "pl": "Latem jest gorąco.", "options": ["In", "Nel", "Al"], "answer": 0, "why": "Przed porą roku stoi samo *in*, bez rodzajnika." },
+    { "id": "tempo.e10", "type": "order", "pl": "Dziś świeci słońce, ale jest zimno.", "words": ["Oggi", "c'è", "il", "sole", "ma", "fa", "freddo"], "answers": ["Oggi c'è il sole ma fa freddo", "C'è il sole oggi ma fa freddo"], "why": "Słońce łączy się z *c'è*, a zimno z *fa*." },
+    { "id": "tempo.e11", "type": "translate", "pl": "Dziś jest gorąco.", "answers": ["Oggi fa caldo.", "Fa caldo oggi.", "Oggi è caldo.", "È caldo oggi."], "needs": ["tempo.oggi", "tempo.caldo"], "why": "O temperaturze na dworze Włosi mówią najczęściej *fa caldo*." },
+    { "id": "tempo.e12", "type": "translate", "pl": "Jaka jest dziś pogoda?", "answers": ["Che tempo fa oggi?", "Oggi che tempo fa?", "Com'è il tempo oggi?", "Oggi com'è il tempo?", "Che tempo c'è oggi?", "Oggi che tempo c'è?"], "needs": ["tempo.tempo", "tempo.oggi"], "why": "Najczęstsze pytanie to *che tempo fa*, a *com'è il tempo* też jest poprawne." }
+  ],
+  "phrases": [
+    { "id": "tempo.f01", "it": ["Che tempo fa?", "Che tempo fa oggi?"], "pl": "Jaka jest pogoda?", "pron": "ke TEM-po fa" },
+    { "id": "tempo.f02", "it": ["Oggi fa molto caldo."], "pl": "Dziś jest bardzo gorąco.", "pron": "OD-dżi fa MOL-to KAL-do" },
+    { "id": "tempo.f03", "it": ["Fa freddo e piove."], "pl": "Jest zimno i pada deszcz.", "pron": "fa FRED-do e PJO-we" },
+    { "id": "tempo.f04", "it": ["C'è il sole, andiamo al mare!"], "pl": "Świeci słońce, jedźmy nad morze!", "pron": "cze il SO-le, an-DJA-mo al MA-re" },
+    { "id": "tempo.f05", "it": ["In inverno da noi nevica.", "D'inverno da noi nevica."], "pl": "Zimą u nas pada śnieg.", "pron": "in in-WER-no da noj NE-wi-ka" },
+    { "id": "tempo.f06", "it": ["Che cosa fai oggi?", "Cosa fai oggi?"], "pl": "Co dziś robisz?", "pron": "ke KO-za faj OD-dżi" }
+  ],
+  "dialogue": {
+    "id": "tempo.d01", "title": "Telefon z Palermo", "scene": "Jest styczeń. Dzwoni do ciebie Giulia, która mieszka na Sycylii.",
+    "lines": [
+      { "who": "Giulia", "it": "Ciao! Che tempo fa a Varsavia?", "pl": "Cześć! Jaka jest pogoda w Warszawie?" },
+      { "who": "Ty", "ty": true, "it": "Fa molto freddo e nevica. E a Palermo?", "pl": "Jest bardzo zimno i pada śnieg. A w Palermo?" },
+      { "who": "Giulia", "it": "Qui c'è il sole, ma c'è anche vento.", "pl": "Tu świeci słońce, ale jest też wiatr." },
+      { "who": "Ty", "ty": true, "it": "Che bello! In inverno non piove?", "pl": "Jak fajnie! Zimą nie pada?" },
+      { "who": "Giulia", "it": "Sì, a gennaio piove spesso. Ma oggi no!", "pl": "Pada, w styczniu często. Ale dziś nie!" },
+      { "who": "Ty", "ty": true, "it": "E che cosa fai oggi?", "pl": "A co dziś robisz?" },
+      { "who": "Giulia", "it": "Vado al mare e bevo un caffè caldo.", "pl": "Idę nad morze i wypiję gorącą kawę." },
+      { "who": "Ty", "ty": true, "it": "Io ho freddo e bevo un tè. A casa!", "pl": "A mnie jest zimno i piję herbatę. W domu!" }
+    ]
+  }
+}

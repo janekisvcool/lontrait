@@ -1,0 +1,90 @@
+{
+  "id": "enfasi", "order": 57, "level": "C1",
+  "title": "To ja ci to mówiłem!", "titleIt": "Te l'avevo detto io!",
+  "goal": "Podkreślisz w rozmowie to, co najważniejsze, i wyjaśnisz nieporozumienie tak naturalnie jak Włoch.",
+  "words": [
+    { "id": "enfasi.battibecco", "it": ["il battibecco", "il bisticcio"], "g": "m", "pl": "sprzeczka, drobna wymiana złośliwości", "pron": "il bat-ti-BEK-ko", "ex": { "it": "È stato solo un battibecco, niente di serio.", "pl": "To była tylko sprzeczka, nic poważnego." } },
+    { "id": "enfasi.chiarirsi", "it": ["chiarirsi"], "pl": "wyjaśnić sobie wszystko (po kłótni, nieporozumieniu)", "pron": "kja-RIR-si", "ex": { "it": "Ci siamo chiariti dopo una lunga telefonata.", "pl": "Wyjaśniliśmy sobie wszystko po długiej rozmowie telefonicznej." } },
+    { "id": "enfasi.mettereinchiaro", "it": ["mettere in chiaro"], "pl": "postawić sprawę jasno, jasno coś powiedzieć (dosł. położyć na jasne)", "pron": "MET-te-re in KJA-ro", "ex": { "it": "Vorrei mettere in chiaro una cosa.", "pl": "Chciałbym jedną sprawę postawić jasno." } },
+    { "id": "enfasi.sfogarsi", "it": ["sfogarsi"], "pl": "wyżalić się, wyrzucić z siebie emocje", "pron": "sfo-GAR-si", "ex": { "it": "Aveva solo bisogno di sfogarsi un po'.", "pl": "Potrzebowała tylko trochę się wyżalić." } },
+    { "id": "enfasi.ripicca", "it": ["per ripicca", "per dispetto"], "pl": "na złość (w odwecie)", "pron": "per ri-PIK-ka", "ex": { "it": "Non è venuto per ripicca.", "pl": "Nie przyszedł na złość." }, "note": "Rzeczownik *la ripicca* to drobna złośliwość w odwecie." },
+    { "id": "enfasi.permaloso", "it": ["permaloso", "suscettibile"], "pl": "obraźliwy (ktoś, kto łatwo się obraża)", "pron": "per-ma-LO-zo", "ex": { "it": "Con lui non si può scherzare: è troppo permaloso.", "pl": "Z nim nie da się żartować: za łatwo się obraża." }, "note": "Obraźliwy w sensie „obrażający innych” to *offensivo*." },
+    { "id": "enfasi.rinfacciare", "it": ["rinfacciare"], "pl": "wypominać (komuś coś)", "pron": "rin-facz-CZA-re", "ex": { "it": "Mi rinfaccia sempre i soldi che mi ha prestato.", "pl": "Ciągle mi wypomina pieniądze, które mi pożyczył." } },
+    { "id": "enfasi.tirareinballo", "it": ["tirare in ballo"], "pl": "mieszać kogoś do sprawy, wywlekać temat (dosł. wciągać do tańca)", "pron": "ti-RA-re in BAL-lo", "ex": { "it": "Non tirare in ballo mia madre!", "pl": "Nie mieszaj w to mojej matki!" } },
+    { "id": "enfasi.passarcisopra", "it": ["passarci sopra"], "pl": "przejść nad tym do porządku, puścić to w niepamięć", "pron": "pas-SAR-czi SO-pra", "ex": { "it": "Per stavolta ci passo sopra.", "pl": "Tym razem puszczę to w niepamięć." } },
+    { "id": "enfasi.farepace", "it": ["fare pace", "fare la pace", "riconciliarsi"], "pl": "pogodzić się (po kłótni)", "pron": "FA-re PA-cze", "ex": { "it": "Hanno fatto pace dopo due giorni di silenzio.", "pl": "Pogodzili się po dwóch dniach milczenia." } },
+    { "id": "enfasi.impuntarsi", "it": ["impuntarsi", "ostinarsi", "intestardirsi"], "pl": "uprzeć się, zaprzeć się (i nie ustąpić)", "pron": "im-pun-TAR-si", "ex": { "it": "Quando si impunta, non c'è niente da fare.", "pl": "Kiedy się uprze, nic nie można zrobić." } },
+    { "id": "enfasi.scenata", "it": ["fare una scenata"], "pl": "zrobić awanturę, scenę", "pron": "FA-re U-na sze-NA-ta", "ex": { "it": "Mi ha fatto una scenata davanti a tutti.", "pl": "Zrobiła mi awanturę przy wszystkich." } },
+    { "id": "enfasi.frecciatina", "it": ["la frecciatina", "la frecciata"], "g": "f", "pl": "docinek, przytyk (dosł. strzałka)", "pron": "la frecz-cza-TI-na", "ex": { "it": "Ho capito benissimo la tua frecciatina.", "pl": "Doskonale zrozumiałem twój docinek." } },
+    { "id": "enfasi.eccome", "it": ["eccome"], "pl": "i to jak!, jeszcze jak! (mocne potwierdzenie, jedno słowo)", "pron": "ek-KO-me", "ex": { "it": "– Ti sei arrabbiato? – Eccome!", "pl": "– Zezłościłeś się? – I to jak!" } },
+    { "id": "enfasi.orgoglio", "it": ["l'orgoglio"], "g": "m", "pl": "duma", "pron": "lor-GO-ljo", "ex": { "it": "Per orgoglio non ha chiesto scusa.", "pl": "Z dumy nie przeprosił." } },
+    { "id": "enfasi.alzarelavoce", "it": ["alzare la voce"], "pl": "podnieść głos", "pron": "al-CA-re la WO-cze", "ex": { "it": "Non c'è bisogno di alzare la voce.", "pl": "Nie ma potrzeby podnosić głosu." } }
+  ],
+  "grammar": {
+    "title": "Jak podkreślić to, co ważne",
+    "points": [
+      { "text": "Polski podkreśla szykiem i akcentem: „Rachunek zapłaciłem ja”. Włoski też przestawia słowa, ale dopełnienie na początku trzeba powtórzyć zaimkiem (*lo*, *la*, *li*, *le*, *ne*, *ci*). To *dislocazione a sinistra*, bardzo częsta w mowie. Imiesłów zgadza się z zaimkiem.", "examples": [{ "it": "Il conto l'ho pagato io.", "pl": "Rachunek zapłaciłem ja." }, { "it": "Le chiavi le ha prese Anna.", "pl": "Klucze wzięła Anna." }, { "it": "Di soldi non ne ho.", "pl": "Pieniędzy to ja nie mam." }] },
+      { "text": "Można też odwrotnie: najpierw zaimek, a na końcu, jakby na przypomnienie, rzeczownik. To *dislocazione a destra*. Brzmi swobodnie i często pojawia się w pytaniach.", "examples": [{ "it": "L'hai letto, il messaggio?", "pl": "Czytałeś tę wiadomość?" }, { "it": "Ci vieni, alla festa?", "pl": "Przyjdziesz na tę imprezę?" }] },
+      { "text": "Podmiot podkreślasz, stawiając go po czasowniku. Polskie „to ja…”, „sam to zrobiłem” to najczęściej właśnie *io* na końcu.", "examples": [{ "it": "L'ho fatto io.", "pl": "Ja to zrobiłem." }, { "it": "Pago io!", "pl": "Ja płacę!" }] },
+      { "text": "Najmocniej podkreśla *frase scissa*, czyli zdanie rozcięte na dwa: *essere* + ważny element + *che*. Odpowiada polskiemu „to…, że / kto”. Przyimek zostaje przy elemencie: *è a te che*, nie *è te che*. *Essere* zgadza się z osobą.", "table": [["Sono io che ho sbagliato.", "To ja popełniłem błąd."], ["È a te che parlo.", "To do ciebie mówię."], ["È per questo che non vengo.", "To dlatego nie przychodzę."], ["È da ieri che ti cerco.", "Szukam cię już od wczoraj."]] },
+      { "text": "Gdy podkreślasz podmiot, zamiast *che* z odmienionym czasownikiem możesz użyć *a* i bezokolicznika. To wersja krótsza i bardzo naturalna. Zaimek dołącza się wtedy do bezokolicznika.", "examples": [{ "it": "È stato Marco a dirmelo.", "pl": "To Marco mi to powiedział." }, { "it": "Sei stata tu a cominciare.", "pl": "To ty zaczęłaś." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "enfasi.e01", "type": "choice", "q": "Które zdanie jest poprawne?", "pl": "Rachunek zapłacił Luca.", "options": ["Il conto l'ha pagato Luca.", "Il conto ne ha pagato Luca.", "Il conto gli ha pagato Luca."], "answer": 0, "why": "Dopełnienie bliższe wysunięte na początek powtarza się zaimkiem *lo*, przed *ha* skróconym do *l'*." },
+    { "id": "enfasi.e02", "type": "choice", "q": "Która wersja pasuje?", "it": "___ che sto parlando, non a tuo fratello!", "pl": "To do ciebie mówię, nie do twojego brata!", "options": ["Sei tu", "È te", "È a te"], "answer": 2, "why": "W zdaniu rozciętym przyimek stoi przy podkreślanym słowie: *parlare a* daje *è a te che*." },
+    { "id": "enfasi.e03", "type": "choice", "q": "Która forma pasuje?", "it": "È stata Chiara a ___ in ballo questa storia.", "pl": "To Chiara wywlekła tę historię.", "options": ["ha tirato", "tirare", "tirando"], "answer": 1, "why": "Po *è stato / è stata … a* zawsze stoi bezokolicznik; odmieniony czasownik wymagałby *che*." },
+    { "id": "enfasi.e04", "type": "gap", "it": "Le tue scuse non ___ voglio nemmeno sentire.", "pl": "Twoich przeprosin nie chcę nawet słyszeć.", "answers": ["le"], "why": "*Le scuse* to rodzaj żeński w liczbie mnogiej, więc powtarzamy je zaimkiem *le*." },
+    { "id": "enfasi.e05", "type": "gap", "it": "Di problemi ___ abbiamo già abbastanza.", "pl": "Problemów mamy już dosyć.", "answers": ["ne"], "why": "Element z *di* powtarza się zaimkiem *ne*." },
+    { "id": "enfasi.e06", "type": "listen", "it": "Non è mica per ripicca che non ti ho chiamato.", "options": ["Nie zadzwoniłem do ciebie, bo chciałem ci dokuczyć.", "Zadzwoniłem do ciebie tylko na złość.", "To wcale nie na złość do ciebie nie zadzwoniłem."], "answer": 2, "why": "*Mica* wzmacnia przeczenie, a *non è per… che* odrzuca podaną przyczynę." },
+    { "id": "enfasi.e07", "type": "gap", "it": "Le frecciatine le hai ___ tu, non io.", "pl": "To ty rzucałeś docinki, nie ja.", "hint": "fare", "answers": ["fatte"], "why": "Po zaimku *le* imiesłów przyjmuje jego rodzaj i liczbę: *fatte*." },
+    { "id": "enfasi.e08", "type": "gap", "it": "___ stati loro a fare una scenata, non noi.", "pl": "To oni zrobili awanturę, nie my.", "hint": "essere", "answers": ["Sono"], "why": "W zdaniu rozciętym *essere* zgadza się z podkreślaną osobą, a *loro* wymaga *sono*." },
+    { "id": "enfasi.e09", "type": "order", "pl": "To z dumy nie zadzwonił.", "words": ["È", "per", "orgoglio", "che", "non", "ha", "chiamato"], "answers": ["È per orgoglio che non ha chiamato"], "needs": ["enfasi.orgoglio"], "why": "Przyczynę podkreślasz, wstawiając ją między *è* i *che*." },
+    { "id": "enfasi.e10", "type": "rewrite", "q": "Podkreśl *Paolo*. Zacznij od *È stato* i użyj bezokolicznika.", "it": "Paolo mi ha chiesto scusa.", "pl": "Paolo mnie przeprosił.", "answers": ["È stato Paolo a chiedermi scusa."], "why": "*È stato Paolo a* wymaga bezokolicznika, a zaimek *mi* dołącza się do niego na końcu." },
+    { "id": "enfasi.e11", "type": "rewrite", "q": "Przenieś *la verità* na początek i powtórz ją zaimkiem.", "it": "Tutti sanno la verità.", "pl": "Prawdę znają wszyscy.", "answers": ["La verità la sanno tutti.", "La verità tutti la sanno.", "La verità, la sanno tutti."], "why": "Wysunięte dopełnienie powtarza zaimek *la*, a podkreślony podmiot chętnie ląduje na końcu." },
+    { "id": "enfasi.e12", "type": "translate", "pl": "To ja podniosłem głos. (zacznij od „Sono”)", "answers": ["Sono stato io ad alzare la voce.", "Sono stato io a alzare la voce.", "Sono io che ho alzato la voce.", "Sono stato io che ho alzato la voce.", "Sono io ad aver alzato la voce.", "Sono stato io ad aver alzato la voce."], "needs": ["enfasi.alzarelavoce"], "why": "*Essere* zgadza się z *io*, więc *sono*; dalej *a* z bezokolicznikiem albo *che* z czasownikiem w pierwszej osobie." }
+  ],
+  "phrases": [
+    { "id": "enfasi.f01", "it": ["Te l'avevo detto io!"], "pl": "A nie mówiłem!", "pron": "te la-WE-wo DET-to I-o" },
+    { "id": "enfasi.f02", "it": ["Non è mica colpa mia."], "pl": "To przecież nie moja wina.", "pron": "non e MI-ka KOL-pa MI-a" },
+    { "id": "enfasi.f03", "it": ["È proprio di questo che volevo parlarti."], "pl": "Właśnie o tym chciałem z tobą porozmawiać.", "pron": "e PRO-prjo di KUES-to ke wo-LE-wo par-LAR-ti" },
+    { "id": "enfasi.f04", "it": ["Il caffè lo offro io."], "pl": "Kawę stawiam ja.", "pron": "il kaf-FE lo OF-fro I-o" },
+    { "id": "enfasi.f05", "it": ["Mettiamo in chiaro una cosa."], "pl": "Wyjaśnijmy sobie jedną rzecz.", "pron": "met-TJA-mo in KJA-ro U-na KO-za" },
+    { "id": "enfasi.f06", "it": ["Dai, facciamo pace e non ne parliamo più."], "pl": "No już, pogódźmy się i nie wracajmy do tego.", "pron": "daj, facz-CZA-mo PA-cze e non ne par-LJA-mo pju" }
+  ],
+  "reading": {
+    "id": "enfasi.r01", "title": "La guerra del parcheggio",
+    "parts": [
+      { "it": "Nel nostro condominio la pace è durata undici anni. Poi è arrivato un biglietto, attaccato con lo scotch alla porta dell'ascensore: «Il mio posto auto lo uso io. Grazie.»", "pl": "W naszym bloku pokój trwał jedenaście lat. Potem pojawiła się kartka, przyklejona taśmą do drzwi windy: „Z mojego miejsca parkingowego korzystam ja. Dziękuję”." },
+      { "it": "Non c'era firma, ma tutti abbiamo capito che a scriverlo era stato il signor Ferri, del terzo piano: è lui che mette i punti anche dopo i saluti.", "pl": "Podpisu nie było, ale wszyscy zrozumieliśmy, że napisał to pan Ferri z trzeciego piętra: to on stawia kropki nawet po pozdrowieniach." },
+      { "it": "Il giorno dopo, sotto il primo, è comparso un secondo biglietto: «Le regole le conosciamo tutti. L'educazione, invece, qualcuno l'ha dimenticata.»", "pl": "Następnego dnia pod pierwszą kartką pojawiła się druga: „Zasady znamy wszyscy. O dobrym wychowaniu natomiast ktoś zapomniał”." },
+      { "it": "Nel giro di una settimana, tra frecciatine e punti esclamativi, l'ascensore sembrava la bacheca di un liceo.", "pl": "W ciągu tygodnia, od docinków i wykrzykników, winda zaczęła przypominać szkolną tablicę ogłoszeń." },
+      { "it": "C'era chi tirava in ballo il cane del secondo piano, chi rinfacciava vecchie bollette, chi, per ripicca, aveva smesso di salutare.", "pl": "Jeden mieszał do sprawy psa z drugiego piętra, inny wypominał stare rachunki, a jeszcze inny na złość przestał się kłaniać." },
+      { "it": "A risolvere tutto è stata la signora Pia, che ha ottantasei anni e la macchina non l'ha mai avuta.", "pl": "Wszystko rozwiązała pani Pia, która ma osiemdziesiąt sześć lat i samochodu nigdy nie miała." },
+      { "it": "Una domenica ha suonato a tutte le porte. «La torta l'ho già fatta», diceva. «Manca solo la gente che la mangi.»", "pl": "Pewnej niedzieli zadzwoniła do wszystkich drzwi. „Ciasto już upiekłam – mówiła. – Brakuje tylko ludzi, którzy je zjedzą”." },
+      { "it": "È stato in cortile, con il piatto in mano, che abbiamo scoperto la verità. Quella sera, al posto del signor Ferri, aveva parcheggiato un'ambulanza: era per la figlia incinta dei vicini.", "pl": "To właśnie na podwórku, z talerzykiem w ręku, odkryliśmy prawdę. Tamtego wieczoru na miejscu pana Ferriego zaparkowała karetka: przyjechała po ciężarną córkę sąsiadów." },
+      { "it": "Il signor Ferri è diventato rosso, poi ha preso un'altra fetta di torta.", "pl": "Pan Ferri poczerwieniał, po czym wziął kolejny kawałek ciasta." },
+      { "it": "Lunedì, in ascensore, di biglietti ce n'era uno solo: «Il mio posto auto, se serve, lo potete usare anche voi.» Con il punto, naturalmente.", "pl": "W poniedziałek w windzie wisiała już tylko jedna kartka: „Z mojego miejsca parkingowego w razie potrzeby możecie korzystać i wy”. Z kropką, oczywiście." }
+    ],
+    "questions": [
+      { "id": "enfasi.q01", "q": "Da che cosa si capisce chi ha scritto il primo biglietto?", "options": ["Dal modo di usare la punteggiatura", "Dalla firma in fondo", "Dalla calligrafia elegante"], "answer": 0, "why": "Podpisu nie ma, ale pan Ferri *mette i punti anche dopo i saluti*." },
+      { "id": "enfasi.q02", "q": "Che cosa ha fatto la signora Pia?", "options": ["Ha strappato tutti i biglietti", "Ha riunito i vicini intorno a una torta", "Ha chiamato l'amministratore"], "answer": 1, "why": "Zadzwoniła do wszystkich drzwi i zaprosiła sąsiadów na ciasto na podwórku." },
+      { "id": "enfasi.q03", "q": "Perché il signor Ferri è diventato rosso?", "options": ["Perché la torta non gli piaceva", "Perché la signora Pia lo aveva rimproverato", "Perché si è vergognato di aver protestato"], "answer": 2, "why": "Okazało się, że na jego miejscu stała karetka, więc protest był nie na miejscu; potem pan Ferri sam zmienia treść kartki." }
+    ]
+  },
+  "dialogue": {
+    "id": "enfasi.d01", "title": "Kto zaczął?", "scene": "Twoja przyjaciółka Silvia od tygodnia się nie odzywa. Spotykacie się, żeby to wyjaśnić.",
+    "lines": [
+      { "who": "Ty", "ty": true, "it": "Silvia, è da una settimana che non rispondi. Che cosa ti ho fatto?", "pl": "Silvia, od tygodnia nie odpisujesz. Co ja ci zrobiłem?" },
+      { "who": "Silvia", "it": "Lo sai benissimo. Quella frecciatina davanti a tutti me la ricordo ancora.", "pl": "Doskonale wiesz. Ten docinek przy wszystkich nadal pamiętam." },
+      { "who": "Ty", "ty": true, "it": "Quale frecciatina? Io stavo scherzando, non volevo mica offenderti!", "pl": "Jaki docinek? Ja żartowałem, wcale nie chciałem cię urazić!" },
+      { "who": "Silvia", "it": "Hai detto che in ritardo ci arrivo sempre io. Ti sembra carino?", "pl": "Powiedziałeś, że spóźniam się zawsze ja. Uważasz, że to miłe?" },
+      { "who": "Ty", "ty": true, "it": "Ma l'hai detto tu per prima! Sei stata tu a riderci sopra.", "pl": "Ale przecież ty pierwsza to powiedziałaś! To ty się z tego śmiałaś." },
+      { "who": "Silvia", "it": "Appunto: su di me ci scherzo io, non gli altri.", "pl": "No właśnie: z siebie żartuję ja, a nie inni." },
+      { "who": "Ty", "ty": true, "it": "Hai ragione, scusami. A volte parlo senza pensare.", "pl": "Masz rację, przepraszam. Czasem mówię, zanim pomyślę." },
+      { "who": "Silvia", "it": "E io sono permalosa, lo ammetto. È per orgoglio che non ti ho chiamato.", "pl": "A ja jestem obraźliwa, przyznaję. To z dumy do ciebie nie zadzwoniłam." },
+      { "who": "Ty", "ty": true, "it": "Allora facciamo pace? La cena la offro io.", "pl": "To co, zgoda? Kolację stawiam ja." },
+      { "who": "Silvia", "it": "Affare fatto. Ma il ristorante lo scelgo io, sia chiaro!", "pl": "Umowa stoi. Ale restaurację wybieram ja, żeby było jasne!" }
+    ]
+  }
+}

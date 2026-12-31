@@ -1,0 +1,86 @@
+{
+  "id": "colloquio", "order": 32, "level": "B1",
+  "title": "Rozmowa o pracę", "titleIt": "Il colloquio di lavoro",
+  "goal": "Opowiesz o swojej pracy: od kiedy, jak długo i ile czasu temu.",
+  "words": [
+    { "id": "colloquio.colloquio", "it": ["il colloquio", "il colloquio di lavoro"], "g": "m", "pl": "rozmowa kwalifikacyjna", "pron": "il kol-LO-kujo", "ex": { "it": "Domani ho un colloquio alle nove.", "pl": "Jutro mam rozmowę kwalifikacyjną o dziewiątej." } },
+    { "id": "colloquio.curriculum", "it": ["il curriculum", "il CV", "il curriculum vitae"], "g": "m", "pl": "CV, życiorys", "pron": "il kur-RI-ku-lum", "ex": { "it": "Le ho mandato il mio curriculum.", "pl": "Wysłałem pani swoje CV." } },
+    { "id": "colloquio.azienda", "it": ["l'azienda", "la ditta", "l'impresa", "la società"], "g": "f", "pl": "firma, przedsiębiorstwo", "pron": "lad-DZJEN-da", "ex": { "it": "L'azienda ha cinquanta dipendenti.", "pl": "Firma ma pięćdziesięciu pracowników." }, "note": "Uwaga: *la firma* to po włosku „podpis”." },
+    { "id": "colloquio.stipendio", "it": ["lo stipendio", "il salario", "la paga", "la retribuzione"], "g": "m", "pl": "pensja, wynagrodzenie", "pron": "lo sti-PEN-djo", "ex": { "it": "Lo stipendio arriva il ventisette.", "pl": "Pensja przychodzi dwudziestego siódmego." }, "note": "To nie „stypendium”. Stypendium to *la borsa di studio*." },
+    { "id": "colloquio.contratto", "it": ["il contratto"], "g": "m", "pl": "umowa (na piśmie)", "pron": "il kon-TRAT-to", "ex": { "it": "Ho firmato il contratto ieri.", "pl": "Wczoraj podpisałem umowę." } },
+    { "id": "colloquio.indeterminato", "it": ["a tempo indeterminato"], "pl": "na czas nieokreślony (o umowie)", "pron": "a TEM-po in-de-ter-mi-NA-to", "ex": { "it": "Finalmente ho un contratto a tempo indeterminato.", "pl": "Wreszcie mam umowę na czas nieokreślony." }, "note": "Umowa na czas określony to *un contratto a tempo determinato*." },
+    { "id": "colloquio.turno", "it": ["il turno"], "g": "m", "pl": "zmiana (np. nocna w pracy), dyżur", "pron": "il TUR-no", "ex": { "it": "Questa settimana faccio il turno di notte.", "pl": "W tym tygodniu mam nocną zmianę." } },
+    { "id": "colloquio.straordinari", "it": ["gli straordinari"], "g": "m", "plural": true, "pl": "nadgodziny", "pron": "lji stra-or-di-NA-ri", "ex": { "it": "Gli straordinari sono pagati bene.", "pl": "Nadgodziny są dobrze płatne." }, "note": "„Robić nadgodziny” to *fare gli straordinari*." },
+    { "id": "colloquio.laurea", "it": ["la laurea"], "g": "f", "pl": "dyplom ukończenia studiów, wyższe wykształcenie", "pron": "la LAU-re-a", "ex": { "it": "Ho una laurea in economia.", "pl": "Mam dyplom z ekonomii." }, "note": "„Skończyć studia” to *laurearsi*." },
+    { "id": "colloquio.tirocinio", "it": ["il tirocinio", "lo stage"], "g": "m", "pl": "staż, praktyki", "pron": "il ti-ro-CZI-njo", "ex": { "it": "Ho fatto un tirocinio di sei mesi.", "pl": "Odbyłem sześciomiesięczny staż." } },
+    { "id": "colloquio.assumere", "it": ["assumere"], "pl": "zatrudnić, przyjąć do pracy", "pron": "as-SU-me-re", "ex": { "it": "Mi hanno assunto tre anni fa.", "pl": "Zatrudnili mnie trzy lata temu." }, "note": "Imiesłów jest nieregularny: *assunto*." },
+    { "id": "colloquio.licenziarsi", "it": ["licenziarsi", "dare le dimissioni", "dimettersi"], "pl": "zwolnić się (samemu odejść z pracy)", "pron": "li-czen-CJAR-si", "ex": { "it": "Mi sono licenziato a marzo.", "pl": "Zwolniłem się w marcu." }, "note": "Bez *si* znaczenie się odwraca: *licenziare qualcuno* to „zwolnić kogoś”." },
+    { "id": "colloquio.occuparsi", "it": ["occuparsi"], "pl": "zajmować się (czymś)", "pron": "ok-ku-PAR-si", "ex": { "it": "Mi occupo dei clienti stranieri.", "pl": "Zajmuję się zagranicznymi klientami." }, "note": "Zawsze z *di*: *occuparsi di qualcosa*." },
+    { "id": "colloquio.gestire", "it": ["gestire", "dirigere", "guidare"], "pl": "zarządzać, kierować (np. zespołem)", "pron": "dżes-TI-re", "ex": { "it": "Gestisco un gruppo di otto persone.", "pl": "Kieruję ośmioosobową grupą." } }
+  ],
+  "grammar": {
+    "title": "Od kiedy, jak długo, ile temu: da, per, fa",
+    "points": [
+      { "text": "Jeśli coś zaczęło się kiedyś i trwa do dziś, używasz czasu teraźniejszego i *da*. Dokładnie jak po polsku: „pracuję od trzech lat”.", "examples": [{ "it": "Lavoro qui da tre anni.", "pl": "Pracuję tu od trzech lat." }, { "it": "Non vado in ferie da un anno.", "pl": "Nie byłem na urlopie od roku." }] },
+      { "text": "Tak samo mówisz o początku: *da* i dzień, miesiąc, rok. Przed rokiem stoi rodzajnik, więc *da* łączy się z *il*. „Odkąd” to *da quando*.", "table": [["da lunedì", "od poniedziałku"], ["da gennaio", "od stycznia"], ["dal 2019", "od 2019 roku"], ["dal lunedì al venerdì", "od poniedziałku do piątku (co tydzień)"], ["da quando ti conosco", "odkąd cię znam"]] },
+      { "text": "Jeśli coś trwało i się skończyło, używasz *passato prossimo* i *per*, czyli „przez”.", "examples": [{ "it": "Ho lavorato in Germania per due anni.", "pl": "Pracowałem w Niemczech przez dwa lata." }] },
+      { "text": "„Temu” to *fa*. Stoi po czasie, tak jak po polsku, i łączy się z czasem przeszłym.", "examples": [{ "it": "Mi sono laureato cinque anni fa.", "pl": "Skończyłem studia pięć lat temu." }] },
+      { "text": "Cztery pytania, które warto znać na pamięć.", "table": [["Da quanto tempo?", "od jak dawna?"], ["Da quando?", "od kiedy?"], ["Per quanto tempo?", "jak długo? (coś się skończyło)"], ["Quanto tempo fa?", "jak dawno temu?"]] }
+    ]
+  },
+  "exercises": [
+    { "id": "colloquio.e01", "type": "choice", "q": "Które słowo pasuje?", "it": "Lavoro qui ___ tre anni.", "pl": "Pracuję tu od trzech lat.", "options": ["da", "di", "fa"], "answer": 0, "why": "Praca trwa do dziś, więc czas teraźniejszy i *da*." },
+    { "id": "colloquio.e02", "type": "choice", "q": "Które słowo pasuje?", "it": "Ho finito l'università due anni ___.", "pl": "Skończyłem studia dwa lata temu.", "options": ["fa", "da", "per"], "answer": 0, "why": "„Temu” to *fa* i stoi po określeniu czasu." },
+    { "id": "colloquio.e03", "type": "gap", "it": "Ho vissuto a Berlino ___ sei mesi.", "pl": "Mieszkałem w Berlinie przez sześć miesięcy.", "answers": ["per"], "why": "Pobyt się skończył, więc czas przeszły i *per*, czyli „przez”." },
+    { "id": "colloquio.e04", "type": "gap", "it": "___ quanto tempo studi l'italiano?", "pl": "Od jak dawna uczysz się włoskiego?", "answers": ["Da"], "why": "Nauka nadal trwa, więc pytasz *da quanto tempo* w czasie teraźniejszym." },
+    { "id": "colloquio.e05", "type": "listen", "it": "Cerco lavoro da due mesi.", "options": ["Szukam pracy od dwóch miesięcy.", "Szukałem pracy przez dwa miesiące.", "Szukałem pracy dwa miesiące temu."], "answer": 0, "why": "Czas teraźniejszy *cerco* i *da* mówią, że szukanie ciągle trwa." },
+    { "id": "colloquio.e06", "type": "choice", "q": "Która forma pasuje?", "it": "Anna ___ in questa azienda da dieci anni.", "pl": "Anna pracuje w tej firmie od dziesięciu lat.", "options": ["lavora", "ha lavorato", "lavorerà"], "answer": 0, "why": "Przy *da* i czymś, co trwa do dziś, czasownik stoi w czasie teraźniejszym." },
+    { "id": "colloquio.e07", "type": "gap", "it": "Abito in questo quartiere ___ 2019.", "pl": "Mieszkam w tej dzielnicy od 2019 roku.", "hint": "da + il", "answers": ["dal"], "why": "Rok ma po włosku rodzajnik *il*, a *da* i *il* łączą się w *dal*." },
+    { "id": "colloquio.e08", "type": "order", "pl": "Zwolniłem się miesiąc temu.", "words": ["Mi", "sono", "licenziato", "un", "mese", "fa"], "answers": ["Mi sono licenziato un mese fa", "Un mese fa mi sono licenziato"], "why": "*Fa* zamyka określenie czasu, a czasownik zwrotny tworzy przeszłość z *essere*." },
+    { "id": "colloquio.e09", "type": "gap", "it": "Noi ci ___ da quando eravamo bambini.", "pl": "Znamy się, odkąd byliśmy dziećmi.", "hint": "conoscere", "answers": ["conosciamo"], "why": "Znajomość trwa do dziś, więc mimo *da quando eravamo* główny czasownik jest w czasie teraźniejszym." },
+    { "id": "colloquio.e10", "type": "rewrite", "q": "Powiedz to samo w czasie teraźniejszym, ze słowem *da*.", "it": "Ho cominciato a lavorare qui due anni fa.", "pl": "Zacząłem tu pracować dwa lata temu. → Pracuję tu od dwóch lat.", "answers": ["Lavoro qui da due anni.", "Lavoro qua da due anni.", "Da due anni lavoro qui.", "Qui lavoro da due anni.", "Sono due anni che lavoro qui.", "Sono due anni che lavoro qua.", "Lavoro da due anni qui."], "why": "Początek opisujesz z *fa*, a trwanie do dziś z *da* i czasem teraźniejszym." },
+    { "id": "colloquio.e11", "type": "translate", "pl": "Od jak dawna pan tu pracuje?", "answers": ["Da quanto tempo lavora qui?", "Da quanto lavora qui?", "Lei da quanto tempo lavora qui?", "Da quanto tempo Lei lavora qui?", "Da quanto tempo lavora qua?", "Da quanto lavora qua?", "Lei da quanto lavora qui?"], "why": "Pan nadal tu pracuje, więc *da quanto tempo* i czas teraźniejszy w trzeciej osobie." },
+    { "id": "colloquio.e12", "type": "translate", "pl": "Zatrudnili mnie trzy miesiące temu.", "answers": ["Mi hanno assunto tre mesi fa.", "Tre mesi fa mi hanno assunto.", "Sono stato assunto tre mesi fa.", "Tre mesi fa sono stato assunto."], "needs": ["colloquio.assumere"], "why": "Jednorazowe zdarzenie z „temu” to *passato prossimo* i *fa*." }
+  ],
+  "phrases": [
+    { "id": "colloquio.f01", "it": ["Lavoro in questo settore da cinque anni."], "pl": "Pracuję w tej branży od pięciu lat.", "pron": "la-WO-ro in KUES-to set-TO-re da CZIN-kue AN-ni" },
+    { "id": "colloquio.f02", "it": ["Mi occupo soprattutto di vendite."], "pl": "Zajmuję się głównie sprzedażą.", "pron": "mi OK-ku-po so-prat-TUT-to di WEN-di-te" },
+    { "id": "colloquio.f03", "it": ["Ho cambiato lavoro un anno fa."], "pl": "Zmieniłem pracę rok temu.", "pron": "o kam-BJA-to la-WO-ro un AN-no fa" },
+    { "id": "colloquio.f04", "it": ["Da quanto tempo studi l'italiano?"], "pl": "Od jak dawna uczysz się włoskiego?", "pron": "da KUAN-to TEM-po STU-di li-ta-LJA-no" },
+    { "id": "colloquio.f05", "it": ["Potrei sapere qual è lo stipendio?"], "pl": "Czy mógłbym się dowiedzieć, jakie jest wynagrodzenie?", "pron": "po-TREJ sa-PE-re kua-LE lo sti-PEN-djo" },
+    { "id": "colloquio.f06", "it": ["Posso cominciare dal primo marzo."], "pl": "Mogę zacząć od pierwszego marca.", "pron": "POS-so ko-min-CZA-re dal PRI-mo MAR-co" }
+  ],
+  "reading": {
+    "id": "colloquio.r01", "title": "Il curriculum di Ettore",
+    "parts": [
+      { "it": "Gentile libraia, mi chiamo Ettore e scrivo per il posto di gatto nella Sua libreria.", "pl": "Szanowna Pani, nazywam się Ettore i piszę w sprawie stanowiska kota w Pani księgarni." },
+      { "it": "Ho sei anni e abito in questa strada da sempre. Ho molta esperienza con i libri: ci dormo sopra da quando sono nato.", "pl": "Mam sześć lat i mieszkam na tej ulicy od zawsze. Mam duże doświadczenie z książkami: śpię na nich, odkąd się urodziłem." },
+      { "it": "Per due anni mi sono occupato della sicurezza in una pescheria. Poi mi sono licenziato, o forse mi hanno licenziato: le versioni sono diverse.", "pl": "Przez dwa lata zajmowałem się ochroną w sklepie rybnym. Potem się zwolniłem, a może to mnie zwolnili: wersje są różne." },
+      { "it": "Un anno fa ho fatto anche un tirocinio in una scuola. I bambini erano simpatici, ma gli straordinari erano troppi.", "pl": "Rok temu odbyłem też staż w szkole. Dzieci były sympatyczne, ale nadgodzin było za dużo." },
+      { "it": "So gestire i clienti difficili. Li guardo in silenzio per dieci minuti e di solito comprano qualcosa.", "pl": "Umiem radzić sobie z trudnymi klientami. Patrzę na nich w milczeniu przez dziesięć minut i zazwyczaj coś kupują." },
+      { "it": "Lo stipendio non è un problema: mi bastano due pasti al giorno e un posto al sole. Il contratto, però, lo vorrei a tempo indeterminato.", "pl": "Wynagrodzenie to nie problem: wystarczą mi dwa posiłki dziennie i miejsce w słońcu. Umowę chciałbym jednak na czas nieokreślony." },
+      { "it": "Può chiedere informazioni su di me al signore della pescheria, ma non deve credere a tutto quello che dice.", "pl": "Może Pani zapytać o mnie pana ze sklepu rybnego, ale proszę nie wierzyć we wszystko, co mówi." },
+      { "it": "Sono disponibile per un colloquio anche subito. Aspetto davanti alla Sua porta da stamattina. Cordiali saluti, Ettore", "pl": "Mogę przyjść na rozmowę choćby zaraz. Od rana czekam pod Pani drzwiami. Z poważaniem, Ettore" }
+    ],
+    "questions": [
+      { "id": "colloquio.q01", "q": "Jak długo Ettore pracował w sklepie rybnym?", "options": ["Dwa lata.", "Rok.", "Od zawsze."], "answer": 0, "why": "*Per due anni* i czas przeszły: ta praca trwała dwa lata i się skończyła." },
+      { "id": "colloquio.q02", "q": "Czego Ettore oczekuje?", "options": ["Stałej umowy, jedzenia i miejsca w słońcu.", "Wysokiej pensji i krótkich zmian.", "Pracy tylko na kilka miesięcy."], "answer": 0, "why": "Pieniądze go nie interesują, ale umowę chce mieć *a tempo indeterminato*." },
+      { "id": "colloquio.q03", "q": "Dlaczego Ettore uprzedza, żeby nie wierzyć panu ze sklepu rybnego?", "options": ["Bo pewnie podkradał ryby i został zwolniony.", "Bo ten pan nigdy go nie widział.", "Bo ten pan sam szuka pracy w księgarni."], "answer": 0, "why": "Zdanie *le versioni sono diverse* sugeruje, że Ettore ukrywa prawdziwy powód odejścia." }
+    ]
+  },
+  "dialogue": {
+    "id": "colloquio.d01", "title": "Proszę opowiedzieć o sobie", "scene": "Jesteś na rozmowie kwalifikacyjnej w firmie w Weronie. Rozmawiacie na „pan” i „pani”.",
+    "lines": [
+      { "who": "Dott.ssa Conti", "it": "Buongiorno, prego, si accomodi. Ho letto il Suo curriculum. Mi parli un po' di Lei.", "pl": "Dzień dobry, proszę usiąść. Czytałam pana CV. Proszę mi trochę o sobie opowiedzieć." },
+      { "who": "Ty", "ty": true, "it": "Sono polacco, ho una laurea in economia e vivo in Italia da due anni.", "pl": "Jestem Polakiem, mam dyplom z ekonomii i od dwóch lat mieszkam we Włoszech." },
+      { "who": "Dott.ssa Conti", "it": "E di che cosa si occupa adesso?", "pl": "A czym się pan teraz zajmuje?" },
+      { "who": "Ty", "ty": true, "it": "Lavoro in un'azienda di trasporti. Mi occupo dei clienti stranieri.", "pl": "Pracuję w firmie transportowej. Zajmuję się zagranicznymi klientami." },
+      { "who": "Dott.ssa Conti", "it": "Da quanto tempo lavora lì?", "pl": "Od jak dawna pan tam pracuje?" },
+      { "who": "Ty", "ty": true, "it": "Da un anno e mezzo. Prima ho fatto un tirocinio per sei mesi.", "pl": "Od półtora roku. Wcześniej przez sześć miesięcy byłem na stażu." },
+      { "who": "Dott.ssa Conti", "it": "Capisco. E perché vuole cambiare?", "pl": "Rozumiem. A dlaczego chce pan zmienić pracę?" },
+      { "who": "Ty", "ty": true, "it": "Perché mi piacerebbe gestire un piccolo gruppo. E faccio troppi turni di notte.", "pl": "Bo chciałbym kierować małym zespołem. I mam za dużo nocnych zmian." },
+      { "who": "Dott.ssa Conti", "it": "Qui non ci sono turni. Il contratto è di un anno, poi a tempo indeterminato.", "pl": "U nas nie ma zmian. Umowa jest na rok, a potem na czas nieokreślony." },
+      { "who": "Ty", "ty": true, "it": "Perfetto. Potrei cominciare dal primo del mese.", "pl": "Świetnie. Mógłbym zacząć od pierwszego." }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "ipotesi", "order": 42, "level": "B2",
+  "title": "Gdybym mógł", "titleIt": "Ipotesi",
+  "goal": "Powiesz, co zrobiłbyś w wymyślonej sytuacji, i doradzisz komuś na jego miejscu.",
+  "words": [
+    { "id": "ipotesi.ipotesi", "it": ["l'ipotesi", "la supposizione"], "g": "f", "pl": "hipoteza, przypuszczenie", "pron": "li-PO-te-zi", "ex": { "it": "È solo un'ipotesi, non una certezza.", "pl": "To tylko przypuszczenie, nie pewność." }, "note": "W liczbie mnogiej bez zmian: *le ipotesi*." },
+    { "id": "ipotesi.posto", "it": ["al posto tuo", "al tuo posto", "se fossi in te", "nei tuoi panni"], "pl": "na twoim miejscu", "pron": "al POS-to TU-o", "ex": { "it": "Al posto tuo parlerei con lui.", "pl": "Na twoim miejscu porozmawiałbym z nim." } },
+    { "id": "ipotesi.immaginare", "it": ["immaginare", "immaginarsi"], "pl": "wyobrażać sobie", "pron": "im-ma-dżi-NA-re", "ex": { "it": "Prova a immaginare una città senza rumori.", "pl": "Spróbuj wyobrazić sobie miasto bez hałasu." } },
+    { "id": "ipotesi.finta", "it": ["fare finta", "far finta", "fingere"], "pl": "udawać", "pron": "FA-re FIN-ta", "ex": { "it": "Faceva finta di dormire.", "pl": "Udawał, że śpi." }, "note": "*Fare finta di* i bezokolicznik. *Fare finta di niente* to „udawać, że nic się nie stało”." },
+    { "id": "ipotesi.decisione", "it": ["prendere una decisione"], "pl": "podjąć decyzję", "pron": "PREN-de-re U-na de-czi-ZJO-ne", "ex": { "it": "Prima o poi dovrai prendere una decisione.", "pl": "Prędzej czy później będziesz musiał podjąć decyzję." }, "note": "Po włosku decyzję się „bierze”: *prendere*." },
+    { "id": "ipotesi.rischio", "it": ["correre un rischio", "correre il rischio", "rischiare"], "pl": "podjąć ryzyko, narazić się na nie", "pron": "KOR-re-re un RIS-kjo", "ex": { "it": "Se fossi più giovane, correrei questo rischio.", "pl": "Gdybym był młodszy, podjąłbym to ryzyko." } },
+    { "id": "ipotesi.risolvere", "it": ["risolvere"], "pl": "rozwiązać (problem)", "pron": "ri-ZOL-we-re", "ex": { "it": "I soldi non risolverebbero tutto.", "pl": "Pieniądze nie rozwiązałyby wszystkiego." }, "note": "Imiesłów: *risolto*." },
+    { "id": "ipotesi.conseguenza", "it": ["la conseguenza"], "g": "f", "pl": "konsekwencja, następstwo", "pron": "la kon-se-GUEN-ca", "ex": { "it": "Hai pensato alle conseguenze?", "pl": "Pomyślałeś o konsekwencjach?" } },
+    { "id": "ipotesi.improbabile", "it": ["improbabile", "poco probabile"], "pl": "mało prawdopodobny", "pron": "im-pro-BA-bi-le", "ex": { "it": "È improbabile che piova in agosto.", "pl": "Mało prawdopodobne, żeby w sierpniu padało." } },
+    { "id": "ipotesi.potere", "it": ["il potere"], "g": "m", "pl": "władza, moc", "pron": "il po-TE-re", "ex": { "it": "Se avessi il potere di cambiare le cose, lo farei.", "pl": "Gdybym miał moc zmieniania rzeczywistości, zrobiłbym to." } },
+    { "id": "ipotesi.lotteria", "it": ["vincere alla lotteria", "vincere la lotteria"], "pl": "wygrać na loterii", "pron": "WIN-cze-re al-la lot-te-RI-a", "ex": { "it": "Se vincessi alla lotteria, non lo direi a nessuno.", "pl": "Gdybym wygrał na loterii, nikomu bym nie powiedział." } },
+    { "id": "ipotesi.eredita", "it": ["l'eredità"], "g": "f", "pl": "spadek (po kimś)", "pron": "le-re-di-TA", "ex": { "it": "Con l'eredità della zia compreremmo una casa.", "pl": "Za spadek po cioci kupilibyśmy dom." } },
+    { "id": "ipotesi.mollare", "it": ["mollare tutto", "lasciare tutto"], "pl": "rzucić wszystko (i wyjechać)", "pron": "mol-LA-re TUT-to", "ex": { "it": "A volte vorrei mollare tutto.", "pl": "Czasem chciałbym rzucić wszystko." }, "note": "*Mollare* jest potoczne, *lasciare* neutralne." },
+    { "id": "ipotesi.capo", "it": ["ricominciare da capo", "ricominciare da zero", "ripartire da zero"], "pl": "zacząć od nowa", "pron": "ri-ko-min-CZA-re da KA-po", "ex": { "it": "A cinquant'anni ha ricominciato da capo.", "pl": "W wieku pięćdziesięciu lat zaczął od nowa." } },
+    { "id": "ipotesi.vita", "it": ["cambiare vita"], "pl": "zmienić swoje życie", "pron": "kam-BJA-re WI-ta", "ex": { "it": "Se potessi, cambieresti vita?", "pl": "Gdybyś mógł, zmieniłbyś swoje życie?" }, "note": "Bez rodzajnika, tak jak *cambiare idea* i *cambiare casa*." },
+    { "id": "ipotesi.giro", "it": ["il giro del mondo"], "g": "m", "pl": "podróż dookoła świata", "pron": "il DŻI-ro del MON-do", "ex": { "it": "Faremmo il giro del mondo in barca.", "pl": "Popłynęlibyśmy łodzią dookoła świata." } }
+  ],
+  "grammar": {
+    "title": "Gdybym miał, zrobiłbym: se avessi, farei",
+    "points": [
+      { "text": "Po polsku w obu częściach zdania jest „-by”: „gdybym miał czas, przyszedłbym”. Po włosku są dwa różne tryby. Po *se* stoi congiuntivo imperfetto, a w drugiej części condizionale presente.", "examples": [{ "it": "Se avessi tempo, verrei.", "pl": "Gdybym miał czas, przyszedłbym." }] },
+      { "text": "Najczęstszy błąd Polaka to condizionale po *se*. Po „gdyby” nigdy nie mów *se avrei* ani *se sarei*. Zapamiętaj pary.", "table": [["se fossi, sarei", "gdybym był, byłbym"], ["se avessi, avrei", "gdybym miał, miałbym"], ["se potessi, potrei", "gdybym mógł, mógłbym"], ["se facessi, farei", "gdybym robił, robiłbym"], ["se venissi, verrei", "gdybym przyszedł, przyszedłbym"]] },
+      { "text": "Porównaj z realnym warunkiem, który już znasz. *Se ho tempo, vengo*: możliwe, zobaczymy. *Se avessi tempo, verrei*: czasu raczej nie mam.", "examples": [{ "it": "Se piove, restiamo a casa.", "pl": "Jeśli będzie padać, zostaniemy w domu." }, { "it": "Se piovesse, resteremmo a casa.", "pl": "Gdyby padało, zostalibyśmy w domu." }] },
+      { "text": "Kolejność części jest dowolna. Gdy *se* stoi w środku, przecinek zwykle znika.", "examples": [{ "it": "Verrei volentieri se avessi tempo.", "pl": "Chętnie bym przyszedł, gdybym miał czas." }] },
+      { "text": "Trzy gotowe wzory do rozmowy: rada, propozycja i „nawet gdyby”.", "table": [["se fossi in te…", "na twoim miejscu…"], ["e se andassimo…?", "a może byśmy poszli…?"], ["anche se fosse…", "nawet gdyby to było…"]], "examples": [{ "it": "E se andassimo al mare?", "pl": "A może byśmy pojechali nad morze?" }] }
+    ]
+  },
+  "exercises": [
+    { "id": "ipotesi.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Se ___ ricco, comprerei una casa al mare.", "pl": "Gdybym był bogaty, kupiłbym dom nad morzem.", "options": ["sarei", "fossi", "sarò"], "answer": 1, "why": "Po *se* w znaczeniu „gdyby” stoi congiuntivo imperfetto, nigdy condizionale." },
+    { "id": "ipotesi.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Se avessi più tempo, ___ di più.", "pl": "Gdybym miał więcej czasu, więcej bym czytał.", "options": ["leggerei", "leggessi", "leggerò"], "answer": 0, "why": "W części bez *se*, czyli w skutku, stoi condizionale." },
+    { "id": "ipotesi.e03", "type": "choice", "q": "Która forma pasuje?", "it": "E se ___ al mare?", "pl": "A może byśmy pojechali nad morze?", "options": ["andremmo", "andassero", "andassimo"], "answer": 2, "why": "Propozycja *e se…?* to połowa zdania warunkowego, dlatego też wymaga congiuntivo, tu w formie *noi*." },
+    { "id": "ipotesi.e04", "type": "gap", "it": "Se tu ___ la verità, saresti arrabbiato.", "pl": "Gdybyś znał prawdę, byłbyś zły.", "hint": "sapere", "answers": ["sapessi"], "why": "*Sapere* jest tu regularne: *sape-* i końcówka *-ssi*." },
+    { "id": "ipotesi.e05", "type": "listen", "it": "Al posto tuo non correrei questo rischio.", "options": ["Ty na moim miejscu byś nie ryzykował.", "Na twoim miejscu nie podejmowałbym tego ryzyka.", "Na twoim miejscu zaryzykowałbym."], "answer": 1, "why": "*Al posto tuo* zastępuje całe *se fossi in te*, więc dalej stoi condizionale." },
+    { "id": "ipotesi.e06", "type": "gap", "it": "Cosa ___ se vincessi alla lotteria?", "pl": "Co byś zrobił, gdybyś wygrał na loterii?", "hint": "fare", "answers": ["faresti"], "why": "Pytasz o skutek, więc condizionale: *faresti*. Congiuntivo stoi już po *se*." },
+    { "id": "ipotesi.e07", "type": "gap", "it": "Se voi ___ più attenti, fareste meno errori.", "pl": "Gdybyście byli uważniejsi, robilibyście mniej błędów.", "hint": "essere", "answers": ["foste"], "why": "*Voi* w congiuntivo imperfetto od *essere* to *foste*, bez podwójnego *s*." },
+    { "id": "ipotesi.e08", "type": "gap", "it": "Se potessimo, ___ tutto e partiremmo subito.", "pl": "Gdybyśmy mogli, rzucilibyśmy wszystko i od razu wyjechali.", "hint": "mollare", "answers": ["molleremmo"], "why": "Skutek dla *noi* to *-emmo* z dwoma *m*. *Molleremo* z jednym *m* to czas przyszły." },
+    { "id": "ipotesi.e09", "type": "order", "pl": "Na twoim miejscu od razu przyjąłbym propozycję.", "words": ["Se", "fossi", "in", "te", "accetterei", "subito", "la", "proposta"], "answers": ["Se fossi in te accetterei subito la proposta", "Se fossi in te accetterei la proposta subito", "Accetterei subito la proposta se fossi in te", "Se fossi in te subito accetterei la proposta", "Accetterei la proposta subito se fossi in te"], "why": "Rada zaczyna się od *se fossi in te*, a potem stoi condizionale." },
+    { "id": "ipotesi.e10", "type": "rewrite", "q": "Powiedz, że to mało realne: „gdybym miał…”.", "it": "Se ho tempo, vengo da te.", "pl": "Gdybym miał czas, przyszedłbym do ciebie.", "answers": ["Se avessi tempo, verrei da te.", "Verrei da te se avessi tempo.", "Se io avessi tempo, verrei da te."], "why": "Zmieniają się oba czasowniki: *ho* w congiuntivo *avessi*, a *vengo* w condizionale *verrei*." },
+    { "id": "ipotesi.e11", "type": "translate", "pl": "Gdybym mógł, zmieniłbym swoje życie.", "answers": ["Se potessi, cambierei vita.", "Cambierei vita se potessi.", "Se potessi, cambierei la mia vita.", "Cambierei la mia vita se potessi.", "Se io potessi, cambierei vita."], "needs": ["ipotesi.vita"], "why": "Po *se* stoi *potessi*, a nie *potrei*. *Cambiare vita* to stałe wyrażenie bez rodzajnika." },
+    { "id": "ipotesi.e12", "type": "translate", "pl": "Gdyby to było łatwe, wszyscy by to robili.", "answers": ["Se fosse facile, lo farebbero tutti.", "Se fosse facile, tutti lo farebbero.", "Lo farebbero tutti se fosse facile.", "Tutti lo farebbero se fosse facile.", "Se fosse facile, lo farebbe chiunque.", "Se questo fosse facile, lo farebbero tutti.", "Se questo fosse facile, tutti lo farebbero."], "why": "*Tutti* wymaga liczby mnogiej, a postawione na końcu brzmi mocniej." }
+  ],
+  "phrases": [
+    { "id": "ipotesi.f01", "it": ["Se fossi in te, ci penserei bene."], "pl": "Na twoim miejscu dobrze bym się zastanowił.", "pron": "se FOS-si in te, czi pen-se-REJ BE-ne" },
+    { "id": "ipotesi.f02", "it": ["Se potessi, partirei domani."], "pl": "Gdybym mógł, wyjechałbym jutro.", "pron": "se po-TES-si, par-ti-REJ do-MA-ni" },
+    { "id": "ipotesi.f03", "it": ["E se andassimo a cena fuori?"], "pl": "A może byśmy zjedli kolację na mieście?", "pron": "e se an-DAS-si-mo a CZE-na FUO-ri" },
+    { "id": "ipotesi.f04", "it": ["Cosa faresti al posto mio?"], "pl": "Co byś zrobił na moim miejscu?", "pron": "KO-za fa-RES-ti al POS-to MI-o" },
+    { "id": "ipotesi.f05", "it": ["Se fosse così semplice, l'avrei già fatto."], "pl": "Gdyby to było takie proste, już bym to zrobił.", "pron": "se FOS-se ko-ZI SEM-pli-cze, law-REJ dża FAT-to" },
+    { "id": "ipotesi.f06", "it": ["Non fare finta di niente!"], "pl": "Nie udawaj, że nic się nie stało!", "pron": "non FA-re FIN-ta di NJEN-te" }
+  ],
+  "reading": {
+    "id": "ipotesi.r01", "title": "Sindaco per un giorno",
+    "parts": [
+      { "it": "In una scuola elementare di provincia, una maestra ha dato ai suoi alunni un tema semplice: «Se fossi sindaco per un giorno, che cosa faresti?». Pensava di ricevere i soliti desideri: niente compiti e gelato gratis.", "pl": "W pewnej prowincjonalnej szkole podstawowej nauczycielka zadała uczniom proste wypracowanie: „Gdybyś był burmistrzem przez jeden dzień, co byś zrobił?”. Myślała, że dostanie zwykłe życzenia: żadnych prac domowych i darmowe lody." },
+      { "it": "Qualcuno, in effetti, ha scritto proprio così. Tommaso, otto anni, abolirebbe il lunedì; sua cugina Nora farebbe il giro del mondo, «ma tornerei per cena».", "pl": "Niektórzy rzeczywiście dokładnie tak napisali. Ośmioletni Tommaso zniósłby poniedziałki, a jego kuzynka Nora pojechałaby w podróż dookoła świata, „ale wróciłabym na kolację”." },
+      { "it": "Altre risposte, però, l'hanno sorpresa. «Se avessi il potere», ha scritto Amina, «metterei una panchina davanti a ogni negozio. Così mia nonna potrebbe riposarsi e non dovrebbe fare finta di guardare le vetrine.»", "pl": "Inne odpowiedzi jednak ją zaskoczyły. „Gdybym miała władzę”, napisała Amina, „postawiłabym ławkę przed każdym sklepem. Wtedy moja babcia mogłaby odpocząć i nie musiałaby udawać, że ogląda wystawy”." },
+      { "it": "Un altro bambino ha immaginato un autobus notturno: se ci fosse, suo padre non tornerebbe a piedi dal lavoro quando piove. In cambio, ha aggiunto, rinuncerebbe volentieri al gelato.", "pl": "Inny chłopiec wyobraził sobie nocny autobus: gdyby taki był, jego tata nie wracałby z pracy pieszo, kiedy pada. W zamian, dodał, chętnie zrezygnowałby z lodów." },
+      { "it": "La maestra ha portato i temi in Comune. Il sindaco, quello vero, li ha letti tutti e ha risposto con una lettera: «Se tutti ragionassimo come voi, il mio lavoro sarebbe più facile. Per l'autobus serve tempo. Per le panchine, invece, non c'è motivo di aspettare».", "pl": "Nauczycielka zaniosła wypracowania do urzędu miasta. Burmistrz, ten prawdziwy, przeczytał wszystkie i odpowiedział listem: „Gdybyśmy wszyscy rozumowali tak jak wy, moja praca byłaby łatwiejsza. Na autobus potrzeba czasu. Z ławkami natomiast nie ma na co czekać”." },
+      { "it": "Due settimane dopo, davanti alla panetteria è comparsa la prima. Sullo schienale c'è una piccola scritta: «Sedetevi pure, senza fare finta».", "pl": "Dwa tygodnie później przed piekarnią pojawiła się pierwsza. Na oparciu widnieje mały napis: „Siadajcie śmiało, bez udawania”." }
+    ],
+    "questions": [
+      { "id": "ipotesi.q01", "q": "Che cosa si aspettava la maestra?", "options": ["Risposte piuttosto banali", "Proposte utili per il Comune", "Temi pieni di errori"], "answer": 0, "why": "*I soliti desideri* to „zwykłe życzenia”: brak zadań i darmowe lody." },
+      { "id": "ipotesi.q02", "q": "Perché la nonna di Amina guarda le vetrine?", "options": ["Le piace la moda.", "Aspetta la nipote davanti ai negozi.", "È stanca, ma non vuole che si veda."], "answer": 2, "why": "Babcia udaje (*fare finta*), że ogląda wystawy, bo nie ma gdzie usiąść i odpocząć." },
+      { "id": "ipotesi.q03", "q": "A chi allude la scritta sulla panchina?", "options": ["Al bambino che voleva l'autobus", "Alla nonna di Amina", "Al sindaco che non aveva risposto"], "answer": 1, "why": "Napis nawiązuje do słów Aminy: babcia nie musi już udawać, że ogląda wystawy." }
+    ]
+  },
+  "dialogue": {
+    "id": "ipotesi.d01", "title": "Dom po cioci", "scene": "Twój znajomy Davide odziedziczył stary dom w Umbrii i nie wie, co z nim zrobić.",
+    "lines": [
+      { "who": "Davide", "it": "Mia zia mi ha lasciato una casa in Umbria. Tu cosa faresti?", "pl": "Ciocia zostawiła mi dom w Umbrii. Co ty byś zrobił?" },
+      { "who": "Ty", "ty": true, "it": "Che bella eredità! Se fossi in te, non la venderei.", "pl": "Co za piękny spadek! Na twoim miejscu bym go nie sprzedawał." },
+      { "who": "Davide", "it": "Ma è vecchia. Se la tenessi, dovrei rifare il tetto.", "pl": "Ale jest stary. Gdybym go zatrzymał, musiałbym zrobić nowy dach." },
+      { "who": "Ty", "ty": true, "it": "E se affittassi qualche camera ai turisti?", "pl": "A gdybyś wynajmował kilka pokoi turystom?" },
+      { "who": "Davide", "it": "Ci ho pensato. Però dovrei mollare il lavoro a Milano.", "pl": "Myślałem o tym. Ale musiałbym rzucić pracę w Mediolanie." },
+      { "who": "Ty", "ty": true, "it": "È un rischio, sì. Ma se non provassi, te ne pentiresti.", "pl": "To ryzyko, owszem. Ale gdybyś nie spróbował, żałowałbyś." },
+      { "who": "Davide", "it": "Tu lo faresti davvero? Ricominceresti da capo?", "pl": "Naprawdę byś to zrobił? Zacząłbyś od nowa?" },
+      { "who": "Ty", "ty": true, "it": "Se avessi una casa in Umbria, partirei domani!", "pl": "Gdybym miał dom w Umbrii, wyjechałbym jutro!" },
+      { "who": "Davide", "it": "Allora facciamo così: ci andiamo insieme sabato.", "pl": "To zróbmy tak: pojedziemy tam razem w sobotę." },
+      { "who": "Ty", "ty": true, "it": "Volentieri. Così prendi una decisione sul posto.", "pl": "Chętnie. Wtedy podejmiesz decyzję na miejscu." }
+    ]
+  }
+}

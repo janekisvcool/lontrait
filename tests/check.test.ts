@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { lessons } from '../src/content'
-import { checkAnswer, indefinite, vocabulary } from '../src/lib/check'
+import { checkAnswer, distance, indefinite, normalize, vocabulary } from '../src/lib/check'
 
 const v = (input: string, ...ok: string[]) => checkAnswer(input, ok).verdict
 
@@ -81,10 +81,13 @@ describe('cały kurs', () => {
     const bad: string[] = []
     for (const a of words) for (const b of words) {
       if (a.id === b.id || b.it.includes(a.it[0]!)) continue
+      // Tylko podobne pary; reszty nie da się pomylić z literówką.
+      const x = normalize(a.it[0]!), near = b.it.some((y) => Math.abs(y.length - x.length) <= 3 && distance(x, normalize(y)) <= 3)
+      if (!near) continue
       if (checkAnswer(a.it[0]!, b.it, lexicon).verdict !== 'wrong') bad.push(`${a.it[0]} → ${b.it[0]}`)
     }
     expect(bad).toEqual([])
-  })
+  }, 60_000)
 })
 
 it('rodzajnik nieokreślony', () => {

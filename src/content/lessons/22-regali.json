@@ -1,0 +1,81 @@
+{
+  "id": "regali", "order": 22, "level": "A2",
+  "title": "Prezenty", "titleIt": "I regali",
+  "goal": "Kupisz prezent i powiesz „biorę go”, „nie znam jej”, „kupiłem je” bez powtarzania rzeczownika.",
+  "words": [
+    { "id": "regali.regalo", "it": ["il regalo"], "g": "m", "pl": "prezent", "pron": "il re-GA-lo", "ex": { "it": "Cerco un regalo per mia madre.", "pl": "Szukam prezentu dla mamy." } },
+    { "id": "regali.regalare", "it": ["regalare", "dare in regalo", "donare"], "pl": "dać w prezencie, podarować", "pron": "re-ga-LA-re", "ex": { "it": "Ho regalato un libro a Paolo.", "pl": "Podarowałem Paolowi książkę." } },
+    { "id": "regali.scegliere", "it": ["scegliere"], "pl": "wybierać", "pron": "SZE-lje-re", "ex": { "it": "Scelgo sempre i regali con calma.", "pl": "Zawsze wybieram prezenty na spokojnie." }, "note": "Nieregularne: *scelgo, scegli, sceglie*. Czas przeszły: *ho scelto*." },
+    { "id": "regali.incartare", "it": ["incartare", "impacchettare", "confezionare"], "pl": "zapakować (w papier)", "pron": "in-kar-TA-re", "ex": { "it": "Ho incartato tutti i regali.", "pl": "Zapakowałem wszystkie prezenty." }, "note": "W sklepie usłyszysz: *È un regalo? Lo incarto?*" },
+    { "id": "regali.pacco", "it": ["il pacco", "il pacchetto"], "g": "m", "pl": "paczka", "pron": "il PAK-ko", "ex": { "it": "È arrivato un pacco per te.", "pl": "Przyszła do ciebie paczka." } },
+    { "id": "regali.sorpresa", "it": ["la sorpresa"], "g": "f", "pl": "niespodzianka", "pron": "la sor-PRE-za", "ex": { "it": "Che bella sorpresa!", "pl": "Jaka miła niespodzianka!" } },
+    { "id": "regali.biglietto", "it": ["il biglietto d'auguri", "il biglietto di auguri"], "g": "m", "pl": "kartka z życzeniami", "pron": "il bi-LJET-to dau-GU-ri", "ex": { "it": "Nel pacco c'era un biglietto d'auguri.", "pl": "W paczce była kartka z życzeniami." }, "note": "*Auguri!* znaczy „Wszystkiego najlepszego!”." },
+    { "id": "regali.scontrino", "it": ["lo scontrino"], "g": "m", "pl": "paragon", "pron": "lo skon-TRI-no", "ex": { "it": "Ecco lo scontrino.", "pl": "Oto paragon." } },
+    { "id": "regali.cambiare", "it": ["cambiare"], "pl": "wymienić, zmienić", "pron": "kam-BJA-re", "ex": { "it": "Vorrei cambiare questa maglietta.", "pl": "Chciałbym wymienić tę koszulkę." } },
+    { "id": "regali.profumo", "it": ["il profumo"], "g": "m", "pl": "perfumy", "pron": "il pro-FU-mo", "ex": { "it": "Questo profumo è molto buono.", "pl": "Te perfumy ładnie pachną." }, "note": "Po włosku liczba pojedyncza, więc „je” to *lo*." },
+    { "id": "regali.borsa", "it": ["la borsa"], "g": "f", "pl": "torebka, torba", "pron": "la BOR-sa", "ex": { "it": "Ho lasciato la borsa in macchina.", "pl": "Zostawiłem torbę w samochodzie." } },
+    { "id": "regali.collana", "it": ["la collana"], "g": "f", "pl": "naszyjnik", "pron": "la kol-LA-na", "ex": { "it": "La collana costa ottanta euro.", "pl": "Naszyjnik kosztuje osiemdziesiąt euro." } },
+    { "id": "regali.orologio", "it": ["l'orologio"], "g": "m", "pl": "zegarek, zegar", "pron": "lo-ro-LO-dżo", "ex": { "it": "Mio padre porta un orologio vecchio.", "pl": "Mój ojciec nosi stary zegarek." } },
+    { "id": "regali.mazzo", "it": ["il mazzo di fiori"], "g": "m", "pl": "bukiet kwiatów", "pron": "il MAC-co di FJO-ri", "ex": { "it": "Ho comprato un mazzo di fiori per Anna.", "pl": "Kupiłem bukiet kwiatów dla Anny." } }
+  ],
+  "grammar": {
+    "title": "Go, ją, je, ich: lo, la, li, le",
+    "points": [
+      { "text": "Te małe słowa zastępują rzeczownik, o którym już była mowa. Odpowiadają na pytanie „kogo? co?”.", "table": [["lo", "go, je (m., jedna rzecz lub osoba)"], ["la", "ją, je (f., jedna)"], ["li", "ich, je (m., kilka)"], ["le", "je (f., kilka)"]], "examples": [{ "it": "Conosci Marco? Sì, lo conosco.", "pl": "Znasz Marka? Tak, znam go." }] },
+      { "text": "Liczy się rodzaj włoskiego słowa, nie polskiego. Zegarek to *l'orologio*, więc *lo*. Torebka to *la borsa*, więc *la*. Naszyjnik jest po polsku męski, ale *la collana* to też *la*.", "examples": [{ "it": "Che bella collana! La compro.", "pl": "Jaki ładny naszyjnik! Kupuję go." }] },
+      { "text": "Zaimek stoi przed odmienionym czasownikiem, a *non* przed zaimkiem. Przed samogłoską i niemym *h* *lo* i *la* skracają się do *l'*, ale *li* i *le* nigdy.", "examples": [{ "it": "Non la trovo.", "pl": "Nie mogę jej znaleźć." }, { "it": "L'aspetto qui.", "pl": "Czekam tu na niego. / Czekam tu na nią." }] },
+      { "text": "Z bezokolicznikiem masz dwie możliwości: zaimek przed całością albo doklejony na końcu. Bezokolicznik traci wtedy ostatnie *-e*.", "table": [["Lo voglio comprare.", "Chcę go kupić."], ["Voglio comprarlo.", "Chcę go kupić."]] },
+      { "text": "W *passato prossimo* po *lo, la, li, le* imiesłów zmienia końcówkę, tak jak przymiotnik.", "table": [["il libro: l'ho comprato", "kupiłem ją (książkę)"], ["la borsa: l'ho comprata", "kupiłem ją (torebkę)"], ["i fiori: li ho comprati", "kupiłem je (kwiaty)"], ["le scarpe: le ho comprate", "kupiłem je (buty)"]] }
+    ]
+  },
+  "exercises": [
+    { "id": "regali.e01", "type": "choice", "q": "Który zaimek pasuje?", "it": "Che bella collana! ___ compro.", "pl": "Jaki ładny naszyjnik! Kupuję go.", "options": ["La", "Lo", "Le"], "answer": 0, "why": "*La collana* jest po włosku żeńska, więc polskie „go” to tutaj *la*." },
+    { "id": "regali.e02", "type": "choice", "q": "Który zaimek pasuje?", "it": "Dove sono i biglietti? Non ___ trovo.", "pl": "Gdzie są bilety? Nie mogę ich znaleźć.", "options": ["li", "le", "lo"], "answer": 0, "why": "*I biglietti* to rodzaj męski w liczbie mnogiej, a tam zaimek brzmi *li*." },
+    { "id": "regali.e03", "type": "gap", "it": "Conosci Marco? Sì, ___ conosco bene.", "pl": "Znasz Marka? Tak, dobrze go znam.", "answers": ["lo"], "why": "Jedną osobę płci męskiej zastępuje *lo*, a zaimek stoi przed czasownikiem." },
+    { "id": "regali.e04", "type": "gap", "it": "Queste scarpe sono belle. ___ prendo.", "pl": "Te buty są ładne. Biorę je.", "answers": ["Le"], "why": "*Le scarpe* to rodzaj żeński w liczbie mnogiej, więc „je” to *le*." },
+    { "id": "regali.e05", "type": "listen", "it": "Il profumo? Lo regalo a mia moglie.", "options": ["Perfumy? Daję je w prezencie żonie.", "Perfumy? Dostałem je od żony.", "Perfumy? Moja żona ich nie lubi."], "answer": 0, "why": "*Lo* zastępuje *il profumo*, a *regalo a mia moglie* to „daję w prezencie mojej żonie”." },
+    { "id": "regali.e06", "type": "choice", "q": "Która wersja jest poprawna?", "pl": "Chcę go kupić.", "options": ["Voglio comprarlo.", "Voglio lo comprare.", "Lo voglio comprarlo."], "answer": 0, "why": "Zaimek dokleja się do bezokolicznika albo stoi przed *voglio*, ale tylko raz i nigdy pośrodku." },
+    { "id": "regali.e07", "type": "gap", "it": "La borsa? L'ho ___ ieri.", "pl": "Torebka? Kupiłem ją wczoraj.", "hint": "comprare", "answers": ["comprata"], "why": "*L'* zastępuje tu *la borsa*, więc imiesłów dostaje żeńską końcówkę *-a*." },
+    { "id": "regali.e08", "type": "order", "pl": "Dlaczego nie otworzysz go teraz?", "words": ["Perché", "non", "lo", "apri", "adesso"], "answers": ["Perché non lo apri adesso?", "Perché adesso non lo apri?", "Adesso perché non lo apri?"], "why": "Kolejność jest stała: *non*, potem zaimek, potem czasownik." },
+    { "id": "regali.e09", "type": "gap", "it": "Che bel regalo! Posso ___ adesso?", "pl": "Jaki ładny prezent! Mogę go teraz otworzyć?", "hint": "aprire + lo", "answers": ["aprirlo"], "why": "Bezokolicznik traci końcowe *-e*, a zaimek pisze się z nim razem." },
+    { "id": "regali.e10", "type": "rewrite", "q": "Zastąp dopełnienie zaimkiem.", "it": "Ho comprato i fiori.", "pl": "Kupiłem je.", "answers": ["Li ho comprati."], "why": "*I fiori* to *li*, a imiesłów po tym zaimku dostaje końcówkę *-i*." },
+    { "id": "regali.e11", "type": "translate", "pl": "Nie znam jej.", "answers": ["Non la conosco.", "Io non la conosco.", "Non conosco lei."], "why": "Zaimek *la* stoi między *non* a czasownikiem." },
+    { "id": "regali.e12", "type": "translate", "pl": "Ta torebka jest za mała. Chcę ją wymienić.", "answers": ["Questa borsa è troppo piccola. Voglio cambiarla.", "Questa borsa è troppo piccola. La voglio cambiare.", "Questa borsetta è troppo piccola. Voglio cambiarla.", "Questa borsetta è troppo piccola. La voglio cambiare."], "needs": ["regali.borsa", "regali.cambiare"], "why": "*La borsa* to *la*: doklejasz ten zaimek do bezokolicznika albo stawiasz przed *voglio*." }
+  ],
+  "phrases": [
+    { "id": "regali.f01", "it": ["Cerco un regalo per un'amica."], "pl": "Szukam prezentu dla przyjaciółki.", "pron": "CZER-ko un re-GA-lo per u-na-MI-ka" },
+    { "id": "regali.f02", "it": ["Che bello! Lo prendo.", "Bello! Lo prendo."], "pl": "Jaki ładny! Biorę go.", "pron": "ke BEL-lo, lo PREN-do" },
+    { "id": "regali.f03", "it": ["Posso cambiarlo con lo scontrino?", "Lo posso cambiare con lo scontrino?"], "pl": "Czy mogę go wymienić z paragonem?", "pron": "POS-so kam-BJAR-lo kon lo skon-TRI-no" },
+    { "id": "regali.f04", "it": ["È un regalo. Può incartarlo, per favore?", "È un regalo. Lo può incartare, per favore?"], "pl": "To prezent. Może go pani zapakować?", "pron": "e un re-GA-lo. puo in-kar-TAR-lo, per fa-WO-re" },
+    { "id": "regali.f05", "it": ["Le chiavi? Non le trovo."], "pl": "Klucze? Nie mogę ich znaleźć.", "pron": "le KJA-wi? non le TRO-wo" },
+    { "id": "regali.f06", "it": ["Non lo so."], "pl": "Nie wiem.", "pron": "non lo so" }
+  ],
+  "dialogue": {
+    "id": "regali.d01", "title": "Prezent dla mamy", "scene": "Jesteś w małym sklepie z biżuterią i dodatkami.",
+    "lines": [
+      { "who": "Commessa", "it": "Buongiorno! Cerca qualcosa?", "pl": "Dzień dobry! Szuka pan czegoś?" },
+      { "who": "Ty", "ty": true, "it": "Sì, un regalo per mia madre. Quella collana blu è molto bella.", "pl": "Tak, prezentu dla mamy. Ten niebieski naszyjnik jest bardzo ładny." },
+      { "who": "Commessa", "it": "Ecco, può guardarla con calma. La facciamo noi, a mano.", "pl": "Proszę, może go pan spokojnie obejrzeć. Robimy go sami, ręcznie." },
+      { "who": "Ty", "ty": true, "it": "Quanto costa?", "pl": "Ile kosztuje?" },
+      { "who": "Commessa", "it": "Quarantacinque euro, con la scatola.", "pl": "Czterdzieści pięć euro, z pudełkiem." },
+      { "who": "Ty", "ty": true, "it": "Va bene, la prendo. Mia madre può cambiarla?", "pl": "Dobrze, biorę go. Czy mama może go wymienić?" },
+      { "who": "Commessa", "it": "Certo, ma deve avere lo scontrino. Lo metto nella scatola?", "pl": "Oczywiście, ale musi mieć paragon. Włożyć go do pudełka?" },
+      { "who": "Ty", "ty": true, "it": "No, grazie, lo tengo io. È una sorpresa!", "pl": "Nie, dziękuję, ja go zatrzymam. To niespodzianka!" }
+    ]
+  },
+  "reading": {
+    "id": "regali.r01", "title": "Il vaso blu",
+    "parts": [
+      { "it": "Per il mio compleanno la zia Rosa ha portato un pacco enorme. L'ho aperto subito: era un vaso blu con tre pesci gialli.", "pl": "Na moje urodziny ciocia Rosa przyniosła ogromną paczkę. Od razu ją otworzyłem: był to niebieski wazon z trzema żółtymi rybami." },
+      { "it": "Era brutto, molto brutto. L'ho messo nell'armadio e l'ho dimenticato.", "pl": "Był brzydki, bardzo brzydki. Włożyłem go do szafy i o nim zapomniałem." },
+      { "it": "Un anno dopo cercavo un regalo per Carla. Ho visto il vaso e l'ho regalato a lei. Carla l'ha guardato e ha detto: «Che… sorpresa!»", "pl": "Rok później szukałem prezentu dla Carli. Zobaczyłem wazon i podarowałem go jej. Carla popatrzyła na niego i powiedziała: „Co za… niespodzianka!”." },
+      { "it": "A Natale ha telefonato la zia Rosa. Era molto felice.", "pl": "W Boże Narodzenie zadzwoniła ciocia Rosa. Była bardzo szczęśliwa." },
+      { "it": "«Ho ricevuto un regalo bellissimo da una vicina di casa: un vaso blu con tre pesci gialli! Lo conosci? È uguale al tuo!»", "pl": "„Dostałam od sąsiadki przepiękny prezent: niebieski wazon z trzema żółtymi rybami! Znasz go? Jest taki sam jak twój!”" }
+    ],
+    "questions": [
+      { "id": "regali.q01", "q": "Co autor zrobił z wazonem zaraz po urodzinach?", "options": ["Schował go do szafy.", "Postawił go na stole.", "Oddał go cioci."], "answer": 0, "why": "W tekście: *l'ho messo nell'armadio*, „włożyłem go do szafy”." },
+      { "id": "regali.q02", "q": "Komu autor podarował wazon?", "options": ["Carli.", "Sąsiadce cioci.", "Swojej mamie."], "answer": 0, "why": "*L'ho regalato a lei* odnosi się do Carli, dla której szukał prezentu." },
+      { "id": "regali.q03", "q": "Dlaczego wazon cioci jest taki sam jak wazon autora?", "options": ["Bo to ten sam wazon, który przeszedł przez wiele rąk.", "Bo ciocia kupiła od razu dwa.", "Bo sąsiadka była w tym samym sklepie."], "answer": 0, "why": "Autor oddał wazon Carli, więc najpewniej wędrował dalej jako prezent, aż wrócił do cioci." }
+    ]
+  }
+}

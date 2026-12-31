@@ -4,7 +4,7 @@ import { lessons } from '../content'
 import type { Verdict } from './check'
 import { migrate, VERSION } from './backup'
 import { dayKey } from './dates'
-import { addSeconds, advance, applyOutcome } from './progress'
+import { addSeconds, addSounds, advance, applyOutcome } from './progress'
 import { newSession } from './session'
 import { emptyState, type AppState, type Step } from './state'
 
@@ -62,10 +62,10 @@ export const getState = () => snap.state
 
 export const actions = {
   /** Wraca do dzisiejszej, niedokończonej sesji albo układa nową. */
-  startSession(voice: boolean) {
+  startSession() {
     update((s) => {
       const open = s.session && s.session.day === dayKey(Date.now()) && s.session.index < s.session.steps.length
-      return open ? s : { ...s, session: newSession(s, lessons, Date.now(), voice) }
+      return open ? s : { ...s, session: newSession(s, lessons, Date.now()) }
     })
   },
   completeStep(verdict: Verdict) { update((s) => advance(s, verdict, Date.now())) },
@@ -74,6 +74,7 @@ export const actions = {
   /** Ćwiczenie poza sesją. */
   practice(step: Step, verdict: Verdict) { update((s) => applyOutcome(s, step, verdict, Date.now())) },
   closeSession() { update((s) => (s.session ? { ...s, session: null } : s)) },
+  addSounds(sounds: { s: string; bad: boolean }[]) { update((s) => addSounds(s, sounds)) },
   addSeconds(sec: number) { update((s) => addSeconds(s, sec, Date.now())) },
   markBackup() { update((s) => ({ ...s, lastBackup: Date.now() })) },
   replaceAll(state: AppState) { update((s) => ({ ...state, rev: s.rev })) },

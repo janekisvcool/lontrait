@@ -1,0 +1,86 @@
+{
+  "id": "dubbi", "order": 43, "level": "B2",
+  "title": "Domysły", "titleIt": "Dubbi e supposizioni",
+  "goal": "Powiesz, co się pewnie dzieje i co się pewnie stało, choć nie masz pewności.",
+  "words": [
+    { "id": "dubbi.chissa", "it": ["chissà"], "pl": "kto wie, ciekawe (czy)", "pron": "kis-SA", "ex": { "it": "Chissà dove sarà adesso.", "pl": "Ciekawe, gdzie teraz jest." } },
+    { "id": "dubbi.puodarsi", "it": ["può darsi", "può essere", "forse", "magari"], "pl": "być może", "pron": "puo DAR-si", "ex": { "it": "Può darsi che abbia perso il treno.", "pl": "Być może uciekł mu pociąg." }, "note": "*Può darsi che* wymaga congiuntivo, a *forse* nie." },
+    { "id": "dubbi.pare", "it": ["a quanto pare", "a quanto sembra"], "pl": "najwyraźniej, jak się zdaje", "pron": "a KUAN-to PA-re", "ex": { "it": "A quanto pare, nessuno ha visto niente.", "pl": "Najwyraźniej nikt nic nie widział." } },
+    { "id": "dubbi.supporre", "it": ["supporre", "presumere"], "pl": "przypuszczać", "pron": "sup-POR-re", "ex": { "it": "Suppongo che siano già partiti.", "pl": "Przypuszczam, że już wyjechali." }, "note": "Odmienia się jak *porre*: *suppongo, supponi, suppone*." },
+    { "id": "dubbi.sospettare", "it": ["sospettare"], "pl": "podejrzewać", "pron": "sos-pet-TA-re", "ex": { "it": "Sospetto che abbia mentito.", "pl": "Podejrzewam, że skłamał." } },
+    { "id": "dubbi.sospetto", "it": ["il sospetto"], "g": "m", "pl": "podejrzenie", "pron": "il sos-PET-to", "ex": { "it": "Avevo il sospetto che mi avesse visto.", "pl": "Podejrzewałem, że mnie zobaczył." } },
+    { "id": "dubbi.indizio", "it": ["l'indizio"], "g": "m", "pl": "poszlaka, trop", "pron": "lin-DI-cjo", "ex": { "it": "È un indizio, ma non è una prova.", "pl": "To poszlaka, ale nie dowód." } },
+    { "id": "dubbi.spiegazione", "it": ["la spiegazione"], "g": "f", "pl": "wyjaśnienie", "pron": "la spje-ga-CJO-ne", "ex": { "it": "Ci sarà una spiegazione semplice.", "pl": "Na pewno jest jakieś proste wyjaśnienie." } },
+    { "id": "dubbi.scomparire", "it": ["scomparire", "sparire"], "pl": "zniknąć", "pron": "skom-pa-RI-re", "ex": { "it": "Le chiavi sono scomparse di nuovo.", "pl": "Klucze znowu zniknęły." } },
+    { "id": "dubbi.ingannare", "it": ["ingannare"], "pl": "zmylić, zwieść (kogoś)", "pron": "in-gan-NA-re", "ex": { "it": "Penso che le apparenze ci abbiano ingannato.", "pl": "Myślę, że zmyliły nas pozory." } },
+    { "id": "dubbi.ambiguo", "it": ["ambiguo"], "pl": "dwuznaczny, niejasny", "pron": "am-BI-guo", "ex": { "it": "Il suo messaggio era un po' ambiguo.", "pl": "Jego wiadomość była trochę dwuznaczna." } },
+    { "id": "dubbi.escludere", "it": ["escludere"], "pl": "wykluczyć", "pron": "es-KLU-de-re", "ex": { "it": "Non escludo che sia stato lui.", "pl": "Nie wykluczam, że to był on." } },
+    { "id": "dubbi.indovinare", "it": ["tirare a indovinare"], "pl": "zgadywać, strzelać na chybił trafił", "pron": "ti-RA-re a in-do-wi-NA-re", "ex": { "it": "Non lo so, tiro a indovinare.", "pl": "Nie wiem, zgaduję." }, "note": "Samo *indovinare* to „odgadnąć”, czyli trafić." },
+    { "id": "dubbi.mettere", "it": ["mettere in dubbio"], "pl": "podać w wątpliwość", "pron": "MET-te-re in DUB-bjo", "ex": { "it": "Nessuno mette in dubbio la tua onestà.", "pl": "Nikt nie podaje w wątpliwość twojej uczciwości." } },
+    { "id": "dubbi.scontato", "it": ["dare per scontato"], "pl": "uważać za oczywiste, z góry zakładać", "pron": "DA-re per skon-TA-to", "ex": { "it": "Davo per scontato che tu lo sapessi.", "pl": "Z góry zakładałem, że o tym wiesz." } },
+    { "id": "dubbi.probabilmente", "it": ["probabilmente"], "pl": "prawdopodobnie", "pron": "pro-ba-bil-MEN-te", "ex": { "it": "Probabilmente si è addormentato.", "pl": "Prawdopodobnie zasnął." }, "note": "Po *probabilmente* stoi zwykły tryb oznajmujący." }
+  ],
+  "grammar": {
+    "title": "Pewnie już wyszedł: domysły o przeszłości",
+    "points": [
+      { "text": "*Penso che esca* mówi o teraz lub o przyszłości. Gdy chodzi o coś, co już się stało, potrzebujesz *congiuntivo passato*: *abbia* albo *sia* i imiesłów.", "table": [["che io / tu / lui abbia capito", "że zrozumiałem / zrozumiałeś / zrozumiał"], ["che noi abbiamo capito", "że zrozumieliśmy"], ["che voi abbiate capito", "że zrozumieliście"], ["che loro abbiano capito", "że zrozumieli"], ["che lui sia uscito", "że wyszedł"], ["che loro siano usciti", "że wyszli"]] },
+      { "text": "Gdy pierwszy czasownik jest w przeszłości (*pensavo, credevo, sembrava*), a drugi mówi o czymś jeszcze wcześniejszym, używasz *congiuntivo trapassato*: *avessi* albo *fossi* i imiesłów.", "examples": [{ "it": "Penso che sia uscito.", "pl": "Myślę, że wyszedł." }, { "it": "Pensavo che fosse uscito.", "pl": "Myślałem, że wyszedł." }, { "it": "Credevo che aveste già mangiato.", "pl": "Myślałem, że już zjedliście." }] },
+      { "text": "Polskie „pewnie” Włoch najchętniej wyraża samym czasem przyszłym. *Sarà a casa* może znaczyć „będzie w domu”, ale bardzo często znaczy „pewnie jest w domu”. Rozstrzyga kontekst.", "examples": [{ "it": "Che ore saranno? — Saranno le tre.", "pl": "Która może być godzina? — Pewnie trzecia." }, { "it": "Avrà trent'anni.", "pl": "Ma pewnie ze trzydzieści lat." }] },
+      { "text": "Domysł o przeszłości wyraża *futuro anteriore*, czyli *avrò* lub *sarò* i imiesłów.", "table": [["avrà perso il treno", "pewnie uciekł mu pociąg"], ["sarà già partito", "pewnie już wyjechał"], ["avranno dimenticato", "pewnie zapomnieli"]] },
+      { "text": "To samo *futuro anteriore* ma też drugie zadanie: pokazuje, co skończy się w przyszłości jako pierwsze. Stoi wtedy po *quando*, *appena* i *dopo che*.", "examples": [{ "it": "Quando avrò finito, ti chiamerò.", "pl": "Kiedy skończę, zadzwonię do ciebie." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "dubbi.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Penso che Luca ___ già uscito.", "pl": "Myślę, że Luca już wyszedł.", "options": ["abbia", "siano", "sia"], "answer": 2, "why": "*Uscire* łączy się z *essere*, a po *penso che* stoi congiuntivo: *sia uscito*." },
+    { "id": "dubbi.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Dov'è Anna? — ___ ancora al lavoro.", "pl": "Gdzie jest Anna? — Pewnie jeszcze w pracy.", "options": ["Sarà", "Fosse", "Sia"], "answer": 0, "why": "Samodzielny domysł o teraźniejszości wyraża się czasem przyszłym, bez słowa „pewnie”." },
+    { "id": "dubbi.e03", "type": "choice", "q": "Która forma pasuje?", "it": "Credevo che voi ___ già mangiato.", "pl": "Myślałem, że już zjedliście.", "options": ["foste", "aveste", "avreste"], "answer": 1, "why": "Jedzenie było przed *credevo*, więc trapassato, a *mangiare* łączy się z *avere*: *aveste mangiato*." },
+    { "id": "dubbi.e04", "type": "gap", "it": "Non risponde: ___ il telefono scarico.", "pl": "Nie odbiera: pewnie ma rozładowany telefon.", "hint": "avere", "answers": ["avrà"], "why": "„Pewnie ma” to samo futuro: *avrà*." },
+    { "id": "dubbi.e05", "type": "listen", "it": "Non sono ancora arrivati: avranno perso il treno.", "options": ["Jeszcze nie przyjechali: pewnie uciekł im pociąg.", "Jeszcze nie przyjechali i spóźnią się na pociąg.", "Nie przyjechali, bo na pewno odwołano pociąg."], "answer": 0, "why": "*Avranno perso* to domysł o przeszłości: „pewnie im uciekł”, a nie zapowiedź przyszłości." },
+    { "id": "dubbi.e06", "type": "gap", "it": "Può darsi che lei ___ dimenticato l'appuntamento.", "pl": "Być może ona zapomniała o spotkaniu.", "hint": "avere", "answers": ["abbia"], "why": "Po *può darsi che* stoi congiuntivo, a zapomnienie już nastąpiło: *abbia dimenticato*." },
+    { "id": "dubbi.e07", "type": "gap", "it": "Quando ___ finito, ti chiamerò.", "pl": "Kiedy skończę, zadzwonię do ciebie.", "hint": "avere, futuro", "answers": ["avrò"], "why": "Najpierw skończę, potem zadzwonię. Wcześniejszą z dwóch przyszłych czynności wyraża futuro anteriore." },
+    { "id": "dubbi.e08", "type": "gap", "it": "Sembrava che qualcuno ___ la porta poco prima.", "pl": "Wyglądało na to, że ktoś chwilę wcześniej otworzył drzwi.", "hint": "aprire", "answers": ["avesse aperto"], "why": "Drzwi otwarto przed *sembrava*, więc trapassato: *avesse* i imiesłów *aperto*." },
+    { "id": "dubbi.e09", "type": "order", "pl": "Nie wykluczam, że schował klucze.", "words": ["Non", "escludo", "che", "abbia", "nascosto", "le", "chiavi"], "answers": ["Non escludo che abbia nascosto le chiavi"], "why": "*Escludere che* wyraża ocenę, a nie fakt, dlatego wymaga congiuntivo." },
+    { "id": "dubbi.e10", "type": "rewrite", "q": "Wyraź ten domysł samym czasem futuro anteriore, bez *forse*.", "it": "Forse ha dimenticato il telefono a casa.", "pl": "Pewnie zapomniał telefonu z domu.", "answers": ["Avrà dimenticato il telefono a casa.", "Lui avrà dimenticato il telefono a casa.", "Lei avrà dimenticato il telefono a casa.", "Avrà dimenticato a casa il telefono."], "why": "Wystarczy zmienić *ha* w *avrà*. Sam czas przyszły mówi już „pewnie”." },
+    { "id": "dubbi.e11", "type": "rewrite", "q": "Zacznij zdanie od *Pensavo che*.", "it": "Marta è partita ieri.", "pl": "Myślałem, że Marta wyjechała wczoraj.", "answers": ["Pensavo che Marta fosse partita ieri."], "why": "Po *pensavo che* zdarzenie wcześniejsze stoi w congiuntivo trapassato: *è partita* zmienia się w *fosse partita*." },
+    { "id": "dubbi.e12", "type": "translate", "pl": "Przypuszczam, że już wyjechali.", "answers": ["Suppongo che siano già partiti.", "Presumo che siano già partiti.", "Suppongo che loro siano già partiti.", "Suppongo siano già partiti.", "Suppongo che siano già andati via.", "Io suppongo che siano già partiti.", "Presumo siano già partiti.", "Suppongo che se ne siano già andati."], "needs": ["dubbi.supporre"], "why": "*Suppongo* jest teraz, a wyjazd już się odbył, więc congiuntivo passato z *essere*." }
+  ],
+  "phrases": [
+    { "id": "dubbi.f01", "it": ["Sarà già a casa."], "pl": "Pewnie jest już w domu.", "pron": "sa-RA dża a KA-za" },
+    { "id": "dubbi.f02", "it": ["Avrà avuto un imprevisto."], "pl": "Pewnie coś mu wypadło.", "pron": "aw-RA a-WU-to un im-pre-WIS-to" },
+    { "id": "dubbi.f03", "it": ["Può darsi che tu abbia ragione."], "pl": "Być może masz rację.", "pron": "puo DAR-si ke tu AB-bja ra-DŻO-ne" },
+    { "id": "dubbi.f04", "it": ["Pensavo che fossi già partito."], "pl": "Myślałem, że już wyjechałeś.", "pron": "pen-SA-wo ke FOS-si dża par-TI-to" },
+    { "id": "dubbi.f05", "it": ["Ci sarà una spiegazione."], "pl": "Na pewno da się to jakoś wyjaśnić.", "pron": "czi sa-RA U-na spje-ga-CJO-ne" },
+    { "id": "dubbi.f06", "it": ["Chissà cosa gli sarà successo."], "pl": "Ciekawe, co mu się stało.", "pron": "kis-SA KO-za lji sa-RA sut-CZES-so" }
+  ],
+  "reading": {
+    "id": "dubbi.r01", "title": "Il mistero della sedia blu",
+    "parts": [
+      { "it": "Da qualche settimana, nella piazza del nostro paese, succede una cosa strana. Ogni mattina una vecchia sedia blu compare in un posto diverso: sotto l'orologio, accanto alla fontana, una volta perfino davanti alla chiesa.", "pl": "Od kilku tygodni na placu naszego miasteczka dzieje się coś dziwnego. Każdego ranka stare niebieskie krzesło pojawia się w innym miejscu: pod zegarem, obok fontanny, raz nawet przed kościołem." },
+      { "it": "Il fornaio, che si alza alle tre, sospettava che fossero stati gli studenti. «Avranno voluto fare uno scherzo», diceva. Ma gli studenti, a quanto pare, a quell'ora dormono.", "pl": "Piekarz, który wstaje o trzeciej, podejrzewał, że to studenci. „Pewnie chcieli zrobić kawał”, mówił. Ale studenci o tej porze najwyraźniej śpią." },
+      { "it": "La signora Ines, invece, esclude che si tratti di uno scherzo. Si è accorta di un indizio: la sedia è sempre rivolta verso est. «Può darsi che qualcuno venga a guardare l'alba», ha detto.", "pl": "Pani Ines natomiast wyklucza, by chodziło o żart. Zauważyła pewien trop: krzesło jest zawsze zwrócone na wschód. „Być może ktoś przychodzi oglądać wschód słońca”, powiedziała." },
+      { "it": "Per giorni tutti hanno tirato a indovinare. Sarà un artista? Sarà un turista che soffre d'insonnia? Qualcuno pensava addirittura che il Comune l'avesse messa lì per attirare i giornalisti.", "pl": "Przez wiele dni wszyscy zgadywali. Może to artysta? Może turysta cierpiący na bezsenność? Ktoś myślał nawet, że postawił je tam urząd miasta, żeby przyciągnąć dziennikarzy." },
+      { "it": "Una notte il fornaio ha deciso di controllare. Alle cinque è uscito in silenzio e ha visto il signor Aldo, vedovo da un anno. Aldo ha sistemato la sedia con cura, poi si è seduto per terra, lì accanto.", "pl": "Pewnej nocy piekarz postanowił to sprawdzić. O piątej wyszedł po cichu i zobaczył pana Alda, od roku wdowca. Aldo starannie ustawił krzesło, a potem usiadł na ziemi, tuż obok." },
+      { "it": "Il fornaio non ha raccontato niente a nessuno. A chi gli chiede una spiegazione risponde soltanto: «Chissà». Però, da quella mattina, sulla sedia blu c'è sempre un sacchetto con due cornetti ancora caldi.", "pl": "Piekarz nikomu nic nie powiedział. Tym, którzy proszą go o wyjaśnienie, odpowiada tylko: „Kto wie”. Ale od tamtego ranka na niebieskim krześle zawsze leży torebka z dwoma jeszcze ciepłymi rogalikami." }
+    ],
+    "questions": [
+      { "id": "dubbi.q01", "q": "Quale indizio ha notato la signora Ines?", "options": ["La sedia è rivolta verso il sole che sorge.", "La sedia è sempre nello stesso posto.", "Gli studenti escono alle tre di notte."], "answer": 0, "why": "*Rivolta verso est* znaczy „zwrócona na wschód”, a więc tam, gdzie wschodzi słońce." },
+      { "id": "dubbi.q02", "q": "Per chi è, probabilmente, la sedia blu?", "options": ["Per i turisti stanchi", "Per il fornaio", "Per la moglie del signor Aldo, che non c'è più"], "answer": 2, "why": "Aldo jest wdowcem (*vedovo*) i siada na ziemi obok pustego krzesła, jakby zajmował miejsce dla żony." },
+      { "id": "dubbi.q03", "q": "Perché il fornaio dice soltanto «Chissà»?", "options": ["Perché non ha scoperto niente.", "Perché vuole proteggere il segreto di Aldo.", "Perché la gente non gli crede più."], "answer": 1, "why": "Zna prawdę, ale milczy z szacunku, a dwa rogaliki pokazują, że wszystko zrozumiał." }
+    ]
+  },
+  "dialogue": {
+    "id": "dubbi.d01", "title": "Gdzie jest Matteo?", "scene": "Ty i Elisa czekacie w restauracji na Mattea. Spóźnia się już czterdzieści minut.",
+    "lines": [
+      { "who": "Elisa", "it": "Ma dove sarà finito Matteo? Sono già le nove meno venti.", "pl": "Gdzie się podział Matteo? Jest już za dwadzieścia dziewiąta." },
+      { "who": "Ty", "ty": true, "it": "Avrà trovato traffico. O avrà perso l'autobus.", "pl": "Pewnie trafił na korek. Albo uciekł mu autobus." },
+      { "who": "Elisa", "it": "Strano, però. Di solito avvisa.", "pl": "Dziwne jednak. Zwykle uprzedza." },
+      { "who": "Ty", "ty": true, "it": "Può darsi che abbia il telefono scarico.", "pl": "Być może ma rozładowany telefon." },
+      { "who": "Elisa", "it": "Non è che si è dimenticato di noi?", "pl": "A może po prostu o nas zapomniał?" },
+      { "who": "Ty", "ty": true, "it": "Lo escludo: gli ho scritto stamattina.", "pl": "Wykluczam to: napisałem do niego dziś rano." },
+      { "who": "Elisa", "it": "E cosa gli hai scritto, esattamente?", "pl": "A co dokładnie mu napisałeś?" },
+      { "who": "Ty", "ty": true, "it": "«Ci vediamo alle otto da Gino». Davo per scontato che avesse capito.", "pl": "„Widzimy się o ósmej u Gina”. Z góry założyłem, że zrozumiał." },
+      { "who": "Elisa", "it": "Aspetta! Gino ha due ristoranti, uno in centro e uno alla stazione!", "pl": "Czekaj! Gino ma dwie restauracje, jedną w centrum, a drugą przy dworcu!" },
+      { "who": "Ty", "ty": true, "it": "Oddio, allora sarà là da quaranta minuti. Lo chiamo subito!", "pl": "O Boże, to pewnie siedzi tam od czterdziestu minut. Zaraz do niego dzwonię!" }
+    ]
+  }
+}

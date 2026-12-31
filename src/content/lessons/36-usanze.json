@@ -1,0 +1,86 @@
+{
+  "id": "usanze", "order": 36, "level": "B1",
+  "title": "Zwyczaje", "titleIt": "Come si fa?",
+  "goal": "Opowiesz, co się u was robi, a czego się nie robi, i zapytasz o włoskie zwyczaje.",
+  "words": [
+    { "id": "usanze.usanza", "it": ["l'usanza", "la consuetudine", "il costume"], "g": "f", "pl": "zwyczaj (przyjęty w jakimś miejscu)", "pron": "lu-ZAN-ca", "ex": { "it": "È un'usanza molto antica.", "pl": "To bardzo stary zwyczaj." }, "note": "Zwyczaj jednej osoby, czyli przyzwyczajenie, to *l'abitudine*." },
+    { "id": "usanze.festeggiare", "it": ["festeggiare", "celebrare"], "pl": "świętować, obchodzić (np. urodziny)", "pron": "fes-ted-DŻA-re", "ex": { "it": "Come festeggi il compleanno?", "pl": "Jak świętujesz urodziny?" } },
+    { "id": "usanze.ospite", "it": ["l'ospite", "l'invitato"], "g": "m", "pl": "gość", "pron": "LOS-pi-te", "ex": { "it": "L'ospite d'onore arriva alle otto.", "pl": "Gość honorowy przychodzi o ósmej." }, "note": "To samo słowo znaczy czasem „gospodarz”. O kobiecie: *un'ospite*." },
+    { "id": "usanze.apparecchiare", "it": ["apparecchiare", "apparecchiare la tavola", "preparare la tavola"], "pl": "nakrywać do stołu", "pron": "ap-pa-rek-KJA-re", "ex": { "it": "Mi aiuti ad apparecchiare?", "pl": "Pomożesz mi nakryć do stołu?" }, "note": "Sprzątać ze stołu to *sparecchiare*." },
+    { "id": "usanze.assaggiare", "it": ["assaggiare", "provare"], "pl": "spróbować (jedzenia, picia)", "pron": "as-sad-DŻA-re", "ex": { "it": "Vuoi assaggiare il mio risotto?", "pl": "Chcesz spróbować mojego risotto?" }, "note": "O jedzeniu powiesz też *provare*, ale „spróbować coś zrobić” to tylko *provare a*." },
+    { "id": "usanze.brindare", "it": ["brindare", "fare un brindisi"], "pl": "wznosić toast", "pron": "brin-DA-re", "ex": { "it": "Brindiamo alla tua nuova casa!", "pl": "Wznieśmy toast za twój nowy dom!" }, "note": "Po polsku „za”, po włosku *a*: *brindare a qualcuno*." },
+    { "id": "usanze.fortuna", "it": ["portare fortuna"], "pl": "przynosić szczęście", "pron": "por-TA-re for-TU-na", "ex": { "it": "In Italia il numero tredici porta fortuna.", "pl": "We Włoszech trzynastka przynosi szczęście." }, "note": "Pechowa jest siedemnastka. „Przynosić pecha” to *portare sfortuna*." },
+    { "id": "usanze.mancia", "it": ["la mancia"], "g": "f", "pl": "napiwek", "pron": "la MAN-cza", "ex": { "it": "In Italia la mancia non è obbligatoria.", "pl": "We Włoszech napiwek nie jest obowiązkowy." } },
+    { "id": "usanze.fila", "it": ["fare la fila", "fare la coda", "stare in fila", "stare in coda"], "pl": "stać w kolejce", "pron": "FA-re la FI-la", "ex": { "it": "Ho fatto la fila per un'ora.", "pl": "Stałem w kolejce godzinę." } },
+    { "id": "usanze.tu", "it": ["dare del tu"], "pl": "mówić (do kogoś) na ty", "pron": "DA-re del tu", "ex": { "it": "Possiamo darci del tu?", "pl": "Możemy przejść na ty?" }, "note": "Mówić na „pan”, „pani” to *dare del Lei*." },
+    { "id": "usanze.togliersi", "it": ["togliersi", "levarsi"], "pl": "zdejmować (z siebie, np. buty)", "pron": "TO-ljer-si", "ex": { "it": "Devo togliermi le scarpe?", "pl": "Mam zdjąć buty?" }, "note": "Odmiana: *mi tolgo*, *ti togli*. Imiesłów: *tolto*." },
+    { "id": "usanze.scambiarsi", "it": ["scambiarsi"], "pl": "wymieniać się (np. prezentami)", "pron": "skam-BJAR-si", "ex": { "it": "A Natale ci scambiamo i regali.", "pl": "Na Boże Narodzenie wymieniamy się prezentami." }, "note": "Bez przyimka: *scambiarsi i regali*, a nie „prezentami”." },
+    { "id": "usanze.maleducato", "it": ["maleducato"], "pl": "źle wychowany, niegrzeczny", "pron": "ma-le-du-KA-to", "ex": { "it": "Che maleducato, non saluta mai!", "pl": "Co za niewychowany człowiek, nigdy nie mówi dzień dobry!" } },
+    { "id": "usanze.vietato", "it": ["vietato", "proibito"], "pl": "zabroniony, wzbroniony", "pron": "wje-TA-to", "ex": { "it": "È vietato fumare.", "pl": "Palenie wzbronione." } }
+  ],
+  "grammar": {
+    "title": "Robi się, je się: si impersonale",
+    "points": [
+      { "text": "Tu polski bardzo pomaga. „Mówi się”, „je się”, „nie robi się” to po włosku *si dice*, *si mangia*, *non si fa*. Nie mówisz, kto to robi, bo chodzi o ludzi w ogóle.", "examples": [{ "it": "In Italia si cena tardi.", "pl": "We Włoszech je się kolację późno." }, { "it": "Come si dice in italiano?", "pl": "Jak to się mówi po włosku?" }] },
+      { "text": "Różnica jest jedna. Gdy po czasowniku stoi rzecz w liczbie mnogiej, włoski czasownik też przechodzi w liczbę mnogą. Po polsku nic się nie zmienia.", "table": [["Si mangia la pasta.", "Je się makaron."], ["Si mangiano gli spaghetti.", "Je się spaghetti."], ["Si vende una casa.", "Sprzedaje się dom."], ["Si vendono due case.", "Sprzedaje się dwa domy."]] },
+      { "text": "*Si può* i *si deve* łączą się z bezokolicznikiem i też mają liczbę mnogą: *si possono*, *si devono*.", "examples": [{ "it": "Qui non si può parcheggiare.", "pl": "Tu nie można parkować." }, { "it": "Si possono fare foto?", "pl": "Czy można robić zdjęcia?" }] },
+      { "text": "Czasownik zwrotny ma już własne *si*. Żeby nie mówić *si si alza*, Włosi zmieniają pierwsze na *ci*.", "examples": [{ "it": "La domenica ci si alza tardi.", "pl": "W niedzielę wstaje się późno." }] },
+      { "text": "Po *si è* przymiotnik stoi w liczbie mnogiej, bo chodzi o ludzi w ogóle.", "examples": [{ "it": "Quando si è giovani, si dorme bene.", "pl": "Gdy się jest młodym, dobrze się śpi." }] }
+    ]
+  },
+  "exercises": [
+    { "id": "usanze.e01", "type": "choice", "q": "Która forma pasuje?", "it": "In questa trattoria ___ bene.", "pl": "W tej trattorii dobrze się je.", "options": ["si mangia", "si mangiano", "mangia"], "answer": 0, "why": "„Je się” to *si mangia*. Nie ma tu rzeczownika w liczbie mnogiej, więc czasownik jest w pojedynczej." },
+    { "id": "usanze.e02", "type": "choice", "q": "Która forma pasuje?", "it": "In Svizzera ___ quattro lingue.", "pl": "W Szwajcarii mówi się czterema językami.", "options": ["si parlano", "si parla", "ci si parla"], "answer": 0, "why": "*Quattro lingue* to liczba mnoga, więc czasownik też: *si parlano*." },
+    { "id": "usanze.e03", "type": "gap", "it": "Scusi, qui non ___ può fumare.", "pl": "Przepraszam, tu nie można palić.", "answers": ["si"], "why": "„Można” to *si può*: *si* i trzecia osoba czasownika *potere*." },
+    { "id": "usanze.e04", "type": "listen", "it": "In questa zona si vendono molte case.", "options": ["W tej okolicy sprzedaje się dużo domów.", "W tej okolicy buduje się dużo domów.", "W tej okolicy oni sprzedali dużo domów."], "answer": 0, "why": "*Si vendono* to „sprzedaje się”, w liczbie mnogiej, bo domów jest wiele." },
+    { "id": "usanze.e05", "type": "gap", "it": "Come ___ questa parola?", "pl": "Jak się pisze to słowo?", "hint": "si + scrivere", "answers": ["si scrive"], "why": "Jedno słowo, więc *si* i czasownik w liczbie pojedynczej." },
+    { "id": "usanze.e06", "type": "choice", "q": "Która forma pasuje?", "it": "D'estate ___ più tardi.", "pl": "Latem wstaje się później.", "options": ["ci si alza", "si si alza", "si alza"], "answer": 0, "why": "Przy czasowniku zwrotnym spotkałyby się dwa *si*, więc pierwsze zmienia się w *ci*. Samo *si alza* to „on wstaje”." },
+    { "id": "usanze.e07", "type": "gap", "it": "A Capodanno ___ le lenticchie.", "pl": "Na Nowy Rok je się soczewicę.", "hint": "si + mangiare", "answers": ["si mangiano"], "why": "*Le lenticchie* to po włosku liczba mnoga, więc *si mangiano*." },
+    { "id": "usanze.e08", "type": "order", "pl": "Nie do wszystkich mówi się na ty.", "words": ["Non", "si", "dà", "del", "tu", "a", "tutti"], "answers": ["Non si dà del tu a tutti", "A tutti non si dà del tu"], "why": "*Dare del tu* staje się bezosobowe dzięki *si*, a *non* stoi przed *si*." },
+    { "id": "usanze.e09", "type": "gap", "it": "Quando si è ___, si fanno più errori.", "pl": "Gdy się jest zmęczonym, robi się więcej błędów.", "hint": "stanco", "answers": ["stanchi"], "why": "Po *si è* przymiotnik stoi w liczbie mnogiej, a *h* zachowuje twarde „k”." },
+    { "id": "usanze.e10", "type": "rewrite", "q": "Powiedz to samo bezosobowo, z *si*.", "it": "In Italia la gente cena tardi.", "pl": "We Włoszech ludzie jedzą kolację późno. → We Włoszech je się kolację późno.", "answers": ["In Italia si cena tardi.", "Si cena tardi in Italia."], "why": "*La gente* znika, a *si cena* mówi o ludziach w ogóle." },
+    { "id": "usanze.e11", "type": "rewrite", "q": "Powiedz to samo bezosobowo, z *si*.", "it": "Qui tutti fanno gli gnocchi in casa.", "pl": "Tutaj wszyscy robią gnocchi w domu. → Tutaj robi się gnocchi w domu.", "answers": ["Qui si fanno gli gnocchi in casa.", "Qui gli gnocchi si fanno in casa.", "Qui si fanno in casa gli gnocchi.", "Gli gnocchi qui si fanno in casa.", "Gli gnocchi si fanno in casa qui."], "why": "*Gli gnocchi* są w liczbie mnogiej, dlatego *si fanno*, a nie *si fa*." },
+    { "id": "usanze.e12", "type": "translate", "pl": "Jak to się mówi po włosku?", "answers": ["Come si dice in italiano?", "Come si dice questo in italiano?", "In italiano come si dice?", "Questo come si dice in italiano?", "Come si dice in italiano questo?"], "why": "Pytasz, jak mówią ludzie w ogóle, więc *si dice*. Słowo „to” Włosi zwykle pomijają." }
+  ],
+  "phrases": [
+    { "id": "usanze.f01", "it": ["Come si dice in italiano?"], "pl": "Jak to się mówi po włosku?", "pron": "KO-me si DI-cze in i-ta-LJA-no" },
+    { "id": "usanze.f02", "it": ["Si può entrare?"], "pl": "Można wejść?", "pron": "si puo en-TRA-re" },
+    { "id": "usanze.f03", "it": ["Possiamo darci del tu?"], "pl": "Możemy przejść na ty?", "pron": "pos-SJA-mo DAR-czi del tu" },
+    { "id": "usanze.f04", "it": ["Da noi si festeggia la vigilia."], "pl": "U nas świętuje się Wigilię.", "pron": "da noj si fes-TED-dża la wi-DŻI-lja" },
+    { "id": "usanze.f05", "it": ["In Polonia si tolgono le scarpe."], "pl": "W Polsce zdejmuje się buty.", "pron": "in po-LO-nja si TOL-go-no le SKAR-pe" },
+    { "id": "usanze.f06", "it": ["Non si fa così!"], "pl": "Tak się nie robi!", "pron": "non si fa ko-ZI" }
+  ],
+  "reading": {
+    "id": "usanze.r01", "title": "Il piatto in più",
+    "parts": [
+      { "it": "Sono polacco e vivo a Modena da quattro anni. L'anno scorso, alla vigilia di Natale, ho invitato a cena i miei vicini italiani.", "pl": "Jestem Polakiem i od czterech lat mieszkam w Modenie. W zeszłym roku w Wigilię zaprosiłem na kolację włoskich sąsiadów." },
+      { "it": "Ho spiegato subito le regole: non si mangia carne, si aspetta la prima stella e, prima di cominciare, tutti si scambiano gli auguri.", "pl": "Od razu wyjaśniłem zasady: nie je się mięsa, czeka się na pierwszą gwiazdkę, a zanim się zacznie, wszyscy składają sobie życzenia." },
+      { "it": "Il signor Gino ha guardato la tavola. «Siamo in sei, ma i piatti sono sette. Chi manca?»", "pl": "Pan Gino spojrzał na stół. „Jest nas sześcioro, ale talerzy jest siedem. Kogo brakuje?”" },
+      { "it": "«Nessuno», ho risposto. «In Polonia si apparecchia sempre per una persona in più. È il posto dell'ospite inatteso.»", "pl": "„Nikogo” – odpowiedziałem. „W Polsce zawsze nakrywa się dla jednej osoby więcej. To miejsce dla niespodziewanego gościa”." },
+      { "it": "«E arriva?» «Quasi mai. Ma quando si è soli, è bello sapere che da qualche parte c'è un posto.»", "pl": "„I przychodzi?” „Prawie nigdy. Ale gdy się jest samotnym, dobrze wiedzieć, że gdzieś jest wolne miejsce”." },
+      { "it": "Dopo dieci minuti hanno suonato alla porta. Era la ragazza del primo piano, che abitava lì da una settimana. Cercava un cavatappi.", "pl": "Po dziesięciu minutach ktoś zadzwonił do drzwi. To była dziewczyna z pierwszego piętra, która mieszkała tam od tygodnia. Szukała korkociągu." },
+      { "it": "Nessuno ha detto niente. Gino si è alzato, le ha offerto la sedia libera e le ha riempito il piatto.", "pl": "Nikt nic nie powiedział. Gino wstał, wskazał jej wolne krzesło i napełnił jej talerz." },
+      { "it": "Da quella sera, a casa di Gino, si mette sempre un piatto in più. Anche a Ferragosto.", "pl": "Od tamtego wieczoru w domu Gina zawsze stawia się jeden talerz więcej. Nawet w sierpniowe święto Ferragosto." }
+    ],
+    "questions": [
+      { "id": "usanze.q01", "q": "Dlaczego na stole było siedem talerzy?", "options": ["Bo jeden czekał na niespodziewanego gościa.", "Bo jeden sąsiad się spóźniał.", "Bo gospodarz pomylił się w liczeniu."], "answer": 0, "why": "W Polsce *si apparecchia sempre per una persona in più*." },
+      { "id": "usanze.q02", "q": "Po co przyszła dziewczyna z pierwszego piętra?", "options": ["Żeby pożyczyć korkociąg.", "Żeby złożyć życzenia.", "Bo zaprosił ją Gino."], "answer": 0, "why": "*Cercava un cavatappi*, czyli szukała korkociągu. O kolacji nic nie wiedziała." },
+      { "id": "usanze.q03", "q": "Co mówi ostatnie zdanie o panu Ginie?", "options": ["Polski zwyczaj tak go poruszył, że przyjął go u siebie.", "Uważa polskie zwyczaje za dziwne.", "Od tamtej pory co roku jeździ do Polski."], "answer": 0, "why": "Teraz u niego też *si mette sempre un piatto in più*, i to nie tylko na święta." }
+    ]
+  },
+  "dialogue": {
+    "id": "usanze.d01", "title": "Obiad u teściów", "scene": "W niedzielę idziesz pierwszy raz na obiad do włoskiej rodziny. Pytasz Sarę, jak się zachować.",
+    "lines": [
+      { "who": "Ty", "ty": true, "it": "Domenica pranzo dai genitori di Giulia. Che cosa si porta di solito?", "pl": "W niedzielę jem obiad u rodziców Giulii. Co się zwykle przynosi?" },
+      { "who": "Sara", "it": "Si portano le paste, quelle della pasticceria. O una bottiglia di vino.", "pl": "Przynosi się ciastka, takie z cukierni. Albo butelkę wina." },
+      { "who": "Ty", "ty": true, "it": "E le scarpe? In Polonia si tolgono le scarpe all'entrata.", "pl": "A buty? W Polsce zdejmuje się buty przy wejściu." },
+      { "who": "Sara", "it": "No, no! In Italia di solito si tengono. Entri e saluti tutti.", "pl": "Nie, nie! We Włoszech zwykle się w nich zostaje. Wchodzisz i witasz się ze wszystkimi." },
+      { "who": "Ty", "ty": true, "it": "Va bene. E si dà del tu o del Lei?", "pl": "Dobrze. A mówi się na ty czy na pan, pani?" },
+      { "who": "Sara", "it": "Comincia con il Lei. Poi te lo dicono loro: «Diamoci del tu!»", "pl": "Zacznij na pan, pani. Potem to oni ci powiedzą: „Mówmy sobie na ty!”" },
+      { "who": "Ty", "ty": true, "it": "Capito. C'è qualcosa che non si deve fare?", "pl": "Rozumiem. Czy jest coś, czego się nie robi?" },
+      { "who": "Sara", "it": "Sì: non si dice mai di no al bis. E non si chiede il cappuccino dopo pranzo!", "pl": "Tak: nigdy nie odmawia się dokładki. I nie prosi się o cappuccino po obiedzie!" },
+      { "who": "Ty", "ty": true, "it": "E quando si può andare via?", "pl": "A kiedy można wyjść?" },
+      { "who": "Sara", "it": "Dopo il caffè. Ma tranquillo: tra i saluti e la porta passa un'altra ora!", "pl": "Po kawie. Ale spokojnie: między pożegnaniem a drzwiami mija jeszcze godzina!" }
+    ]
+  }
+}

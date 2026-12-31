@@ -1,0 +1,81 @@
+{
+  "id": "ieri", "order": 17, "level": "A2",
+  "title": "Wczoraj", "titleIt": "Ieri",
+  "goal": "Opowiesz, co zrobiłeś wczoraj i w zeszłym tygodniu.",
+  "words": [
+    { "id": "ieri.ieri", "it": ["ieri"], "pl": "wczoraj", "pron": "JE-ri", "ex": { "it": "Ieri ho lavorato molto.", "pl": "Wczoraj dużo pracowałem." }, "note": "Wczoraj wieczorem to *ieri sera*." },
+    { "id": "ieri.stamattina", "it": ["stamattina", "questa mattina", "stamani"], "pl": "dziś rano", "pron": "sta-mat-TI-na", "ex": { "it": "Stamattina ho bevuto due caffè.", "pl": "Dziś rano wypiłem dwie kawy." } },
+    { "id": "ieri.scorso", "it": ["scorso", "passato"], "pl": "zeszły, ubiegły", "pron": "SKOR-so", "ex": { "it": "La settimana scorsa ho incontrato Marta.", "pl": "W zeszłym tygodniu spotkałem Martę." }, "note": "Odmienia się: *il mese scorso*, *la settimana scorsa*." },
+    { "id": "ieri.incontrare", "it": ["incontrare"], "pl": "spotkać, spotykać", "pron": "in-kon-TRA-re", "ex": { "it": "Ho incontrato Luca al bar.", "pl": "Spotkałem Lucę w barze." } },
+    { "id": "ieri.cercare", "it": ["cercare"], "pl": "szukać", "pron": "czer-KA-re", "ex": { "it": "Ho cercato le chiavi in cucina.", "pl": "Szukałem kluczy w kuchni." }, "note": "Bez przyimka: *cerco un bar*." },
+    { "id": "ieri.trovare", "it": ["trovare"], "pl": "znaleźć", "pron": "tro-WA-re", "ex": { "it": "Hai trovato un appartamento?", "pl": "Znalazłeś mieszkanie?" } },
+    { "id": "ieri.dimenticare", "it": ["dimenticare", "scordare"], "pl": "zapomnieć", "pron": "di-men-ti-KA-re", "ex": { "it": "Ho dimenticato il telefono a casa.", "pl": "Zapomniałem telefonu z domu." } },
+    { "id": "ieri.ricevere", "it": ["ricevere"], "pl": "dostać, otrzymać", "pron": "ri-CZE-we-re", "ex": { "it": "Ho ricevuto una bella notizia.", "pl": "Dostałem dobrą wiadomość." } },
+    { "id": "ieri.finire", "it": ["finire", "terminare"], "pl": "skończyć, kończyć", "pron": "fi-NI-re", "ex": { "it": "Abbiamo finito la cena alle dieci.", "pl": "Skończyliśmy kolację o dziesiątej." }, "note": "W teraźniejszości: *finisco*, *finisci*, *finisce*." },
+    { "id": "ieri.pulire", "it": ["pulire"], "pl": "sprzątać, czyścić", "pron": "pu-LI-re", "ex": { "it": "Sabato ho pulito il bagno.", "pl": "W sobotę wysprzątałem łazienkę." }, "note": "Odmienia się jak *finire*: *pulisco*." },
+    { "id": "ieri.pranzo", "it": ["il pranzo"], "g": "m", "pl": "obiad", "pron": "il PRAN-dzo", "ex": { "it": "A pranzo ho mangiato la pasta.", "pl": "Na obiad zjadłem makaron." }, "note": "„Na obiad” to *a pranzo*, a „na kolację” *a cena*." },
+    { "id": "ieri.riunione", "it": ["la riunione"], "g": "f", "pl": "zebranie", "pron": "la ri-u-NJO-ne", "ex": { "it": "Abbiamo avuto una riunione lunga.", "pl": "Mieliśmy długie zebranie." } },
+    { "id": "ieri.messaggio", "it": ["il messaggio"], "g": "m", "pl": "wiadomość (np. SMS)", "pron": "il mes-SAD-dżo", "ex": { "it": "Hai ricevuto il mio messaggio?", "pl": "Dostałeś moją wiadomość?" } },
+    { "id": "ieri.partita", "it": ["la partita"], "g": "f", "pl": "mecz", "pron": "la par-TI-ta", "ex": { "it": "Ieri sera ho guardato la partita.", "pl": "Wczoraj wieczorem oglądałem mecz." } }
+  ],
+  "grammar": {
+    "title": "Czas przeszły z avere",
+    "points": [
+      { "text": "Po polsku mówisz jednym słowem „pracowałem”, a po włosku dwoma: *ho lavorato*, dosłownie „mam przepracowane”. Odmieniasz tylko *avere*.", "table": [["ho mangiato", "zjadłem, zjadłam"], ["hai mangiato", "zjadłeś, zjadłaś"], ["ha mangiato", "zjadł, zjadła"], ["abbiamo mangiato", "zjedliśmy, zjadłyśmy"], ["avete mangiato", "zjedliście, zjadłyście"], ["hanno mangiato", "zjedli, zjadły"]] },
+      { "text": "Drugie słowo to imiesłów. Tworzysz go od bezokolicznika, zmieniając końcówkę.", "table": [["-are → -ato", "lavorare, lavorato"], ["-ere → -uto", "ricevere, ricevuto"], ["-ire → -ito", "finire, finito"]] },
+      { "text": "Z *avere* imiesłów się nie zmienia. Po polsku słychać, kto mówi („zjadł”, „zjadła”), a po włosku nie.", "examples": [{ "it": "Paolo ha dormito bene.", "pl": "Paolo dobrze spał." }, { "it": "Marta ha dormito bene.", "pl": "Marta dobrze spała." }] },
+      { "text": "*Non* stoi przed *avere*, a nie w środku.", "examples": [{ "it": "Non ho trovato il libro.", "pl": "Nie znalazłem książki." }] },
+      { "text": "„Temu” to *fa* i stoi na końcu, tak jak po polsku.", "examples": [{ "it": "due giorni fa", "pl": "dwa dni temu" }, { "it": "un mese fa", "pl": "miesiąc temu" }] }
+    ]
+  },
+  "exercises": [
+    { "id": "ieri.e01", "type": "choice", "q": "Która forma pasuje?", "it": "Ieri ___ mangiato una pizza.", "pl": "Wczoraj zjadłem pizzę.", "options": ["ho", "sono", "ha"], "answer": 0, "why": "*Mangiare* tworzy przeszłość z *avere*, a „ja mam” to *ho*." },
+    { "id": "ieri.e02", "type": "choice", "q": "Która forma pasuje?", "it": "Ho ___ una lettera.", "pl": "Dostałem list.", "options": ["ricevuto", "ricevato", "ricevito"], "answer": 0, "why": "Czasowniki na *-ere* mają imiesłów na *-uto*." },
+    { "id": "ieri.e03", "type": "choice", "q": "Jak powiesz „trzy dni temu”?", "options": ["tre giorni fa", "fa tre giorni", "tre giorni scorsi"], "answer": 0, "why": "*Fa* w znaczeniu „temu” stoi zawsze po określeniu czasu." },
+    { "id": "ieri.e04", "type": "gap", "it": "Ho ___ le chiavi sotto il letto.", "pl": "Znalazłem klucze pod łóżkiem.", "hint": "trovare", "answers": ["trovato"], "why": "Końcówka *-are* zmienia się w *-ato*, niezależnie od tego, co znalazłeś." },
+    { "id": "ieri.e05", "type": "listen", "it": "Ieri sera abbiamo guardato la partita.", "options": ["Wczoraj wieczorem oglądaliśmy mecz.", "Dziś wieczorem oglądamy mecz.", "Wczoraj wieczorem oglądali mecz."], "answer": 0, "why": "*Abbiamo* mówi, że chodzi o „nas”, a *ieri sera* to „wczoraj wieczorem”." },
+    { "id": "ieri.e06", "type": "gap", "it": "Marta ___ il telefono a casa.", "pl": "Marta zapomniała telefonu z domu.", "hint": "dimenticare", "answers": ["ha dimenticato", "si è dimenticata"], "why": "„Ona” ma *ha*, a imiesłów z *avere* nie zmienia się w rodzaju żeńskim." },
+    { "id": "ieri.e07", "type": "gap", "it": "Noi ___ la cucina.", "pl": "Wysprzątaliśmy kuchnię.", "hint": "pulire", "answers": ["abbiamo pulito"], "why": "„My” to *abbiamo*, a *-ire* zmienia się w *-ito*." },
+    { "id": "ieri.e08", "type": "gap", "it": "I colleghi ___ la riunione alle cinque.", "pl": "Koledzy z pracy skończyli zebranie o piątej.", "hint": "finire", "answers": ["hanno finito"], "why": "„Oni” to *hanno*, a imiesłów z *avere* zostaje bez zmian: *finito*." },
+    { "id": "ieri.e09", "type": "order", "pl": "Wczoraj nie spotkałem twojego brata.", "words": ["Ieri", "non", "ho", "incontrato", "tuo", "fratello"], "answers": ["Ieri non ho incontrato tuo fratello", "Non ho incontrato tuo fratello ieri"], "why": "*Non* stoi przed *ho*, a obu części czasu nie rozdzielasz." },
+    { "id": "ieri.e10", "type": "rewrite", "q": "Powiedz to o wczorajszym dniu. Zamień „dziś” na „wczoraj”.", "it": "Oggi lavoro a casa.", "pl": "Wczoraj pracowałem w domu.", "answers": ["Ieri ho lavorato a casa.", "Ho lavorato a casa ieri."], "needs": ["ieri.ieri"], "why": "Zamiast *lavoro* potrzebujesz dwóch słów: *ho* i *lavorato*." },
+    { "id": "ieri.e11", "type": "translate", "pl": "Znalazłeś klucze?", "answers": ["Hai trovato le chiavi?"], "needs": ["ieri.trovare"], "why": "Pytanie wygląda jak zdanie oznajmujące, zmienia się tylko intonacja." },
+    { "id": "ieri.e12", "type": "translate", "pl": "Co jadłeś na obiad?", "answers": ["Che cosa hai mangiato a pranzo?", "Cosa hai mangiato a pranzo?", "Cos'hai mangiato a pranzo?", "Che cos'hai mangiato a pranzo?", "Che hai mangiato a pranzo?", "A pranzo che cosa hai mangiato?", "A pranzo cosa hai mangiato?", "Che cosa hai mangiato per pranzo?", "Cosa hai mangiato per pranzo?", "Cos'hai mangiato per pranzo?", "Che cos'hai mangiato per pranzo?", "A pranzo cos'hai mangiato?"], "needs": ["ieri.pranzo"], "why": "Czas przeszły jest jeden na „jadłeś” i „zjadłeś”: *hai mangiato*." }
+  ],
+  "phrases": [
+    { "id": "ieri.f01", "it": ["Ieri ho lavorato fino alle sei."], "pl": "Wczoraj pracowałem do szóstej.", "pron": "JE-ri o la-wo-RA-to FI-no AL-le sej" },
+    { "id": "ieri.f02", "it": ["Hai ricevuto il mio messaggio?"], "pl": "Dostałeś moją wiadomość?", "pron": "aj ri-cze-WU-to il MI-o mes-SAD-dżo" },
+    { "id": "ieri.f03", "it": ["Non ho dormito bene."], "pl": "Nie spałem dobrze.", "pron": "non o dor-MI-to BE-ne" },
+    { "id": "ieri.f04", "it": ["Ho dimenticato le chiavi a casa."], "pl": "Zapomniałem kluczy z domu.", "pron": "o di-men-ti-KA-to le KJA-wi a KA-za" },
+    { "id": "ieri.f05", "it": ["Abbiamo mangiato benissimo!"], "pl": "Zjedliśmy znakomicie!", "pron": "ab-BJA-mo man-DŻA-to be-NIS-si-mo" },
+    { "id": "ieri.f06", "it": ["Due giorni fa ho incontrato un vecchio amico."], "pl": "Dwa dni temu spotkałem starego przyjaciela.", "pron": "DU-e DŻOR-ni fa o in-kon-TRA-to un WEK-kjo a-MI-ko" }
+  ],
+  "dialogue": {
+    "id": "ieri.d01", "title": "Poniedziałek w biurze", "scene": "Poniedziałek rano. Rozmawiasz z kolegą z pracy przy ekspresie do kawy.",
+    "lines": [
+      { "who": "Paolo", "it": "Ciao! Hai passato un buon fine settimana?", "pl": "Cześć! Jak minął weekend?" },
+      { "who": "Ty", "ty": true, "it": "Sì, grazie. Sabato ho incontrato un vecchio amico.", "pl": "Dobrze, dzięki. W sobotę spotkałem starego przyjaciela." },
+      { "who": "Paolo", "it": "Che bello! E domenica?", "pl": "Fajnie! A w niedzielę?" },
+      { "who": "Ty", "ty": true, "it": "Ho pulito la casa e ho cucinato per tutti.", "pl": "Posprzątałem w domu i gotowałem dla wszystkich." },
+      { "who": "Paolo", "it": "Ieri sera hai guardato la partita?", "pl": "Oglądałeś wczoraj wieczorem mecz?" },
+      { "who": "Ty", "ty": true, "it": "No, ho finito di lavorare alle dieci.", "pl": "Nie, skończyłem pracować o dziesiątej." },
+      { "who": "Paolo", "it": "Di domenica? Ma allora non hai ricevuto il mio messaggio!", "pl": "W niedzielę? To znaczy, że nie dostałeś mojej wiadomości!" },
+      { "who": "Ty", "ty": true, "it": "Oh no, ho dimenticato il telefono in ufficio!", "pl": "O nie, zostawiłem telefon w biurze!" }
+    ]
+  },
+  "reading": {
+    "id": "ieri.r01", "title": "Il messaggio nel libro",
+    "parts": [
+      { "it": "La settimana scorsa ho pulito l'armadio di mia nonna. Sotto i vestiti ho trovato un vecchio libro di cucina.", "pl": "W zeszłym tygodniu sprzątałem szafę mojej babci. Pod ubraniami znalazłem starą książkę kucharską." },
+      { "it": "Ieri sera ho cercato una ricetta per il pranzo di domenica. Tra le pagine ho notato un messaggio di mio nonno.", "pl": "Wczoraj wieczorem szukałem przepisu na niedzielny obiad. Między stronami zauważyłem wiadomość od mojego dziadka." },
+      { "it": "«Cara Anna, domenica ho cucinato io, non la mamma. Tutti hanno mangiato molto e hanno ringraziato lei. Io non ho parlato!»", "pl": "„Droga Anno, w niedzielę to ja gotowałem, a nie mama. Wszyscy dużo zjedli i dziękowali jej. A ja nic nie powiedziałem!”" },
+      { "it": "Anna è mia zia. Stamattina ho telefonato a casa sua e ho raccontato la storia.", "pl": "Anna to moja ciotka. Dziś rano zadzwoniłem do niej do domu i opowiedziałem tę historię." },
+      { "it": "Lei ha ascoltato in silenzio, poi ha domandato: «Solo quella domenica?» Allora ho guardato bene tutto il libro. Ho contato quarantadue messaggi!", "pl": "Słuchała w milczeniu, a potem zapytała: „Tylko w tamtą niedzielę?”. Wtedy dokładnie przejrzałem całą książkę. Naliczyłem czterdzieści dwie wiadomości!" }
+    ],
+    "questions": [
+      { "id": "ieri.q01", "q": "Gdzie leżała książka kucharska?", "options": ["w szafie babci", "w kuchni ciotki Anny", "pod łóżkiem dziadka"], "answer": 0, "why": "Autor znalazł ją, gdy sprzątał *l'armadio di mia nonna*." },
+      { "id": "ieri.q02", "q": "Po co autor zajrzał do książki wczoraj wieczorem?", "options": ["Szukał przepisu.", "Szukał numeru telefonu ciotki.", "Szukał listu od dziadka."], "answer": 0, "why": "W tekście jest *ho cercato una ricetta*, a wiadomość znalazła się przypadkiem." },
+      { "id": "ieri.q03", "q": "Co wynika z czterdziestu dwóch wiadomości?", "options": ["Dziadek gotował często, ale prawie nikt o tym nie wiedział.", "Babcia zapisywała wszystkie swoje przepisy.", "Ciotka Anna gotowała w każdą niedzielę."], "answer": 0, "why": "W pierwszej wiadomości dziadek przyznaje się do gotowania i dodaje *non ho parlato*, więc takich obiadów musiało być więcej." }
+    ]
+  }
+}

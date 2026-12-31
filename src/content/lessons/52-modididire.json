@@ -1,0 +1,90 @@
+{
+  "id": "modididire", "order": 52, "level": "B2",
+  "title": "Idiomy", "titleIt": "Modi di dire",
+  "goal": "Zrozumiesz i wpleciesz w rozmowę najczęstsze włoskie idiomy.",
+  "words": [
+    { "id": "modididire.lupo", "it": ["in bocca al lupo"], "pl": "powodzenia! połamania nóg! (dosłownie: w paszczy wilka)", "pron": "in BOK-ka al LU-po", "ex": { "it": "Domani hai l'esame? In bocca al lupo!", "pl": "Jutro masz egzamin? Połamania nóg!" }, "note": "Tradycyjnie odpowiada się: *Crepi!* albo *Crepi il lupo!* Coraz więcej osób woli *Viva il lupo!*" },
+    { "id": "modididire.ora", "it": ["non vedere l'ora di", "non vedere l'ora"], "pl": "nie móc się doczekać (dosłownie: nie widzieć godziny)", "pron": "non we-DE-re LO-ra di", "ex": { "it": "Non vedo l'ora di partire.", "pl": "Nie mogę się doczekać wyjazdu." } },
+    { "id": "modididire.nuvole", "it": ["avere la testa fra le nuvole", "avere la testa tra le nuvole"], "pl": "bujać w obłokach (dosłownie: mieć głowę w chmurach)", "pron": "a-WE-re la TE-sta fra le NU-wo-le", "ex": { "it": "Scusa, oggi ho la testa fra le nuvole.", "pl": "Przepraszam, bujam dziś w obłokach." } },
+    { "id": "modididire.occhio", "it": ["costare un occhio della testa", "costare un occhio"], "pl": "kosztować majątek (dosłownie: oko z głowy)", "pron": "ko-STA-re un OK-kjo DEL-la TE-sta", "ex": { "it": "Il meccanico mi è costato un occhio della testa.", "pl": "Mechanik kosztował mnie majątek." } },
+    { "id": "modididire.giro", "it": ["prendere in giro"], "pl": "nabijać się z kogoś, robić sobie z kogoś żarty", "pron": "PREN-de-re in DŻI-ro", "ex": { "it": "Mi prendono in giro per il mio accento.", "pl": "Nabijają się z mojego akcentu." }, "note": "Bez przyimka: *prendere in giro qualcuno*." },
+    { "id": "modididire.ghiaccio", "it": ["rompere il ghiaccio"], "pl": "przełamać lody", "pron": "ROM-pe-re il GJACZ-czo", "ex": { "it": "Ha raccontato una barzelletta per rompere il ghiaccio.", "pl": "Opowiedział dowcip, żeby przełamać lody." } },
+    { "id": "modididire.acqua", "it": ["acqua in bocca"], "pl": "ani słowa nikomu! (dosłownie: woda w ustach)", "pron": "AK-kua in BOK-ka", "ex": { "it": "È una sorpresa, quindi acqua in bocca!", "pl": "To niespodzianka, więc ani słowa!" } },
+    { "id": "modididire.mani", "it": ["avere le mani bucate"], "pl": "być rozrzutnym, przepuszczać pieniądze (dosłownie: mieć dziurawe ręce)", "pron": "a-WE-re le MA-ni bu-KA-te", "ex": { "it": "Mio fratello ha le mani bucate.", "pl": "Mój brat przepuszcza każde pieniądze." }, "note": "Uwaga: po polsku „dziurawe ręce” ma ktoś, kto wszystko upuszcza. Po włosku chodzi o pieniądze." },
+    { "id": "modididire.verde", "it": ["essere al verde"], "pl": "być spłukanym, bez grosza (dosłownie: być na zielonym)", "pron": "ES-se-re al WER-de", "ex": { "it": "Pago io, so che sei al verde.", "pl": "Ja płacę, wiem, że jesteś spłukany." } },
+    { "id": "modididire.chiudere", "it": ["chiudere un occhio"], "pl": "przymknąć oko (na coś)", "pron": "KJU-de-re un OK-kjo", "ex": { "it": "Per questa volta chiudo un occhio.", "pl": "Tym razem przymknę oko." }, "note": "Na coś: *su qualcosa*." },
+    { "id": "modididire.avercela", "it": ["avercela con", "avercela"], "pl": "być złym na kogoś, mieć do kogoś pretensje (z cząstkami „ce” i „la”)", "pron": "a-WER-cze-la kon", "ex": { "it": "Ce l'hai con me?", "pl": "Jesteś na mnie zły?" } },
+    { "id": "modididire.poterne", "it": ["non poterne più", "non poterne più di"], "pl": "mieć dość, już nie wytrzymywać (z cząstką „ne”)", "pron": "non po-TER-ne pju", "ex": { "it": "Non ne posso più di questo rumore.", "pl": "Mam dość tego hałasu." } },
+    { "id": "modididire.numeri", "it": ["dare i numeri"], "pl": "gadać od rzeczy, wariować (dosłownie: dawać numery)", "pron": "DA-re i NU-me-ri", "ex": { "it": "Con questo caldo la gente dà i numeri.", "pl": "W tym upale ludzie wariują." }, "note": "„Podać numer telefonu” to *dare il numero*, w liczbie pojedynczej." },
+    { "id": "modididire.cadere", "it": ["cadere dalle nuvole"], "pl": "zrobić wielkie oczy, być kompletnie zaskoczonym (dosłownie: spaść z chmur)", "pron": "ka-DE-re DAL-le NU-wo-le", "ex": { "it": "Gliel'ho chiesto ed è caduto dalle nuvole.", "pl": "Zapytałem go o to, a on zrobił wielkie oczy." } },
+    { "id": "modididire.bastoni", "it": ["mettere i bastoni fra le ruote", "mettere i bastoni tra le ruote", "mettere il bastone fra le ruote", "mettere il bastone tra le ruote"], "pl": "rzucać kłody pod nogi (dosłownie: wkładać kije w koła)", "pron": "MET-te-re i ba-STO-ni fra le RUO-te", "ex": { "it": "Il suo collega gli mette i bastoni fra le ruote.", "pl": "Kolega z pracy rzuca mu kłody pod nogi." } },
+    { "id": "modididire.piccioni", "it": ["prendere due piccioni con una fava"], "pl": "upiec dwie pieczenie na jednym ogniu (dosłownie: dwa gołębie na jedno ziarno bobu)", "pron": "PREN-de-re DU-e picz-CZO-ni kon U-na FA-wa", "ex": { "it": "Vado in bici al lavoro: due piccioni con una fava.", "pl": "Jeżdżę do pracy na rowerze: dwie pieczenie na jednym ogniu." } }
+  ],
+  "grammar": {
+    "title": "Jak działają idiomy",
+    "points": [
+      { "text": "Idiom to gotowa całość. Odmieniasz tylko czasownik, a reszta zostaje bez zmian: rodzajniki, liczba i kolejność.", "table": [["Sono al verde.", "Jestem spłukany."], ["Eravamo al verde.", "Byliśmy spłukani."], ["Se fossi al verde, te lo direi.", "Gdybym był spłukany, powiedziałbym ci."]], "examples": [{ "it": "Sarà costato un occhio della testa!", "pl": "To musiało kosztować majątek!" }] },
+      { "text": "W wielu wyrażeniach siedzi zaimek, który niczego konkretnego nie zastępuje. Trzeba go zapamiętać razem z czasownikiem i odmieniać całość.", "table": [["ce l'ho con te", "jestem na ciebie zły"], ["ce l'aveva con me", "był na mnie zły"], ["non ne posso più", "mam już dość"], ["non ne potevo più", "miałem już dość"], ["me la cavo", "daję sobie radę"]] },
+      { "text": "Porównania z *come* są jak polskie „głuchy jak pień”, tylko obraz bywa inny. Przed rzeczownikiem stoi rodzajnik nieokreślony.", "table": [["sano come un pesce", "zdrowy jak ryba"], ["muto come un pesce", "milczący jak grób"], ["furbo come una volpe", "chytry jak lis"], ["sordo come una campana", "głuchy jak pień"], ["solo come un cane", "sam jak palec"]] },
+      { "text": "Nie tłumacz polskich idiomów słowo w słowo. Czasem obraz jest ten sam, a czasem ten sam obraz znaczy co innego.", "table": [["rompere il ghiaccio", "to samo: przełamać lody"], ["chiudere un occhio", "to samo: przymknąć oko"], ["avere le mani bucate", "nie „być niezdarą”, tylko „być rozrzutnym”"], ["non è il mio forte", "to nie jest moja mocna strona"]] },
+      { "text": "Idiomy należą do mowy codziennej. W rozmowie brzmią świetnie, ale w oficjalnym piśmie lepiej napisać wprost.", "examples": [{ "it": "Non ne posso più di aspettare.", "pl": "Mam dość czekania. (do przyjaciela)" }, { "it": "Attendo una risposta da tre settimane.", "pl": "Czekam na odpowiedź od trzech tygodni. (w piśmie)" }] }
+    ]
+  },
+  "exercises": [
+    { "id": "modididire.e01", "type": "choice", "q": "Kolega idzie na egzamin. Co mu powiesz?", "options": ["Acqua in bocca!", "In bocca al lupo!", "Sei al verde!"], "answer": 1, "why": "*In bocca al lupo* to życzenie powodzenia, a *acqua in bocca* to prośba o dyskrecję." },
+    { "id": "modididire.e02", "type": "choice", "q": "Co to znaczy?", "it": "Paolo ha le mani bucate.", "optLang": "pl", "options": ["Paolo ciągle coś upuszcza.", "Paolo umie wszystko naprawić.", "Paolo wydaje pieniądze na prawo i lewo."], "answer": 2, "why": "Po włosku przez „dziurawe ręce” przelatują pieniądze, a nie przedmioty." },
+    { "id": "modididire.e03", "type": "gap", "it": "Quella borsa costa un ___ della testa.", "pl": "Ta torebka kosztuje majątek.", "answers": ["occhio"], "why": "Idiom jest stałą całością: płacisz jednym okiem, zawsze w liczbie pojedynczej." },
+    { "id": "modididire.e04", "type": "gap", "it": "Non vedo l'ora ___ partire.", "pl": "Nie mogę się doczekać wyjazdu.", "answers": ["di"], "why": "Po *non vedere l'ora* bezokolicznik wprowadzasz przez *di*." },
+    { "id": "modididire.e05", "type": "listen", "it": "Non ce l'ho con te, sono solo stanco.", "options": ["Nie jestem na ciebie zły, jestem tylko zmęczony.", "Nie dam rady iść z tobą, jestem zbyt zmęczony.", "Nie mam tego przy sobie, jestem zmęczony."], "answer": 0, "why": "*Avercela con* + osoba znaczy „być złym na kogoś”; *ce* i *la* należą do idiomu." },
+    { "id": "modididire.e06", "type": "gap", "it": "Basta, non ne ___ più!", "pl": "Dosyć, już nie wytrzymam!", "hint": "potere", "answers": ["posso"], "why": "Odmieniasz tylko czasownik *potere*, a *ne* i *più* zostają na swoim miejscu." },
+    { "id": "modididire.e07", "type": "choice", "q": "Która forma pasuje?", "it": "Questo mese sono ___ verde, non posso venire al ristorante.", "pl": "W tym miesiącu jestem spłukany, nie mogę iść do restauracji.", "options": ["nel", "in", "al"], "answer": 2, "why": "Przyimek jest częścią idiomu i nie można go zmienić: zawsze *al verde*." },
+    { "id": "modididire.e08", "type": "order", "pl": "Upiekliśmy dwie pieczenie na jednym ogniu.", "words": ["Abbiamo", "preso", "due", "piccioni", "con", "una", "fava"], "answers": ["Abbiamo preso due piccioni con una fava", "Con una fava abbiamo preso due piccioni"], "why": "Zmienia się tylko czas czasownika *prendere*, a gołębie i bób zostają." },
+    { "id": "modididire.e09", "type": "gap", "it": "Non ___ in giro, parlo sul serio!", "pl": "Nie nabijaj się ze mnie, mówię poważnie!", "hint": "prendere + mi", "answers": ["prendermi", "mi prendere"], "why": "Zakaz dla *tu* to *non* + bezokolicznik, a zaimek może stać na jego końcu albo przed nim." },
+    { "id": "modididire.e10", "type": "rewrite", "q": "Zastąp *senza soldi* idiomem.", "it": "Dopo le vacanze ero senza soldi.", "pl": "Po wakacjach byłem bez pieniędzy.", "answers": ["Dopo le vacanze ero al verde.", "Ero al verde dopo le vacanze."], "needs": ["modididire.verde"], "why": "*Essere al verde* zastępuje całe *essere senza soldi*, a czas czasownika się nie zmienia." },
+    { "id": "modididire.e11", "type": "rewrite", "q": "Przenieś zdanie w przeszłość. Zacznij od *Quando l'ha saputo*.", "it": "Quando lo sa, cade dalle nuvole.", "pl": "Kiedy się o tym dowiaduje, robi wielkie oczy. (on)", "answers": ["Quando l'ha saputo, è caduto dalle nuvole."], "why": "W idiomie czasownik odmienia się normalnie, a *cadere* tworzy passato prossimo z *essere*." },
+    { "id": "modididire.e12", "type": "translate", "pl": "Nie mogę się doczekać, żeby cię zobaczyć.", "answers": ["Non vedo l'ora di vederti.", "Non vedo l'ora di rivederti.", "Non vedo l'ora di incontrarti."], "needs": ["modididire.ora"], "why": "Po *non vedo l'ora* stoi *di* z bezokolicznikiem, a zaimek doczepiasz na jego końcu." }
+  ],
+  "phrases": [
+    { "id": "modididire.f01", "it": ["Non vedo l'ora!"], "pl": "Nie mogę się doczekać!", "pron": "non WE-do LO-ra" },
+    { "id": "modididire.f02", "it": ["In bocca al lupo per domani!"], "pl": "Powodzenia jutro!", "pron": "in BOK-ka al LU-po per do-MA-ni" },
+    { "id": "modididire.f03", "it": ["Mi stai prendendo in giro?"], "pl": "Żartujesz sobie ze mnie?", "pron": "mi staj pren-DEN-do in DŻI-ro" },
+    { "id": "modididire.f04", "it": ["Mi raccomando, acqua in bocca!"], "pl": "Tylko pamiętaj, ani słowa nikomu!", "pron": "mi rak-ko-MAN-do, AK-kua in BOK-ka" },
+    { "id": "modididire.f05", "it": ["Ma scusa, ce l'hai con me?"], "pl": "Zaraz, jesteś na mnie zły?", "pron": "ma SKU-za, cze laj kon me" },
+    { "id": "modididire.f06", "it": ["Non ne posso più di questo traffico."], "pl": "Mam już dość tych korków.", "pron": "non ne POS-so pju di KUES-to TRAF-fi-ko" }
+  ],
+  "reading": {
+    "id": "modididire.r01", "title": "Che cosa c'entra il lupo?",
+    "parts": [
+      { "it": "Quando sono arrivato in Italia, parlavo un italiano corretto e inutile. Capivo ogni parola e non capivo nessuno.", "pl": "Kiedy przyjechałem do Włoch, mówiłem po włosku poprawnie i bezużytecznie. Rozumiałem każde słowo i nie rozumiałem nikogo." },
+      { "it": "Il primo giorno di lavoro un collega mi ha detto: «In bocca al lupo!». Ho risposto: «No, grazie, preferisco di no». È calato il silenzio.", "pl": "Pierwszego dnia w pracy kolega powiedział mi: „W paszczę wilka!”. Odpowiedziałem: „Nie, dziękuję, wolałbym nie”. Zapadła cisza." },
+      { "it": "Poi sono scoppiati tutti a ridere e, senza volerlo, avevo rotto il ghiaccio.", "pl": "Potem wszyscy wybuchnęli śmiechem i w ten sposób niechcący przełamałem lody." },
+      { "it": "Da quel momento ho cominciato a scrivere i modi di dire su un quaderno, con tanto di disegni.", "pl": "Od tego momentu zacząłem zapisywać idiomy w zeszycie, i to z rysunkami." },
+      { "it": "Un signore con due buchi nelle mani, da cui cadevano monete. Una donna che precipitava da una nuvola con la faccia sorpresa.", "pl": "Pan z dwiema dziurami w dłoniach, z których wypadały monety. Kobieta spadająca z chmury ze zdziwioną miną." },
+      { "it": "I colleghi hanno smesso di prendermi in giro e hanno cominciato a portarmi materiale: ogni regione aveva i suoi tesori.", "pl": "Koledzy przestali się ze mnie nabijać i zaczęli przynosić mi materiał: każdy region miał swoje skarby." },
+      { "it": "La signora delle pulizie, veneta, me ne regalava uno ogni venerdì, purché promettessi di usarlo entro lunedì.", "pl": "Pani sprzątająca, rodem z Wenecji Euganejskiej, dawała mi jeden w każdy piątek, pod warunkiem że obiecam użyć go do poniedziałku." },
+      { "it": "Dopo un anno ho capito una cosa: i verbi si studiano, ma i modi di dire si ricevono.", "pl": "Po roku zrozumiałem jedno: czasowników się uczymy, ale idiomy dostajemy." },
+      { "it": "Ognuno dei miei ha la voce della persona da cui l'ho sentito per la prima volta.", "pl": "Każdy z moich ma głos osoby, od której usłyszałem go po raz pierwszy." },
+      { "it": "Ieri è arrivata una nuova collega, spagnola, emozionatissima. Le ho detto: «In bocca al lupo!». Mi ha guardato malissimo. Le ho prestato il quaderno.", "pl": "Wczoraj przyszła nowa koleżanka, Hiszpanka, strasznie przejęta. Powiedziałem jej: „W paszczę wilka!”. Spojrzała na mnie spode łba. Pożyczyłem jej zeszyt." }
+    ],
+    "questions": [
+      { "id": "modididire.q01", "q": "Perché i colleghi sono scoppiati a ridere?", "options": ["Perché il narratore aveva preso l'espressione alla lettera.", "Perché il narratore aveva raccontato una barzelletta.", "Perché nessuno sapeva che cosa rispondere al capo."], "answer": 0, "why": "Odpowiedział „nie, dziękuję” na życzenia powodzenia, bo zrozumiał je dosłownie." },
+      { "id": "modididire.q02", "q": "Quale modo di dire rappresenta il disegno delle monete?", "options": ["Essere al verde.", "Avere le mani bucate.", "Costare un occhio della testa."], "answer": 1, "why": "Z dziur w dłoniach wypadają monety, a *avere le mani bucate* znaczy „być rozrzutnym”." },
+      { "id": "modididire.q03", "q": "Perché alla fine presta il quaderno alla nuova collega?", "options": ["Perché la collega vuole imparare a disegnare.", "Perché non gli serve più e vuole liberarsene.", "Perché rivede in lei se stesso il primo giorno."], "answer": 2, "why": "Hiszpanka reaguje na wilka tak samo jak on na początku, więc wie, czego jej trzeba." }
+    ]
+  },
+  "dialogue": {
+    "id": "modididire.d01", "title": "Przyjęcie niespodzianka", "scene": "Z Silvią planujecie w tajemnicy urodziny wspólnego przyjaciela, Andrei.",
+    "lines": [
+      { "who": "Silvia", "it": "Allora, sabato festa a sorpresa per Andrea. Mi raccomando, acqua in bocca!", "pl": "To co, w sobotę przyjęcie niespodzianka dla Andrei. Tylko pamiętaj, ani słowa!" },
+      { "who": "Ty", "ty": true, "it": "Tranquilla, sono muto come un pesce. Dove la facciamo?", "pl": "Spokojnie, będę milczał jak grób. Gdzie je robimy?" },
+      { "who": "Silvia", "it": "Pensavo a quel locale sul fiume, ma costa un occhio della testa.", "pl": "Myślałam o tym lokalu nad rzeką, ale kosztuje majątek." },
+      { "who": "Ty", "ty": true, "it": "Lascia perdere, questo mese sono al verde. Facciamola da me!", "pl": "Daj spokój, w tym miesiącu jestem spłukany. Zróbmy je u mnie!" },
+      { "who": "Silvia", "it": "Ottimo! E i vicini? L'ultima volta davano i numeri per la musica.", "pl": "Świetnie! A sąsiedzi? Ostatnim razem wariowali z powodu muzyki." },
+      { "who": "Ty", "ty": true, "it": "Li invito, così prendiamo due piccioni con una fava.", "pl": "Zaproszę ich i upieczemy dwie pieczenie na jednym ogniu." },
+      { "who": "Silvia", "it": "Geniale. Viene anche Marco? Ce l'ha ancora con me per la storia della macchina.", "pl": "Genialne. A Marco przyjdzie? Wciąż jest na mnie zły za tę historię z samochodem." },
+      { "who": "Ty", "ty": true, "it": "Ma no, è acqua passata. Gli parlo io, non ti preoccupare.", "pl": "Ależ nie, było, minęło. Pogadam z nim, nie martw się." },
+      { "who": "Silvia", "it": "Grazie. Non vedo l'ora di vedere la faccia di Andrea!", "pl": "Dzięki. Nie mogę się doczekać, żeby zobaczyć minę Andrei!" },
+      { "who": "Ty", "ty": true, "it": "Cadrà dalle nuvole. Del resto ha sempre la testa lì.", "pl": "Spadnie z chmur. Zresztą i tak zawsze ma w nich głowę." }
+    ]
+  }
+}
